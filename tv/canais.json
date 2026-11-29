@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-11-28T22:10",
+"atualizado": "2026-11-29T04:27",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -350,6 +350,12 @@
 "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
 },
 {
+"nome": "TV Brasil Oeste",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/noqGfuy.png",
+"url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
+},
+{
 "nome": "TV BRICS Portuguese",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/vLpm8tN.png",
@@ -360,6 +366,12 @@
 "cat": "Variedades",
 "logo": "https://github.com/user-attachments/assets/e7af691d-0d31-4576-a1eb-bcf85507c891",
 "url": "https://cdn.live.br1.jmvstream.com/webtv/tvcajui/playlist/playlist.m3u8"
+},
+{
+"nome": "TV Caravelas",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/naVyW1Z.png",
+"url": "https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8"
 },
 {
 "nome": "TV Clube",
@@ -518,6 +530,12 @@
 "url": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8"
 },
 {
+"nome": "Cartoon Network Latin America Brazil",
+"cat": "Infantil",
+"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+"url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8"
+},
+{
 "nome": "Gospel Cartoon",
 "cat": "Infantil",
 "logo": "https://i.imgur.com/yxjPno5.png",
@@ -576,6 +594,12 @@
 "cat": "Educação e Cultura",
 "logo": "https://raw.githubusercontent.com/daniloroxette/tvufop/refs/heads/main/images/tvufop_logo.png",
 "url": "https://app.tvufop.com.br/hls/tvufop.m3u8"
+},
+{
+"nome": "TVE RS",
+"cat": "Educação e Cultura",
+"logo": "https://i.imgur.com/MQ6lJpS.png",
+"url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8"
 },
 {
 "nome": "Unisul TV",
