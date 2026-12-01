@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-01T05:34",
+"atualizado": "2026-12-01T11:39",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -350,12 +350,6 @@
 "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
 },
 {
-"nome": "TV Brasil Oeste",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/noqGfuy.png",
-"url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
-},
-{
 "nome": "TV BRICS Portuguese",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/vLpm8tN.png",
@@ -552,12 +546,6 @@
 "cat": "Infantil",
 "logo": "https://i.imgur.com/SRX6EPY.png",
 "url": "https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8"
-},
-{
-"nome": "Retro Cartoon",
-"cat": "Infantil",
-"logo": "https://i.imgur.com/hIlEfhl.png",
-"url": "https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1069200121.m3u8"
 },
 {
 "nome": "Lamore Rock Show WebTV",
