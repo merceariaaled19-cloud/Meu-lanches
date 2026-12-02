@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-02T11:40",
+"atualizado": "2026-12-02T17:24",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -74,6 +74,12 @@
 "url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8"
 },
 {
+"nome": "TV A Folha",
+"cat": "Notícias",
+"logo": "https://i.imgur.com/I7XGMhj.png",
+"url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8"
+},
+{
 "nome": "TV Brusque",
 "cat": "Notícias",
 "logo": "https://i.imgur.com/J2EAZPS.png",
@@ -134,6 +140,12 @@
 "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8"
 },
 {
+"nome": "Canal 25 Jundiai",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/7igGMwH.png",
+"url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8"
+},
+{
 "nome": "Catve FM",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/w89yw36.png",
@@ -180,6 +192,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/CJ9SPsZ.png",
 "url": "https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8"
+},
+{
+"nome": "Cultura Fast",
+"cat": "Variedades",
+"logo": "https://eitv6.cdn.broadpeak.io/account351-i1438/channel/53/quadrada_-3-_pequeno-1723832301.png",
+"url": "https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8"
 },
 {
 "nome": "Demais TV",
@@ -338,12 +356,6 @@
 "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
 },
 {
-"nome": "TV BRICS Portuguese",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/vLpm8tN.png",
-"url": "https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8"
-},
-{
 "nome": "TV CAJUI WEB",
 "cat": "Variedades",
 "logo": "https://github.com/user-attachments/assets/e7af691d-0d31-4576-a1eb-bcf85507c891",
@@ -384,12 +396,6 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/8PErNBT.png",
 "url": "https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8"
-},
-{
-"nome": "TV Litoral RN",
-"cat": "Variedades",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/3/3e/TV_LITORAL_RN.jpg",
-"url": "https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8"
 },
 {
 "nome": "TV Mais Marica",
