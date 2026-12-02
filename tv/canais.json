@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-02T17:24",
+"atualizado": "2026-12-02T23:14",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -44,12 +44,6 @@
 "url": "https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8"
 },
 {
-"nome": "Plena TV",
-"cat": "Notícias",
-"logo": "https://i.imgur.com/lH4RT7b.png",
-"url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8"
-},
-{
 "nome": "SBT News",
 "cat": "Notícias",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/4/42/SBT_News_2025.svg",
@@ -90,6 +84,12 @@
 "cat": "Notícias",
 "logo": "https://i.imgur.com/Sdou1Ab.png",
 "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
+},
+{
+"nome": "TV Sim Cachoeiro",
+"cat": "Notícias",
+"logo": "https://i.imgur.com/t5oUK3C.png",
+"url": "https://5cf4a2c2512a2.streamlock.net/8104/8104/playlist.m3u8"
 },
 {
 "nome": "TV Sim Sao Mateus",
@@ -354,6 +354,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/3395A2h.png",
 "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
+},
+{
+"nome": "TV BRICS Portuguese",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/vLpm8tN.png",
+"url": "https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8"
 },
 {
 "nome": "TV CAJUI WEB",
