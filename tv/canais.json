@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-01T23:05",
+"atualizado": "2026-12-02T05:36",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -194,6 +194,12 @@
 "url": "https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8"
 },
 {
+"nome": "Demais TV",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/Md3xibE.png",
+"url": "https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8"
+},
+{
 "nome": "ElyTV",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/1eHNe91.png",
@@ -344,6 +350,12 @@
 "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
 },
 {
+"nome": "TV Brasil Oeste",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/noqGfuy.png",
+"url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
+},
+{
 "nome": "TV BRICS Portuguese",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/vLpm8tN.png",
@@ -408,6 +420,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/9d9vBN7.png",
 "url": "https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8"
+},
+{
+"nome": "TV Mega Brejo (1080i)",
+"cat": "Variedades",
+"logo": "https://i.postimg.cc/C57vfsDw/Whats-App-Image-2026-11-30-at-21-30-08.jpg",
+"url": "https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8"
 },
 {
 "nome": "TV Metropole",
@@ -688,13 +706,6 @@
 "ext": "https://pluto.tv/br/live-tv/63da6bcd60bc8f0008a5d364"
 },
 {
-"nome": "Babyfirst",
-"cat": "Desenhos e Anime 24h",
-"logo": "https://images.pluto.tv/channels/5f4fb4cf605ddf000748e16f/colorLogoPNG.png",
-"url": "",
-"ext": "https://pluto.tv/br/live-tv/5f4fb4cf605ddf000748e16f"
-},
-{
 "nome": "Beyblade",
 "cat": "Desenhos e Anime 24h",
 "logo": "https://images.pluto.tv/channels/633dc392e0282400071b0d39/colorLogoPNG.png",
@@ -910,13 +921,6 @@
 "logo": "https://images.pluto.tv/channels/63988c2750108d00072e2686/colorLogoPNG.png",
 "url": "",
 "ext": "https://pluto.tv/br/live-tv/63988c2750108d00072e2686"
-},
-{
-"nome": "Teletubbies",
-"cat": "Desenhos e Anime 24h",
-"logo": "https://images.pluto.tv/channels/64e50055286f6b000838c067/colorLogoPNG.png",
-"url": "",
-"ext": "https://pluto.tv/br/live-tv/64e50055286f6b000838c067"
 },
 {
 "nome": "Tokusato",
@@ -1346,25 +1350,11 @@
 "ext": "https://pluto.tv/br/live-tv/5f32cf37c9ff2b00082adbc8"
 },
 {
-"nome": "Pluto TV Karaokê por Stingray",
-"cat": "Séries 24h",
-"logo": "https://images.pluto.tv/channels/604b99d633a72b00078e05ad/colorLogoPNG.png",
-"url": "",
-"ext": "https://pluto.tv/br/live-tv/604b99d633a72b00078e05ad"
-},
-{
 "nome": "Pluto TV KFOOD",
 "cat": "Séries 24h",
 "logo": "https://images.pluto.tv/channels/633ee9ba83c08f00076b60a6/colorLogoPNG.png",
 "url": "",
 "ext": "https://pluto.tv/br/live-tv/633ee9ba83c08f00076b60a6"
-},
-{
-"nome": "Pluto TV Minha Obsessão Favorita",
-"cat": "Séries 24h",
-"logo": "https://images.pluto.tv/channels/61843f5e491af10007f7eefa/colorLogoPNG.png",
-"url": "",
-"ext": "https://pluto.tv/br/live-tv/61843f5e491af10007f7eefa"
 },
 {
 "nome": "Pluto TV Mistérios",
@@ -1512,13 +1502,6 @@
 "logo": "https://images.pluto.tv/channels/65a6818c7bdc8d0008457b21/colorLogoPNG.png",
 "url": "",
 "ext": "https://pluto.tv/br/live-tv/65a6818c7bdc8d0008457b21"
-},
-{
-"nome": "Realmadrid TV",
-"cat": "Séries 24h",
-"logo": "https://images.pluto.tv/channels/63dac28760bc8f0008a7654b/colorLogoPNG.png",
-"url": "",
-"ext": "https://pluto.tv/br/live-tv/63dac28760bc8f0008a7654b"
 },
 {
 "nome": "Red Bull TV BR",
