@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-03T11:48",
+"atualizado": "2026-12-03T17:28",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -44,6 +44,12 @@
 "url": "https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8"
 },
 {
+"nome": "Plena TV",
+"cat": "Notícias",
+"logo": "https://i.imgur.com/lH4RT7b.png",
+"url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8"
+},
+{
 "nome": "SBT News",
 "cat": "Notícias",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/4/42/SBT_News_2025.svg",
@@ -66,12 +72,6 @@
 "cat": "Notícias",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Times_Brasil_CNBC_logo_2025.svg/960px-Times_Brasil_CNBC_logo_2025.svg.png",
 "url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8"
-},
-{
-"nome": "TV A Folha",
-"cat": "Notícias",
-"logo": "https://i.imgur.com/I7XGMhj.png",
-"url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8"
 },
 {
 "nome": "TV Brusque",
@@ -356,12 +356,6 @@
 "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
 },
 {
-"nome": "TV BRICS Portuguese",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/vLpm8tN.png",
-"url": "https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8"
-},
-{
 "nome": "TV CAJUI WEB",
 "cat": "Variedades",
 "logo": "https://github.com/user-attachments/assets/e7af691d-0d31-4576-a1eb-bcf85507c891",
@@ -540,12 +534,6 @@
 "cat": "Filmes e Séries",
 "logo": "https://i.imgur.com/Ff5mj0o.png",
 "url": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8"
-},
-{
-"nome": "Cartoon Network Latin America Brazil",
-"cat": "Infantil",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-"url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8"
 },
 {
 "nome": "Gospel Cartoon",
