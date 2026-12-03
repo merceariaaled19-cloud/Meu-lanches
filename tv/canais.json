@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-03T05:45",
+"atualizado": "2026-12-03T11:48",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -540,6 +540,12 @@
 "cat": "Filmes e Séries",
 "logo": "https://i.imgur.com/Ff5mj0o.png",
 "url": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8"
+},
+{
+"nome": "Cartoon Network Latin America Brazil",
+"cat": "Infantil",
+"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+"url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8"
 },
 {
 "nome": "Gospel Cartoon",
