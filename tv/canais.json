@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-03T17:28",
+"atualizado": "2026-12-03T23:04",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -74,16 +74,16 @@
 "url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8"
 },
 {
+"nome": "TV A Folha",
+"cat": "Notícias",
+"logo": "https://i.imgur.com/I7XGMhj.png",
+"url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8"
+},
+{
 "nome": "TV Brusque",
 "cat": "Notícias",
 "logo": "https://i.imgur.com/J2EAZPS.png",
 "url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8"
-},
-{
-"nome": "TV Camara (Brazil)",
-"cat": "Notícias",
-"logo": "https://i.imgur.com/Sdou1Ab.png",
-"url": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
 },
 {
 "nome": "TV Sim Cachoeiro",
@@ -132,12 +132,6 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/jl39ula.png",
 "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8"
-},
-{
-"nome": "Boas Novas",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/ZqhizdP.png",
-"url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8"
 },
 {
 "nome": "Canal 25 Jundiai",
@@ -356,6 +350,12 @@
 "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
 },
 {
+"nome": "TV BRICS Portuguese",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/vLpm8tN.png",
+"url": "https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8"
+},
+{
 "nome": "TV CAJUI WEB",
 "cat": "Variedades",
 "logo": "https://github.com/user-attachments/assets/e7af691d-0d31-4576-a1eb-bcf85507c891",
@@ -546,12 +546,6 @@
 "cat": "Infantil",
 "logo": "https://i.imgur.com/SRX6EPY.png",
 "url": "https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8"
-},
-{
-"nome": "Retro Cartoon",
-"cat": "Infantil",
-"logo": "https://i.imgur.com/hIlEfhl.png",
-"url": "https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1069200121.m3u8"
 },
 {
 "nome": "Lamore Rock Show WebTV",
