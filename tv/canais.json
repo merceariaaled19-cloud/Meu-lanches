@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-03T23:04",
+"atualizado": "2026-12-04T04:43",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -86,10 +86,10 @@
 "url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8"
 },
 {
-"nome": "TV Sim Cachoeiro",
+"nome": "TV Camara (Brazil)",
 "cat": "Notícias",
-"logo": "https://i.imgur.com/t5oUK3C.png",
-"url": "https://5cf4a2c2512a2.streamlock.net/8104/8104/playlist.m3u8"
+"logo": "https://i.imgur.com/Sdou1Ab.png",
+"url": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
 },
 {
 "nome": "TV Sim Sao Mateus",
@@ -132,6 +132,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/jl39ula.png",
 "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8"
+},
+{
+"nome": "Boas Novas",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/ZqhizdP.png",
+"url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8"
 },
 {
 "nome": "Canal 25 Jundiai",
@@ -320,12 +326,6 @@
 "url": "https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8"
 },
 {
-"nome": "TELE 6",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/p7tt72X.png",
-"url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8"
-},
-{
 "nome": "TV Aldeia",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/rsfnv4Z.png",
@@ -344,22 +344,16 @@
 "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
 },
 {
-"nome": "TV Arapuan",
+"nome": "TV Brasil Oeste",
 "cat": "Variedades",
-"logo": "https://i.imgur.com/3395A2h.png",
-"url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
+"logo": "https://i.imgur.com/noqGfuy.png",
+"url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
 },
 {
 "nome": "TV BRICS Portuguese",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/vLpm8tN.png",
 "url": "https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8"
-},
-{
-"nome": "TV CAJUI WEB",
-"cat": "Variedades",
-"logo": "https://github.com/user-attachments/assets/e7af691d-0d31-4576-a1eb-bcf85507c891",
-"url": "https://cdn.live.br1.jmvstream.com/webtv/tvcajui/playlist/playlist.m3u8"
 },
 {
 "nome": "TV Caravelas",
@@ -396,6 +390,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/8PErNBT.png",
 "url": "https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8"
+},
+{
+"nome": "TV Litoral RN",
+"cat": "Variedades",
+"logo": "https://upload.wikimedia.org/wikipedia/commons/3/3e/TV_LITORAL_RN.jpg",
+"url": "https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8"
 },
 {
 "nome": "TV Mais Marica",
@@ -438,12 +438,6 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/f34CQIG.png",
 "url": "https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8"
-},
-{
-"nome": "TV Sul Bahia",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/qM6nMWm.png",
-"url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8"
 },
 {
 "nome": "TV Vila Real",
