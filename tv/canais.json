@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-05T10:21",
+"atualizado": "2026-12-05T16:12",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -92,12 +92,6 @@
 "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
 },
 {
-"nome": "TV Sim Cachoeiro",
-"cat": "Notícias",
-"logo": "https://i.imgur.com/t5oUK3C.png",
-"url": "https://5cf4a2c2512a2.streamlock.net/8104/8104/playlist.m3u8"
-},
-{
 "nome": "TV Sim Sao Mateus",
 "cat": "Notícias",
 "logo": "https://i.imgur.com/t5oUK3C.png",
@@ -138,12 +132,6 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/jl39ula.png",
 "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8"
-},
-{
-"nome": "Boas Novas",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/ZqhizdP.png",
-"url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8"
 },
 {
 "nome": "Canal 25 Jundiai",
@@ -348,12 +336,6 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/wM9xXhc.png",
 "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
-},
-{
-"nome": "TV Arapuan",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/3395A2h.png",
-"url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
 },
 {
 "nome": "TV BRICS Portuguese",
@@ -576,12 +558,6 @@
 "cat": "Educação e Cultura",
 "logo": "https://i.imgur.com/7SE4CkE.png",
 "url": "https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8"
-},
-{
-"nome": "ISTV (Brazil)",
-"cat": "Educação e Cultura",
-"logo": "https://i.imgur.com/RUKVrOH.png",
-"url": "https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8"
 },
 {
 "nome": "Rede Minas",
