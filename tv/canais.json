@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-05T16:12",
+"atualizado": "2026-12-05T22:11",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -428,12 +428,6 @@
 "url": "https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8"
 },
 {
-"nome": "TV Sul Bahia",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/qM6nMWm.png",
-"url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8"
-},
-{
 "nome": "TV Vila Real",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/Z1uWe7g.png",
@@ -558,6 +552,12 @@
 "cat": "Educação e Cultura",
 "logo": "https://i.imgur.com/7SE4CkE.png",
 "url": "https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8"
+},
+{
+"nome": "ISTV (Brazil)",
+"cat": "Educação e Cultura",
+"logo": "https://i.imgur.com/RUKVrOH.png",
+"url": "https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8"
 },
 {
 "nome": "Rede Minas",
