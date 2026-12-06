@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-06T16:14",
+"atualizado": "2026-12-06T22:14",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -132,6 +132,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/jl39ula.png",
 "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8"
+},
+{
+"nome": "Boas Novas",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/ZqhizdP.png",
+"url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8"
 },
 {
 "nome": "Canal 25 Jundiai",
@@ -438,6 +444,12 @@
 "cat": "Variedades",
 "logo": "https://www.tvmaispet.com.br/images/tvpet-logo.png",
 "url": "https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8"
+},
+{
+"nome": "TVCOM Maceio",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/IE7IZzi.png",
+"url": "https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8"
 },
 {
 "nome": "TVitape",
