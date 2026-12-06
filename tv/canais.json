@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-06T10:17",
+"atualizado": "2026-12-06T16:14",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -338,12 +338,6 @@
 "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
 },
 {
-"nome": "TV Brasil Oeste",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/noqGfuy.png",
-"url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
-},
-{
 "nome": "TV BRICS Portuguese",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/vLpm8tN.png",
@@ -446,12 +440,6 @@
 "url": "https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8"
 },
 {
-"nome": "TVCOM Maceio",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/IE7IZzi.png",
-"url": "https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8"
-},
-{
 "nome": "TVitape",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/XeqcwKe.png",
@@ -540,6 +528,12 @@
 "cat": "Música",
 "logo": "https://i.imgur.com/Tf0vweF.png",
 "url": "https://live.kpoptv.top/cdn/index.m3u8"
+},
+{
+"nome": "Lamore Rock Show WebTV",
+"cat": "Música",
+"logo": "https://www.lamorerockshowwebtv.com.br/wp-content/uploads/2024/11/logo_rockshow.avif",
+"url": "https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8"
 },
 {
 "nome": "Trace Brazuca HD",
