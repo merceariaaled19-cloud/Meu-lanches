@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-06T04:28",
+"atualizado": "2026-12-06T10:17",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -540,12 +540,6 @@
 "cat": "Música",
 "logo": "https://i.imgur.com/Tf0vweF.png",
 "url": "https://live.kpoptv.top/cdn/index.m3u8"
-},
-{
-"nome": "Lamore Rock Show WebTV",
-"cat": "Música",
-"logo": "https://www.lamorerockshowwebtv.com.br/wp-content/uploads/2024/11/logo_rockshow.avif",
-"url": "https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8"
 },
 {
 "nome": "Trace Brazuca HD",
