@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-06T22:14",
+"atualizado": "2026-12-07T04:43",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -450,12 +450,6 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/IE7IZzi.png",
 "url": "https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8"
-},
-{
-"nome": "TVitape",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/XeqcwKe.png",
-"url": "https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8"
 },
 {
 "nome": "TVLatinaSat",
