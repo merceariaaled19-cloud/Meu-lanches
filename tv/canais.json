@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-07T22:28",
+"atualizado": "2026-12-08T04:33",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -78,6 +78,12 @@
 "cat": "Notícias",
 "logo": "https://i.imgur.com/I7XGMhj.png",
 "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8"
+},
+{
+"nome": "TV Brusque",
+"cat": "Notícias",
+"logo": "https://i.imgur.com/J2EAZPS.png",
+"url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8"
 },
 {
 "nome": "TV Camara (Brazil)",
@@ -190,7 +196,7 @@
 {
 "nome": "Cultura Fast",
 "cat": "Variedades",
-"logo": "https://eitv6.cdn.broadpeak.io/account351-i1438/channel/53/quadrada_-3-_pequeno-1723832301.png",
+"logo": "https://i.ibb.co/HDv0ZPZ1/quadrada-3-pequeno-1723832301.png",
 "url": "https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8"
 },
 {
@@ -314,12 +320,6 @@
 "url": "https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8"
 },
 {
-"nome": "TELE 6",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/p7tt72X.png",
-"url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8"
-},
-{
 "nome": "TV Aldeia",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/rsfnv4Z.png",
@@ -342,12 +342,6 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/3395A2h.png",
 "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
-},
-{
-"nome": "TV Brasil Oeste",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/noqGfuy.png",
-"url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
 },
 {
 "nome": "TV BRICS Portuguese",
@@ -548,6 +542,12 @@
 "url": "https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8"
 },
 {
+"nome": "Tooncast Brasil",
+"cat": "Infantil",
+"logo": "https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058",
+"url": "https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8"
+},
+{
 "nome": "KpopTV Play",
 "cat": "Música",
 "logo": "https://i.imgur.com/Tf0vweF.png",
@@ -594,12 +594,6 @@
 "cat": "Educação e Cultura",
 "logo": "https://raw.githubusercontent.com/daniloroxette/tvufop/refs/heads/main/images/tvufop_logo.png",
 "url": "https://app.tvufop.com.br/hls/tvufop.m3u8"
-},
-{
-"nome": "TVE RS",
-"cat": "Educação e Cultura",
-"logo": "https://i.imgur.com/MQ6lJpS.png",
-"url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8"
 },
 {
 "nome": "Unisul TV",
