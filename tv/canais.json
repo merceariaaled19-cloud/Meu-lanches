@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-08T04:33",
+"atualizado": "2026-12-08T10:29",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -72,12 +72,6 @@
 "cat": "Notícias",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Times_Brasil_CNBC_logo_2025.svg/960px-Times_Brasil_CNBC_logo_2025.svg.png",
 "url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8"
-},
-{
-"nome": "TV A Folha",
-"cat": "Notícias",
-"logo": "https://i.imgur.com/I7XGMhj.png",
-"url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8"
 },
 {
 "nome": "TV Brusque",
@@ -338,18 +332,6 @@
 "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
 },
 {
-"nome": "TV Arapuan",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/3395A2h.png",
-"url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
-},
-{
-"nome": "TV BRICS Portuguese",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/vLpm8tN.png",
-"url": "https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8"
-},
-{
 "nome": "TV Caravelas",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/naVyW1Z.png",
@@ -530,6 +512,12 @@
 "url": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8"
 },
 {
+"nome": "Cartoon Network Latin America Brazil",
+"cat": "Infantil",
+"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+"url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8"
+},
+{
 "nome": "Gospel Cartoon",
 "cat": "Infantil",
 "logo": "https://i.imgur.com/yxjPno5.png",
@@ -594,6 +582,12 @@
 "cat": "Educação e Cultura",
 "logo": "https://raw.githubusercontent.com/daniloroxette/tvufop/refs/heads/main/images/tvufop_logo.png",
 "url": "https://app.tvufop.com.br/hls/tvufop.m3u8"
+},
+{
+"nome": "TVE RS",
+"cat": "Educação e Cultura",
+"logo": "https://i.imgur.com/MQ6lJpS.png",
+"url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8"
 },
 {
 "nome": "Unisul TV",
