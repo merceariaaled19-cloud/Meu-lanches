@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-08T10:29",
+"atualizado": "2026-12-08T16:32",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -72,6 +72,12 @@
 "cat": "Notícias",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Times_Brasil_CNBC_logo_2025.svg/960px-Times_Brasil_CNBC_logo_2025.svg.png",
 "url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8"
+},
+{
+"nome": "TV A Folha",
+"cat": "Notícias",
+"logo": "https://i.imgur.com/I7XGMhj.png",
+"url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8"
 },
 {
 "nome": "TV Brusque",
@@ -314,6 +320,12 @@
 "url": "https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8"
 },
 {
+"nome": "TELE 6",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/p7tt72X.png",
+"url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8"
+},
+{
 "nome": "TV Aldeia",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/rsfnv4Z.png",
@@ -330,6 +342,18 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/wM9xXhc.png",
 "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
+},
+{
+"nome": "TV Arapuan",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/3395A2h.png",
+"url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
+},
+{
+"nome": "TV BRICS Portuguese",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/vLpm8tN.png",
+"url": "https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8"
 },
 {
 "nome": "TV Caravelas",
@@ -366,12 +390,6 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/8PErNBT.png",
 "url": "https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8"
-},
-{
-"nome": "TV Litoral RN",
-"cat": "Variedades",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/3/3e/TV_LITORAL_RN.jpg",
-"url": "https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8"
 },
 {
 "nome": "TV Mais Marica",
@@ -510,12 +528,6 @@
 "cat": "Filmes e Séries",
 "logo": "https://i.imgur.com/Ff5mj0o.png",
 "url": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8"
-},
-{
-"nome": "Cartoon Network Latin America Brazil",
-"cat": "Infantil",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-"url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8"
 },
 {
 "nome": "Gospel Cartoon",
