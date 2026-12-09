@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-09T17:02",
+"atualizado": "2026-12-09T22:34",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -114,12 +114,6 @@
 "cat": "Notícias",
 "logo": "https://i.imgur.com/n0pxHo4.png",
 "url": "https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8"
-},
-{
-"nome": "1001 Noites",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/dWA9y2J.png",
-"url": "https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8"
 },
 {
 "nome": "Adesso TV",
@@ -296,18 +290,6 @@
 "url": "https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8"
 },
 {
-"nome": "SBT Interior",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/IkZfa4j.png",
-"url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8"
-},
-{
-"nome": "SBT Nacional",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/tc1ALuu.png",
-"url": "https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8"
-},
-{
 "nome": "SBT Nova Mutum",
 "cat": "Variedades",
 "logo": "https://upload.wikimedia.org/wikipedia/pt/d/d0/Logotipo_do_SBT_Nova_Mutum.png",
@@ -356,6 +338,12 @@
 "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
 },
 {
+"nome": "TV Brasil Oeste",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/noqGfuy.png",
+"url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
+},
+{
 "nome": "TV BRICS Portuguese",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/vLpm8tN.png",
@@ -396,6 +384,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/8PErNBT.png",
 "url": "https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8"
+},
+{
+"nome": "TV Litoral RN",
+"cat": "Variedades",
+"logo": "https://upload.wikimedia.org/wikipedia/commons/3/3e/TV_LITORAL_RN.jpg",
+"url": "https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8"
 },
 {
 "nome": "TV Mais Marica",
@@ -462,12 +456,6 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/IE7IZzi.png",
 "url": "https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8"
-},
-{
-"nome": "TVitape",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/XeqcwKe.png",
-"url": "https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8"
 },
 {
 "nome": "TVLatinaSat",
