@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-10T11:04",
+"atualizado": "2026-12-10T16:58",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -30,12 +30,6 @@
 "cat": "Notícias",
 "logo": "https://i.imgur.com/G0x4xqa.png",
 "url": "https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8"
-},
-{
-"nome": "CNN Brasil",
-"cat": "Notícias",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/CNN_Brasil.svg/960px-CNN_Brasil.svg.png",
-"url": "https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8"
 },
 {
 "nome": "J3NEWS TV",
@@ -278,6 +272,12 @@
 "url": "https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8"
 },
 {
+"nome": "SBT Interior",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/IkZfa4j.png",
+"url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8"
+},
+{
 "nome": "SBT Nova Mutum",
 "cat": "Variedades",
 "logo": "https://upload.wikimedia.org/wikipedia/pt/d/d0/Logotipo_do_SBT_Nova_Mutum.png",
@@ -294,6 +294,12 @@
 "cat": "Variedades",
 "logo": "https://i.ibb.co/8cKmCNm/ezgif-com-gif-maker.png",
 "url": "https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8"
+},
+{
+"nome": "TELE 6",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/p7tt72X.png",
+"url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8"
 },
 {
 "nome": "TV Aldeia",
@@ -396,6 +402,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/f34CQIG.png",
 "url": "https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8"
+},
+{
+"nome": "TV Sul Bahia",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/qM6nMWm.png",
+"url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8"
 },
 {
 "nome": "TV Vila Real",
