@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-09T22:34",
+"atualizado": "2026-12-10T05:12",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -132,12 +132,6 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/ZqhizdP.png",
 "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8"
-},
-{
-"nome": "Canal 25 Jundiai",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/7igGMwH.png",
-"url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8"
 },
 {
 "nome": "Catve FM",
@@ -308,12 +302,6 @@
 "url": "https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8"
 },
 {
-"nome": "TELE 6",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/p7tt72X.png",
-"url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8"
-},
-{
 "nome": "TV Aldeia",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/rsfnv4Z.png",
@@ -336,12 +324,6 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/3395A2h.png",
 "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
-},
-{
-"nome": "TV Brasil Oeste",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/noqGfuy.png",
-"url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
 },
 {
 "nome": "TV BRICS Portuguese",
@@ -456,6 +438,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/IE7IZzi.png",
 "url": "https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8"
+},
+{
+"nome": "TVitape",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/XeqcwKe.png",
+"url": "https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8"
 },
 {
 "nome": "TVLatinaSat",
