@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-10T16:58",
+"atualizado": "2026-12-10T22:42",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -108,6 +108,12 @@
 "cat": "Notícias",
 "logo": "https://i.imgur.com/n0pxHo4.png",
 "url": "https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8"
+},
+{
+"nome": "1001 Noites",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/dWA9y2J.png",
+"url": "https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8"
 },
 {
 "nome": "Adesso TV",
@@ -272,12 +278,6 @@
 "url": "https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8"
 },
 {
-"nome": "SBT Interior",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/IkZfa4j.png",
-"url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8"
-},
-{
 "nome": "SBT Nova Mutum",
 "cat": "Variedades",
 "logo": "https://upload.wikimedia.org/wikipedia/pt/d/d0/Logotipo_do_SBT_Nova_Mutum.png",
@@ -318,6 +318,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/wM9xXhc.png",
 "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
+},
+{
+"nome": "TV BRICS Portuguese",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/vLpm8tN.png",
+"url": "https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8"
 },
 {
 "nome": "TV Caravelas",
