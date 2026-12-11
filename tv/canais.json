@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-11T05:05",
+"atualizado": "2026-12-11T11:02",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -120,6 +120,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/jl39ula.png",
 "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8"
+},
+{
+"nome": "Boas Novas",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/ZqhizdP.png",
+"url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8"
 },
 {
 "nome": "Catve FM",
@@ -266,12 +272,6 @@
 "url": "https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8"
 },
 {
-"nome": "SBT Interior",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/IkZfa4j.png",
-"url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8"
-},
-{
 "nome": "SBT Nacional",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/tc1ALuu.png",
@@ -312,6 +312,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/wM9xXhc.png",
 "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
+},
+{
+"nome": "TV Arapuan",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/3395A2h.png",
+"url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
 },
 {
 "nome": "TV BRICS Portuguese",
