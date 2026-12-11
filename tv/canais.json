@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-11T11:02",
+"atualizado": "2026-12-11T16:57",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -74,6 +74,12 @@
 "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8"
 },
 {
+"nome": "TV Brusque",
+"cat": "Notícias",
+"logo": "https://i.imgur.com/J2EAZPS.png",
+"url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8"
+},
+{
 "nome": "TV Camara (Brazil)",
 "cat": "Notícias",
 "logo": "https://i.imgur.com/Sdou1Ab.png",
@@ -126,6 +132,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/ZqhizdP.png",
 "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8"
+},
+{
+"nome": "Canal 25 Jundiai",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/7igGMwH.png",
+"url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8"
 },
 {
 "nome": "Catve FM",
@@ -186,6 +198,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/Md3xibE.png",
 "url": "https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8"
+},
+{
+"nome": "ElyTV",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/1eHNe91.png",
+"url": "https://stmv1.srvsite.com/ely/ely/playlist.m3u8"
 },
 {
 "nome": "EUTV",
@@ -294,6 +312,12 @@
 "cat": "Variedades",
 "logo": "https://i.ibb.co/8cKmCNm/ezgif-com-gif-maker.png",
 "url": "https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8"
+},
+{
+"nome": "TELE 6",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/p7tt72X.png",
+"url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8"
 },
 {
 "nome": "TV Aldeia",
@@ -570,12 +594,6 @@
 "cat": "Educação e Cultura",
 "logo": "https://raw.githubusercontent.com/daniloroxette/tvufop/refs/heads/main/images/tvufop_logo.png",
 "url": "https://app.tvufop.com.br/hls/tvufop.m3u8"
-},
-{
-"nome": "TVE RS",
-"cat": "Educação e Cultura",
-"logo": "https://i.imgur.com/MQ6lJpS.png",
-"url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8"
 },
 {
 "nome": "Unisul TV",
