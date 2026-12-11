@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-10T22:42",
+"atualizado": "2026-12-11T05:05",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -74,12 +74,6 @@
 "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8"
 },
 {
-"nome": "TV Brusque",
-"cat": "Notícias",
-"logo": "https://i.imgur.com/J2EAZPS.png",
-"url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8"
-},
-{
 "nome": "TV Camara (Brazil)",
 "cat": "Notícias",
 "logo": "https://i.imgur.com/Sdou1Ab.png",
@@ -126,12 +120,6 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/jl39ula.png",
 "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8"
-},
-{
-"nome": "Boas Novas",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/ZqhizdP.png",
-"url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8"
 },
 {
 "nome": "Catve FM",
@@ -278,6 +266,18 @@
 "url": "https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8"
 },
 {
+"nome": "SBT Interior",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/IkZfa4j.png",
+"url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8"
+},
+{
+"nome": "SBT Nacional",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/tc1ALuu.png",
+"url": "https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8"
+},
+{
 "nome": "SBT Nova Mutum",
 "cat": "Variedades",
 "logo": "https://upload.wikimedia.org/wikipedia/pt/d/d0/Logotipo_do_SBT_Nova_Mutum.png",
@@ -294,12 +294,6 @@
 "cat": "Variedades",
 "logo": "https://i.ibb.co/8cKmCNm/ezgif-com-gif-maker.png",
 "url": "https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8"
-},
-{
-"nome": "TELE 6",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/p7tt72X.png",
-"url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8"
 },
 {
 "nome": "TV Aldeia",
