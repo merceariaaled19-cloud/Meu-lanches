@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-11T16:57",
+"atualizado": "2026-12-11T22:34",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -74,22 +74,10 @@
 "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8"
 },
 {
-"nome": "TV Brusque",
-"cat": "Notícias",
-"logo": "https://i.imgur.com/J2EAZPS.png",
-"url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8"
-},
-{
 "nome": "TV Camara (Brazil)",
 "cat": "Notícias",
 "logo": "https://i.imgur.com/Sdou1Ab.png",
 "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
-},
-{
-"nome": "TV Sim Sao Mateus",
-"cat": "Notícias",
-"logo": "https://i.imgur.com/t5oUK3C.png",
-"url": "https://5cf4a2c2512a2.streamlock.net/8236/8236/playlist.m3u8"
 },
 {
 "nome": "TV Zoom",
@@ -254,12 +242,6 @@
 "url": "https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8"
 },
 {
-"nome": "Rede Brasil",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/TXJKwzZ.png",
-"url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8"
-},
-{
 "nome": "Rede Meio Norte",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/KVdTi0M.png",
@@ -342,6 +324,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/3395A2h.png",
 "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
+},
+{
+"nome": "TV Brasil Oeste",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/noqGfuy.png",
+"url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
 },
 {
 "nome": "TV BRICS Portuguese",
@@ -458,12 +446,6 @@
 "url": "https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8"
 },
 {
-"nome": "TVitape",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/XeqcwKe.png",
-"url": "https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8"
-},
-{
 "nome": "TVLatinaSat",
 "cat": "Variedades",
 "logo": "https://latinasat.com.br/logo.png",
@@ -530,6 +512,12 @@
 "url": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8"
 },
 {
+"nome": "Cartoon Network Latin America Brazil",
+"cat": "Infantil",
+"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+"url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8"
+},
+{
 "nome": "Gospel Cartoon",
 "cat": "Infantil",
 "logo": "https://i.imgur.com/yxjPno5.png",
@@ -594,6 +582,12 @@
 "cat": "Educação e Cultura",
 "logo": "https://raw.githubusercontent.com/daniloroxette/tvufop/refs/heads/main/images/tvufop_logo.png",
 "url": "https://app.tvufop.com.br/hls/tvufop.m3u8"
+},
+{
+"nome": "TVE RS",
+"cat": "Educação e Cultura",
+"logo": "https://i.imgur.com/MQ6lJpS.png",
+"url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8"
 },
 {
 "nome": "Unisul TV",
