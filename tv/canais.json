@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-11T22:34",
+"atualizado": "2026-12-12T04:54",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -74,6 +74,12 @@
 "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8"
 },
 {
+"nome": "TV Brusque",
+"cat": "Notícias",
+"logo": "https://i.imgur.com/J2EAZPS.png",
+"url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8"
+},
+{
 "nome": "TV Camara (Brazil)",
 "cat": "Notícias",
 "logo": "https://i.imgur.com/Sdou1Ab.png",
@@ -114,12 +120,6 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/jl39ula.png",
 "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8"
-},
-{
-"nome": "Boas Novas",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/ZqhizdP.png",
-"url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8"
 },
 {
 "nome": "Canal 25 Jundiai",
@@ -224,12 +224,6 @@
 "url": "https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8"
 },
 {
-"nome": "O Dia TV",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/1LUbAVP.png",
-"url": "https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8"
-},
-{
 "nome": "Petlovers TV",
 "cat": "Variedades",
 "logo": "https://petloverstv.com.br/storage/357/config/yqP4nOugWRxRFCmgLqXF4gRKyM9ybsAOfHgUaqPt.png",
@@ -240,6 +234,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/ZWFxlU1.png",
 "url": "https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8"
+},
+{
+"nome": "Rede Brasil",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/TXJKwzZ.png",
+"url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8"
 },
 {
 "nome": "Rede Meio Norte",
@@ -296,12 +296,6 @@
 "url": "https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8"
 },
 {
-"nome": "TELE 6",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/p7tt72X.png",
-"url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8"
-},
-{
 "nome": "TV Aldeia",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/rsfnv4Z.png",
@@ -318,18 +312,6 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/wM9xXhc.png",
 "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
-},
-{
-"nome": "TV Arapuan",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/3395A2h.png",
-"url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
-},
-{
-"nome": "TV Brasil Oeste",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/noqGfuy.png",
-"url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
 },
 {
 "nome": "TV BRICS Portuguese",
@@ -422,12 +404,6 @@
 "url": "https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8"
 },
 {
-"nome": "TV Sul Bahia",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/qM6nMWm.png",
-"url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8"
-},
-{
 "nome": "TV Vila Real",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/Z1uWe7g.png",
@@ -444,6 +420,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/IE7IZzi.png",
 "url": "https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8"
+},
+{
+"nome": "TVitape",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/XeqcwKe.png",
+"url": "https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8"
 },
 {
 "nome": "TVLatinaSat",
@@ -510,12 +492,6 @@
 "cat": "Filmes e Séries",
 "logo": "https://i.imgur.com/Ff5mj0o.png",
 "url": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8"
-},
-{
-"nome": "Cartoon Network Latin America Brazil",
-"cat": "Infantil",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-"url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8"
 },
 {
 "nome": "Gospel Cartoon",
@@ -1228,7 +1204,7 @@
 "ext": "https://pluto.tv/br/live-tv/625463563b8ddc0007134aeb"
 },
 {
-"nome": "NatureTime",
+"nome": "NatureTime BR",
 "cat": "Séries 24h",
 "logo": "https://images.pluto.tv/channels/681ba2ad93d3d19bcab47433/colorLogoPNG.png",
 "url": "",
