@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-13T05:33",
+"atualizado": "2026-12-13T10:51",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -324,6 +324,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/wM9xXhc.png",
 "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
+},
+{
+"nome": "TV Brasil Oeste",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/noqGfuy.png",
+"url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
 },
 {
 "nome": "TV BRICS Portuguese",
