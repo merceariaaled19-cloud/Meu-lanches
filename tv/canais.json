@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-13T16:30",
+"atualizado": "2026-12-13T22:31",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -230,6 +230,12 @@
 "url": "https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8"
 },
 {
+"nome": "O Dia TV",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/1LUbAVP.png",
+"url": "https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8"
+},
+{
 "nome": "Petlovers TV",
 "cat": "Variedades",
 "logo": "https://petloverstv.com.br/storage/357/config/yqP4nOugWRxRFCmgLqXF4gRKyM9ybsAOfHgUaqPt.png",
@@ -278,10 +284,10 @@
 "url": "https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8"
 },
 {
-"nome": "SBT Interior",
+"nome": "SBT Nacional",
 "cat": "Variedades",
-"logo": "https://i.imgur.com/IkZfa4j.png",
-"url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8"
+"logo": "https://i.imgur.com/tc1ALuu.png",
+"url": "https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8"
 },
 {
 "nome": "SBT Nova Mutum",
@@ -324,12 +330,6 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/wM9xXhc.png",
 "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
-},
-{
-"nome": "TV Brasil Oeste",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/noqGfuy.png",
-"url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
 },
 {
 "nome": "TV BRICS Portuguese",
