@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-15T05:08",
+"atualizado": "2026-12-15T11:04",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -302,18 +302,6 @@
 "url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8"
 },
 {
-"nome": "Rede Meio Norte",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/KVdTi0M.png",
-"url": "https://maystreaming.cloudecast.com/redemeio/index.m3u8"
-},
-{
-"nome": "Rede NGT",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/ZFN1R4B.png",
-"url": "https://isaocorp.cloudecast.com/ngt/index.m3u8"
-},
-{
 "nome": "Rede SPTV",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/kh3LGAP.png",
@@ -336,6 +324,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/D8R0Af4.png",
 "url": "https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8"
+},
+{
+"nome": "SBT Nacional",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/tc1ALuu.png",
+"url": "https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8"
 },
 {
 "nome": "SBT Nova Mutum",
@@ -392,12 +386,6 @@
 "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
 },
 {
-"nome": "TV Arapuan",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/3395A2h.png",
-"url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
-},
-{
 "nome": "TV Brasil Oeste",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/noqGfuy.png",
@@ -438,12 +426,6 @@
 "cat": "Variedades",
 "logo": "https://storage.googleapis.com/soultv-prod-media/media/brand/LOGO_TV_DIFUS%C3%83O_100x100px_doiivZN.png",
 "url": "https://tvdsoultv.acessaradios.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8"
-},
-{
-"nome": "TV Guara",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/8PErNBT.png",
-"url": "https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8"
 },
 {
 "nome": "TV Litoral RN",
@@ -506,12 +488,6 @@
 "url": "https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8"
 },
 {
-"nome": "TVCOM Maceio",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/IE7IZzi.png",
-"url": "https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8"
-},
-{
 "nome": "TVitape",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/XeqcwKe.png",
@@ -570,6 +546,12 @@
 "cat": "Esportes",
 "logo": "https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png",
 "url": "https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8"
+},
+{
+"nome": "+MaisUm",
+"cat": "Filmes e Séries",
+"logo": "https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png",
+"url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8"
 },
 {
 "nome": "Cinemax (Brazil)",
@@ -752,6 +734,12 @@
 "url": "https://br.conectmy.com.br/DespertarTV/index.m3u8"
 },
 {
+"nome": "Fonte TV",
+"cat": "Religiosos",
+"logo": "https://i.imgur.com/7q2BmNc.png",
+"url": "https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8"
+},
+{
 "nome": "Gospel Movie TV",
 "cat": "Religiosos",
 "logo": "https://i.imgur.com/cQN3nWt.png",
@@ -780,6 +768,12 @@
 "cat": "Religiosos",
 "logo": "https://i.imgur.com/PZhdHvf.png",
 "url": "https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8"
+},
+{
+"nome": "TV Mana Brasil",
+"cat": "Religiosos",
+"logo": "https://i.imgur.com/AFb712e.png",
+"url": "https://w1.manasat.com/tvmana-brasil/smil:tvmana-brasil.smil/playlist.m3u8"
 },
 {
 "nome": "TV Padre Cicero",
