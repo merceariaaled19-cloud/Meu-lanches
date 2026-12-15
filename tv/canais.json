@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-15T11:04",
+"atualizado": "2026-12-15T16:58",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -126,6 +126,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/ZqhizdP.png",
 "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8"
+},
+{
+"nome": "Canal 25 Jundiai",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/7igGMwH.png",
+"url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8"
 },
 {
 "nome": "Catve FM",
@@ -302,6 +308,18 @@
 "url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8"
 },
 {
+"nome": "Rede Meio Norte",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/KVdTi0M.png",
+"url": "https://maystreaming.cloudecast.com/redemeio/index.m3u8"
+},
+{
+"nome": "Rede NGT",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/ZFN1R4B.png",
+"url": "https://isaocorp.cloudecast.com/ngt/index.m3u8"
+},
+{
 "nome": "Rede SPTV",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/kh3LGAP.png",
@@ -324,6 +342,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/D8R0Af4.png",
 "url": "https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8"
+},
+{
+"nome": "SBT Interior",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/IkZfa4j.png",
+"url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8"
 },
 {
 "nome": "SBT Nacional",
@@ -360,6 +384,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/QpDkrmT.png",
 "url": "https://streaming.sattvgo.com.br/TCM_HD/playlist.m3u8"
+},
+{
+"nome": "TELE 6",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/p7tt72X.png",
+"url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8"
 },
 {
 "nome": "TNT Latin America Brazil",
@@ -428,6 +458,12 @@
 "url": "https://tvdsoultv.acessaradios.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8"
 },
 {
+"nome": "TV Guara",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/8PErNBT.png",
+"url": "https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8"
+},
+{
 "nome": "TV Litoral RN",
 "cat": "Variedades",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3e/TV_LITORAL_RN.jpg",
@@ -474,6 +510,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/f34CQIG.png",
 "url": "https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8"
+},
+{
+"nome": "TV Sul Bahia",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/qM6nMWm.png",
+"url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8"
 },
 {
 "nome": "TV Vila Real",
