@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-15T16:58",
+"atualizado": "2026-12-15T22:43",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -78,12 +78,6 @@
 "cat": "Notícias",
 "logo": "https://i.imgur.com/J2EAZPS.png",
 "url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8"
-},
-{
-"nome": "TV Camara (Brazil)",
-"cat": "Notícias",
-"logo": "https://i.imgur.com/Sdou1Ab.png",
-"url": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
 },
 {
 "nome": "TV Zoom",
@@ -344,12 +338,6 @@
 "url": "https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8"
 },
 {
-"nome": "SBT Interior",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/IkZfa4j.png",
-"url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8"
-},
-{
 "nome": "SBT Nacional",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/tc1ALuu.png",
@@ -488,12 +476,6 @@
 "url": "https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8"
 },
 {
-"nome": "TV Metropole",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/bJyjLpg.png",
-"url": "https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8"
-},
-{
 "nome": "TV Passo Fundo",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/QFE6TiV.png",
@@ -528,6 +510,12 @@
 "cat": "Variedades",
 "logo": "https://www.tvmaispet.com.br/images/tvpet-logo.png",
 "url": "https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8"
+},
+{
+"nome": "TVCOM Maceio",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/IE7IZzi.png",
+"url": "https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8"
 },
 {
 "nome": "TVitape",
