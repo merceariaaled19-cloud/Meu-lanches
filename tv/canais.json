@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-16T10:16",
+"atualizado": "2026-12-16T16:01",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -20,12 +20,6 @@
 "url": "https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8"
 },
 {
-"nome": "Canal 38",
-"cat": "Notícias",
-"logo": "https://i.imgur.com/co7TCWC.png",
-"url": "https://cdn.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8"
-},
-{
 "nome": "Canal Metropolitano de Noticias",
 "cat": "Notícias",
 "logo": "https://i.imgur.com/G0x4xqa.png",
@@ -36,12 +30,6 @@
 "cat": "Notícias",
 "logo": "https://i.imgur.com/lezIQyL.png",
 "url": "https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8"
-},
-{
-"nome": "Plena TV",
-"cat": "Notícias",
-"logo": "https://i.imgur.com/lH4RT7b.png",
-"url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8"
 },
 {
 "nome": "SBT News",
@@ -86,12 +74,6 @@
 "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
 },
 {
-"nome": "TV Zoom",
-"cat": "Notícias",
-"logo": "https://i.imgur.com/jCGrjf5.png",
-"url": "https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8"
-},
-{
 "nome": "TVideoNews",
 "cat": "Notícias",
 "logo": "https://i.imgur.com/vstHOYx.png",
@@ -110,12 +92,6 @@
 "url": "https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8"
 },
 {
-"nome": "Adesso TV",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/KgetM8j.png",
-"url": "https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8"
-},
-{
 "nome": "Animal Planet (Brazil) HD",
 "cat": "Variedades",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
@@ -126,12 +102,6 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/jl39ula.png",
 "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8"
-},
-{
-"nome": "Boas Novas",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/ZqhizdP.png",
-"url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8"
 },
 {
 "nome": "Canal 25 Jundiai",
@@ -308,12 +278,6 @@
 "url": "https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8"
 },
 {
-"nome": "Rede Brasil",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/TXJKwzZ.png",
-"url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8"
-},
-{
 "nome": "Rede Meio Norte",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/KVdTi0M.png",
@@ -386,6 +350,12 @@
 "url": "https://streaming.sattvgo.com.br/TCM_HD/playlist.m3u8"
 },
 {
+"nome": "TELE 6",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/p7tt72X.png",
+"url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8"
+},
+{
 "nome": "TNT Latin America Brazil",
 "cat": "Variedades",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",
@@ -408,12 +378,6 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/wM9xXhc.png",
 "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
-},
-{
-"nome": "TV Brasil Oeste",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/noqGfuy.png",
-"url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
 },
 {
 "nome": "TV BRICS Portuguese",
@@ -464,12 +428,6 @@
 "url": "https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8"
 },
 {
-"nome": "TV Litoral RN",
-"cat": "Variedades",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/3/3e/TV_LITORAL_RN.jpg",
-"url": "https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8"
-},
-{
 "nome": "TV Mais Marica",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/lgCRX7q.png",
@@ -518,12 +476,6 @@
 "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8"
 },
 {
-"nome": "TV Vila Real",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/Z1uWe7g.png",
-"url": "https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8"
-},
-{
 "nome": "TV+Pet",
 "cat": "Variedades",
 "logo": "https://www.tvmaispet.com.br/images/tvpet-logo.png",
@@ -546,12 +498,6 @@
 "cat": "Variedades",
 "logo": "https://latinasat.com.br/logo.png",
 "url": "https://www.latinasat.com.br/hls/live/stream/index.m3u8"
-},
-{
-"nome": "TVNBN",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/zoHBxn1.png",
-"url": "https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8"
 },
 {
 "nome": "UMA TV",
