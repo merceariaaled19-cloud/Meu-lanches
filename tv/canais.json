@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-15T22:43",
+"atualizado": "2026-12-16T04:06",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -80,10 +80,10 @@
 "url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8"
 },
 {
-"nome": "TV Zoom",
+"nome": "TV Camara (Brazil)",
 "cat": "Notícias",
-"logo": "https://i.imgur.com/jCGrjf5.png",
-"url": "https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8"
+"logo": "https://i.imgur.com/Sdou1Ab.png",
+"url": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
 },
 {
 "nome": "TVideoNews",
@@ -108,6 +108,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/KgetM8j.png",
 "url": "https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8"
+},
+{
+"nome": "Animal Planet (Brazil) HD",
+"cat": "Variedades",
+"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
+"url": "https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8"
 },
 {
 "nome": "Araruna TV",
@@ -338,6 +344,12 @@
 "url": "https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8"
 },
 {
+"nome": "SBT Interior",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/IkZfa4j.png",
+"url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8"
+},
+{
 "nome": "SBT Nacional",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/tc1ALuu.png",
@@ -374,12 +386,6 @@
 "url": "https://streaming.sattvgo.com.br/TCM_HD/playlist.m3u8"
 },
 {
-"nome": "TELE 6",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/p7tt72X.png",
-"url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8"
-},
-{
 "nome": "TNT Latin America Brazil",
 "cat": "Variedades",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",
@@ -402,12 +408,6 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/wM9xXhc.png",
 "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
-},
-{
-"nome": "TV Brasil Oeste",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/noqGfuy.png",
-"url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
 },
 {
 "nome": "TV BRICS Portuguese",
@@ -446,6 +446,12 @@
 "url": "https://tvdsoultv.acessaradios.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8"
 },
 {
+"nome": "TV Escola",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/OF6aGQj.png",
+"url": "https://streaming.sattvgo.com.br/TV_ESCOLA/playlist.m3u8"
+},
+{
 "nome": "TV Guara",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/8PErNBT.png",
@@ -474,6 +480,12 @@
 "cat": "Variedades",
 "logo": "https://i.postimg.cc/C57vfsDw/Whats-App-Image-2026-11-30-at-21-30-08.jpg",
 "url": "https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8"
+},
+{
+"nome": "TV Metropole",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/bJyjLpg.png",
+"url": "https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8"
 },
 {
 "nome": "TV Passo Fundo",
@@ -540,6 +552,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/m0RVb79.png",
 "url": "https://umatv.nuvemplay.live/hls/stream.m3u8"
+},
+{
+"nome": "Urban Docs",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/hOSHO1T.png",
+"url": "https://streaming.sattvgo.com.br/URBAN_DOCS/playlist.m3u8"
 },
 {
 "nome": "VEJA+ TV",
@@ -690,6 +708,12 @@
 "cat": "Infantil",
 "logo": "https://i.imgur.com/SRX6EPY.png",
 "url": "https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8"
+},
+{
+"nome": "Urban Kids",
+"cat": "Infantil",
+"logo": "https://i.imgur.com/bDIeiIH.png",
+"url": "https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8"
 },
 {
 "nome": "KpopTV Play",
