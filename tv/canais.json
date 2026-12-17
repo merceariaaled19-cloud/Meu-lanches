@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-17T01:51",
+"atualizado": "2026-12-17T10:14",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -428,12 +428,6 @@
 "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
 },
 {
-"nome": "TV Brasil Oeste",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/noqGfuy.png",
-"url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
-},
-{
 "nome": "TV BRICS Portuguese",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/vLpm8tN.png",
@@ -612,6 +606,12 @@
 "cat": "Esportes",
 "logo": "https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png",
 "url": "https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8"
+},
+{
+"nome": "+MaisUm",
+"cat": "Filmes e Séries",
+"logo": "https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png",
+"url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8"
 },
 {
 "nome": "Cinemax (Brazil)",
