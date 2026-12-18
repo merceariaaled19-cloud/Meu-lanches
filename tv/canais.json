@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T00:51",
+"atualizado": "2026-12-18T09:54",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -164,6 +164,12 @@
 "url": "https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8"
 },
 {
+"nome": "Cultura Fast",
+"cat": "Variedades",
+"logo": "https://i.ibb.co/HDv0ZPZ1/quadrada-3-pequeno-1723832301.png",
+"url": "https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8"
+},
+{
 "nome": "Demais TV",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/Md3xibE.png",
@@ -302,12 +308,6 @@
 "url": "https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8"
 },
 {
-"nome": "TELE 6",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/p7tt72X.png",
-"url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8"
-},
-{
 "nome": "TV Aldeia",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/rsfnv4Z.png",
@@ -330,12 +330,6 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/3395A2h.png",
 "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
-},
-{
-"nome": "TV Brasil Oeste",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/noqGfuy.png",
-"url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
 },
 {
 "nome": "TV BRICS Portuguese",
@@ -576,6 +570,12 @@
 "cat": "Educação e Cultura",
 "logo": "https://i.imgur.com/HZI0ilU.png",
 "url": "https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8"
+},
+{
+"nome": "TV UFOP",
+"cat": "Educação e Cultura",
+"logo": "https://raw.githubusercontent.com/daniloroxette/tvufop/refs/heads/main/images/tvufop_logo.png",
+"url": "https://app.tvufop.com.br/hls/tvufop.m3u8"
 },
 {
 "nome": "TVE RS",
