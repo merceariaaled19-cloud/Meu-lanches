@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-17T19:50",
+"atualizado": "2026-12-18T00:51",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -68,6 +68,12 @@
 "url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8"
 },
 {
+"nome": "TV A Folha",
+"cat": "Notícias",
+"logo": "https://i.imgur.com/I7XGMhj.png",
+"url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8"
+},
+{
 "nome": "TV Brusque",
 "cat": "Notícias",
 "logo": "https://i.imgur.com/J2EAZPS.png",
@@ -110,22 +116,10 @@
 "url": "https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8"
 },
 {
-"nome": "Animal Planet (Brazil) HD",
-"cat": "Variedades",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
-"url": "https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8"
-},
-{
 "nome": "Araruna TV",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/jl39ula.png",
 "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8"
-},
-{
-"nome": "Band RS",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/qgYBM8k.png",
-"url": "https://streaming.sattvgo.com.br/BAND_RS_HD/playlist.m3u8"
 },
 {
 "nome": "Boas Novas",
@@ -138,24 +132,6 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/7igGMwH.png",
 "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8"
-},
-{
-"nome": "Catve FM",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/w89yw36.png",
-"url": "https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8"
-},
-{
-"nome": "Catve Master TV",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/4m7Iazm.png",
-"url": "https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8"
-},
-{
-"nome": "Catve2",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/qiVfsfB.png",
-"url": "https://5b33b873179a2.streamlock.net:1443/catve2/catve2/playlist.m3u8"
 },
 {
 "nome": "Chroma TV",
@@ -188,46 +164,10 @@
 "url": "https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8"
 },
 {
-"nome": "Cultura Fast",
-"cat": "Variedades",
-"logo": "https://i.ibb.co/HDv0ZPZ1/quadrada-3-pequeno-1723832301.png",
-"url": "https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8"
-},
-{
 "nome": "Demais TV",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/Md3xibE.png",
 "url": "https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8"
-},
-{
-"nome": "Discovery Channel Latin America Brazil",
-"cat": "Variedades",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
-"url": "https://streaming.sattvgo.com.br/DISCOVERY_HD/playlist.m3u8"
-},
-{
-"nome": "Discovery Science Latin America Brazil",
-"cat": "Variedades",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png",
-"url": "https://streaming.sattvgo.com.br/DISCOVERY_SCIENCE_HD/playlist.m3u8"
-},
-{
-"nome": "Discovery Theater",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/T07gvEb.png",
-"url": "https://streaming.sattvgo.com.br/DISCOVERY_THEATER_HD/playlist.m3u8"
-},
-{
-"nome": "Discovery Turbo Latin America Brazil",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/1pQPxu3.png",
-"url": "https://streaming.sattvgo.com.br/DISCOVERY_TURBO_HD/playlist.m3u8"
-},
-{
-"nome": "Discovery World Brazil",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/yNFmUkE.png",
-"url": "https://streaming.sattvgo.com.br/DISCOVERY_WORLD_HD/playlist.m3u8"
 },
 {
 "nome": "ElyTV",
@@ -248,34 +188,10 @@
 "url": "https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8"
 },
 {
-"nome": "FashionTV (Brazil)",
+"nome": "Food Network Latin America Brazil",
 "cat": "Variedades",
-"logo": "https://i.imgur.com/cZWKyuM.png",
-"url": "https://streaming.sattvgo.com.br/FASHION_TV_HD/playlist.m3u8"
-},
-{
-"nome": "HBO Family",
-"cat": "Variedades",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png",
-"url": "https://streaming.sattvgo.com.br/HBO_FAMILY/playlist.m3u8"
-},
-{
-"nome": "HBO+",
-"cat": "Variedades",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png",
-"url": "https://streaming.sattvgo.com.br/HBO_PLUS/playlist.m3u8"
-},
-{
-"nome": "HGTV Latin America Brazil",
-"cat": "Variedades",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png",
-"url": "https://streaming.sattvgo.com.br/HGTV_HD/playlist.m3u8"
-},
-{
-"nome": "Investigation Discovery (Brazil)",
-"cat": "Variedades",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
-"url": "https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8"
+"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",
+"url": "https://cdn-6.nxplay.com.br/FOOD_NETWORK/index.m3u8"
 },
 {
 "nome": "L!ke",
@@ -344,12 +260,6 @@
 "url": "https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8"
 },
 {
-"nome": "Rede TV!",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/ZJgD38F.png",
-"url": "https://streaming.sattvgo.com.br/REDE_TV_HD/playlist.m3u8"
-},
-{
 "nome": "Rede TV! Mais",
 "cat": "Variedades",
 "logo": "https://i.ibb.co/F0Tm2WP/2103f4c07b851d64b4c96955765a9a95.png",
@@ -392,28 +302,10 @@
 "url": "https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8"
 },
 {
-"nome": "Space Brazil",
-"cat": "Variedades",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png",
-"url": "https://streaming.sattvgo.com.br/SPACE_HD/playlist.m3u8"
-},
-{
-"nome": "TCM Latin America Brazil",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/QpDkrmT.png",
-"url": "https://streaming.sattvgo.com.br/TCM_HD/playlist.m3u8"
-},
-{
 "nome": "TELE 6",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/p7tt72X.png",
 "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8"
-},
-{
-"nome": "TNT Latin America Brazil",
-"cat": "Variedades",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",
-"url": "https://streaming.sattvgo.com.br/TNT_HD/playlist.m3u8"
 },
 {
 "nome": "TV Aldeia",
@@ -438,6 +330,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/3395A2h.png",
 "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
+},
+{
+"nome": "TV Brasil Oeste",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/noqGfuy.png",
+"url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
 },
 {
 "nome": "TV BRICS Portuguese",
@@ -476,12 +374,6 @@
 "url": "https://tvdsoultv.acessaradios.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8"
 },
 {
-"nome": "TV Escola",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/OF6aGQj.png",
-"url": "https://streaming.sattvgo.com.br/TV_ESCOLA/playlist.m3u8"
-},
-{
 "nome": "TV Guara",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/8PErNBT.png",
@@ -504,12 +396,6 @@
 "cat": "Variedades",
 "logo": "https://i.postimg.cc/C57vfsDw/Whats-App-Image-2026-11-30-at-21-30-08.jpg",
 "url": "https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8"
-},
-{
-"nome": "TV Metropole",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/bJyjLpg.png",
-"url": "https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8"
 },
 {
 "nome": "TV Passo Fundo",
@@ -578,34 +464,10 @@
 "url": "https://umatv.nuvemplay.live/hls/stream.m3u8"
 },
 {
-"nome": "Urban Docs",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/hOSHO1T.png",
-"url": "https://streaming.sattvgo.com.br/URBAN_DOCS/playlist.m3u8"
-},
-{
 "nome": "VEJA+ TV",
 "cat": "Variedades",
 "logo": "",
 "url": "https://gpa-vja-samsungtvplus-br.otteravision.com/gpa/vja/vja.m3u8"
-},
-{
-"nome": "ESPN (Brazil) HD",
-"cat": "Esportes",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
-"url": "https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8"
-},
-{
-"nome": "ESPN 3 HD",
-"cat": "Esportes",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png",
-"url": "https://streaming.sattvgo.com.br/ESPN3_HD/playlist.m3u8"
-},
-{
-"nome": "ESPN 4 HD",
-"cat": "Esportes",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
-"url": "https://streaming.sattvgo.com.br/ESPN4_HD/playlist.m3u8"
 },
 {
 "nome": "FIFA+ Portuguese",
@@ -626,12 +488,6 @@
 "url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8"
 },
 {
-"nome": "Cinemax (Brazil)",
-"cat": "Filmes e Séries",
-"logo": "https://i.imgur.com/cZWoJWD.png",
-"url": "https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8"
-},
-{
 "nome": "Classique TV",
 "cat": "Filmes e Séries",
 "logo": "https://i.imgur.com/rHxcraT.png",
@@ -644,82 +500,16 @@
 "url": "https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8"
 },
 {
-"nome": "HBO (Brazil) HD",
-"cat": "Filmes e Séries",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
-"url": "https://streaming.sattvgo.com.br/HBO/playlist.m3u8"
-},
-{
-"nome": "HBO 2 (Brazil)",
-"cat": "Filmes e Séries",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png",
-"url": "https://streaming.sattvgo.com.br/HBO2/playlist.m3u8"
-},
-{
-"nome": "HBO Mundi",
-"cat": "Filmes e Séries",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/HBO_Mundi.svg/960px-HBO_Mundi.svg.png",
-"url": "https://streaming.sattvgo.com.br/HBO_MUNDI_HD/playlist.m3u8"
-},
-{
-"nome": "HBO Pop",
-"cat": "Filmes e Séries",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/960px-HBO_Pop.svg.png",
-"url": "https://streaming.sattvgo.com.br/HBO_POP_HD/playlist.m3u8"
-},
-{
-"nome": "HBO Signature",
-"cat": "Filmes e Séries",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png",
-"url": "https://streaming.sattvgo.com.br/HBO_SIGNATURE/playlist.m3u8"
-},
-{
 "nome": "MyTime Movie Network (Brazil)",
 "cat": "Filmes e Séries",
 "logo": "https://i.imgur.com/aiGQtzI.png",
 "url": "https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8"
 },
 {
-"nome": "TNT Novelas Brazil",
-"cat": "Filmes e Séries",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/TNT_Novelas_2025.svg/1920px-TNT_Novelas_2025.svg.png",
-"url": "https://streaming.sattvgo.com.br/TNT_NOVELAS/playlist.m3u8"
-},
-{
-"nome": "TNT Series Latin America Brazil",
-"cat": "Filmes e Séries",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png",
-"url": "https://streaming.sattvgo.com.br/TNT_SERIES/playlist.m3u8"
-},
-{
 "nome": "TV Series",
 "cat": "Filmes e Séries",
 "logo": "https://i.imgur.com/Ff5mj0o.png",
 "url": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8"
-},
-{
-"nome": "Warner Channel Brazil",
-"cat": "Filmes e Séries",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png",
-"url": "https://streaming.sattvgo.com.br/WARNER_HD/playlist.m3u8"
-},
-{
-"nome": "Cartoon Network Latin America Brazil",
-"cat": "Infantil",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-"url": "https://streaming.sattvgo.com.br/CARTOON_HD/playlist.m3u8"
-},
-{
-"nome": "Cartoonito Latin America Brazil",
-"cat": "Infantil",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
-"url": "https://streaming.sattvgo.com.br/BOOMERANG_HD/playlist.m3u8"
-},
-{
-"nome": "Discovery Kids Latin America Brazil",
-"cat": "Infantil",
-"logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
-"url": "https://streaming.sattvgo.com.br/DISCOVERY_KIDS_HD/playlist.m3u8"
 },
 {
 "nome": "DreamWorks Channel Latin America Brazil",
@@ -744,12 +534,6 @@
 "cat": "Infantil",
 "logo": "https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058",
 "url": "https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8"
-},
-{
-"nome": "Urban Kids",
-"cat": "Infantil",
-"logo": "https://i.imgur.com/bDIeiIH.png",
-"url": "https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8"
 },
 {
 "nome": "KpopTV Play",
@@ -792,12 +576,6 @@
 "cat": "Educação e Cultura",
 "logo": "https://i.imgur.com/HZI0ilU.png",
 "url": "https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8"
-},
-{
-"nome": "TV UFOP",
-"cat": "Educação e Cultura",
-"logo": "https://raw.githubusercontent.com/daniloroxette/tvufop/refs/heads/main/images/tvufop_logo.png",
-"url": "https://app.tvufop.com.br/hls/tvufop.m3u8"
 },
 {
 "nome": "TVE RS",
