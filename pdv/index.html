@@ -402,5 +402,6 @@ abrirDB().then(async function(){ var l=localStorage.getItem("pdv_logado"); if(l=
 if("serviceWorker" in navigator) navigator.serviceWorker.register("service-worker.js");
 window.addEventListener("beforeunload",function(e){ if(VENDA.itens.length){ e.preventDefault(); e.returnValue=""; } });
 </script>
+<script src="entregas-sync.js?v=1"></script>
 </body>
 </html>
