@@ -59,7 +59,10 @@
  '#topo input{border-color:#7c3aed!important;background:#12052a!important}',
  '.btn{background:#ff3fa4!important;color:#fff!important}',
  'button[onclick*="iniciarMic"]{background:#7c3aed!important;min-width:56px}',
- '#lista{background:rgba(20,6,40,.85)!important;border-right:2px solid #3b1a6e!important}',
+ '#lista{display:none!important;position:fixed!important;z-index:9300;top:78px;left:18%;width:64%!important;max-height:calc(100% - 100px);overflow:auto;background:rgba(20,6,40,.97)!important;border:3px solid #ff3fa4!important;border-radius:16px;padding:10px!important;box-shadow:0 10px 40px #000}',
+ 'body.tkBusca #lista{display:block!important}#lista:before{content:"🎵 Escolha a música (OK toca • Voltar fecha)";display:block;color:#ffd54a;font-weight:bold;font-size:18px;margin:2px 4px 10px}',
+ '#lista .item:focus{outline:4px solid #ffd54a!important;outline-offset:2px}#layout{display:block!important}#player-area{width:100%!important;height:100%!important}',
+ '#tkAbreLista{background:#7c3aed!important;white-space:nowrap}#tkAbreLista:focus,#topo .btn:focus{outline:4px solid #ffd54a}',
  '.item{background:#1e0b3d!important;border:1px solid #3b1a6e}.item.ativo,.item:focus{background:#4a1d8a!important;border-color:#ff3fa4}',
  '#letra-box{background:linear-gradient(#0b0418,#2a0a55)!important;color:#ffd54a;text-shadow:none!important}',
  '#placar{background:#14062b!important;border-top:3px solid #ff3fa4!important}.score{color:#ffd54a!important}',
@@ -76,15 +79,17 @@
  '#tkSub{color:#ffd54a;font-size:4.5vmin;opacity:0;animation:tkSub .6s 1.6s forwards}@keyframes tkSub{to{opacity:1}}',
  '.tkLuz{position:absolute;top:-10%;width:30vw;height:130%;background:linear-gradient(transparent,rgba(255,63,164,.25),transparent);transform-origin:top;animation:tkLuz 2.4s ease-in-out infinite alternate}@keyframes tkLuz{from{transform:rotate(-25deg)}to{transform:rotate(25deg)}}',
  /* QR e recados */
- '#player{width:calc(100% - 132px)!important}#player-area{background:#0b0418!important}#tkQR{position:absolute;top:8px;right:6px;z-index:20;background:#fff;border-radius:10px;padding:5px;text-align:center;color:#2a0a55;font:bold 11px Arial;width:118px}',
+ '#player{width:100%!important;height:74%!important}#letra-box{height:13%!important;font-size:24px!important}#placar{height:13%!important}#player-area{background:#0b0418!important}#tkQR{position:absolute;top:8px;right:6px;z-index:20;background:#fff;border-radius:10px;padding:5px;text-align:center;color:#2a0a55;font:bold 11px Arial;width:118px}',
  '#tkQR img{width:108px;height:108px;display:block}',
- '#tkFeed{position:absolute;left:10px;top:10px;right:140px;z-index:21;display:flex;flex-direction:column;gap:6px;max-width:60%;pointer-events:none}',
+ '#tkMicQR{position:absolute;top:8px;left:6px;z-index:20;background:#fff;border-radius:10px;padding:5px;text-align:center;color:#2a0a55;font:bold 11px Arial;width:118px}#tkMicQR img{width:108px;height:108px;display:block}',
+ '#tkMicSt{position:absolute;top:158px;left:6px;width:120px;z-index:20;background:rgba(20,6,40,.9);border:1px solid #2ee59d;border-radius:10px;padding:5px;color:#fff;font:11px Arial;display:none}#tkMicSt b{color:#2ee59d;display:block;margin-bottom:3px}',
+ '#tkFeed{position:absolute;left:140px;top:10px;right:140px;z-index:21;display:flex;flex-direction:column;gap:6px;max-width:60%;pointer-events:none}',
  '.tkMsg{background:rgba(20,6,40,.88);border:2px solid #ff3fa4;color:#fff;padding:6px 12px;border-radius:16px;font-size:20px;font-weight:bold;transition:opacity .8s}',
  '.tkMsg b{color:#ffd54a}',
  '.tkFig{position:absolute;z-index:22;font-size:64px;pointer-events:none;transition:transform 3s linear,opacity 3s}',
  '#tkCont{position:fixed;top:0;left:0;right:0;bottom:0;width:100%;height:100%;z-index:9500;background:radial-gradient(circle at 50% 45%,#5b1aa8,#14002b 72%);display:none;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center}#tkCont .t{font-size:4vmin;color:#ffd54a;font-weight:bold;letter-spacing:.4vmin}#tkCont .q{font-size:10vmin;font-weight:900;margin:1vmin 0}#tkCont .m{font-size:3.6vmin;opacity:.85;max-width:80%}#tkCont .n{font-size:22vmin;font-weight:900;color:#ff3fa4;line-height:1.1}',
- '#tkFila{position:absolute;top:190px;right:6px;width:120px;z-index:20;background:rgba(20,6,40,.9);border:1px solid #ff3fa4;border-radius:10px;padding:5px;color:#fff;font:11px Arial;display:none}#tkFila b{color:#ffd54a;display:block;margin-bottom:3px}#tkFila div{margin-bottom:3px;line-height:1.2}',
- '#tkVoto{position:absolute;top:150px;right:6px;width:120px;text-align:center;z-index:20;background:rgba(20,6,40,.88);color:#ffd54a;border-radius:10px;padding:4px 8px;font:bold 14px Arial;display:none}',
+ '#tkFila{position:absolute;top:196px;right:6px;width:120px;z-index:20;background:rgba(20,6,40,.9);border:1px solid #ff3fa4;border-radius:10px;padding:5px;color:#fff;font:11px Arial;display:none}#tkFila b{color:#ffd54a;display:block;margin-bottom:3px}#tkFila div{margin-bottom:3px;line-height:1.2}',
+ '#tkVoto{position:absolute;top:158px;right:6px;width:120px;text-align:center;z-index:20;background:rgba(20,6,40,.88);color:#ffd54a;border-radius:10px;padding:4px 8px;font:bold 14px Arial;display:none}',
  /* nota final */
  '#tkFinal{position:fixed;top:0;left:0;right:0;bottom:0;width:100%;height:100%;z-index:9000;background:rgba(11,4,24,.92);display:none;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center}',
  '#tkFinal .n{font-size:22vmin;font-weight:900;color:#ffd54a;line-height:1}',
@@ -215,4 +220,106 @@
  }
  montaQR();
  ouvir();
+})();
+/* TudoOkê TV - lista de músicas em painel sobreposto (busca pelo controle) - ES5 */
+(function(){
+ if(window.__tkPainel)return;window.__tkPainel=1;
+ var $=function(i){return document.getElementById(i)};
+ var B=document.body,lista=$('lista'),empilhou=false;
+ function aberto(){return /(^| )tkBusca( |$)/.test(B.className);}
+ function itens(){return lista?lista.querySelectorAll('.item'):[];}
+ function focaPrimeiro(n){n=n||0;var it=itens();if(it.length){var a=lista.querySelector('.item.ativo');(a||it[0]).focus();return;}if(n<40)setTimeout(function(){if(aberto())focaPrimeiro(n+1);},250);}
+ function abre(){if(!lista)return;if(!aberto())B.className=(B.className+' tkBusca').replace(/^ /,'');if(!empilhou){try{history.pushState({tkLista:1},'');empilhou=true;}catch(e){}}focaPrimeiro(0);}
+ function fecha(volta){if(!aberto())return;B.className=B.className.replace(/(^| )tkBusca/g,'');var a=document.activeElement;if(a&&lista.contains(a))a.blur();if(volta!==false&&empilhou){empilhou=false;try{history.back();}catch(e){}}}
+ window.tkAbreLista=abre;window.tkFechaLista=fecha;
+ window.addEventListener('popstate',function(){if(empilhou){empilhou=false;fecha(false);}});
+ /* buscar abre o painel; tocar fecha */
+ var ob=window.buscar;if(typeof ob==='function'){window.buscar=function(){var r=ob.apply(this,arguments);abre();return r;};}
+ var ot=window.tocar;if(typeof ot==='function'){window.tocar=function(){fecha();return ot.apply(this,arguments);};}
+ /* botão para reabrir a lista */
+ var topo=$('topo'),fb=$('form-busca');
+ if(topo&&!$('tkAbreLista')){var bt=document.createElement('button');bt.id='tkAbreLista';bt.className='btn';bt.type='button';bt.textContent='🎵 Músicas';bt.onclick=function(){abre();};if(fb&&fb.nextSibling)topo.insertBefore(bt,fb.nextSibling);else topo.appendChild(bt);}
+ /* controle remoto dentro do painel */
+ document.addEventListener('keydown',function(e){
+  if(!aberto())return;var k=e.keyCode,a=document.activeElement,it=itens(),i=-1,j;
+  for(j=0;j<it.length;j++)if(it[j]===a)i=j;
+  if(k==27||k==8&&a&&a.tagName!=='INPUT'){e.preventDefault();fecha();return;}
+  if(i<0){if((k==40||k==38)&&it.length&&!(a&&a.id==='busca')){e.preventDefault();it[0].focus();}return;}
+  if(k==40){e.preventDefault();if(i+1<it.length)it[i+1].focus();}
+  else if(k==38){e.preventDefault();if(i>0)it[i-1].focus();else{var bu=$('busca');if(bu)bu.focus();}}
+  else if(k==37||k==39){e.preventDefault();}
+  else if(k==23){e.preventDefault();it[i].click();}
+  if(document.activeElement&&document.activeElement.scrollIntoView&&lista.contains(document.activeElement)){try{document.activeElement.scrollIntoView({block:'nearest'});}catch(x){document.activeElement.scrollIntoView(false);}}
+ },true);
+ /* clicar fora fecha */
+ document.addEventListener('mousedown',function(e){if(aberto()&&lista&&!lista.contains(e.target)&&!(e.target&&(e.target.id==='tkAbreLista'||e.target.id==='busca'||(e.target.closest&&e.target.closest('#form-busca')))))fecha();},true);
+ /* na abertura: se nada toca, mostra as músicas pra escolher */
+ setTimeout(function(){var nada=(typeof atual==='undefined'||atual<0);var lic=$('tkLic');if(nada&&!(lic&&lic.style.display==='flex'))abre();},4500);
+})();
+/* TudoOkê TV - celular vira microfone (WebRTC áudio, sinal pelo ntfy.sh) - ES5 */
+(function(){
+ if(window.__tkMicTV)return;window.__tkMicTV=1;
+ var $=function(i){return document.getElementById(i)};
+ var MICPG='https://merceariaaled19-cloud.github.io/Meu-lanches/tudooke-tv/mic.html';
+ var sala='';try{sala=localStorage.tkSala||'';}catch(e){}
+ if(!sala){var ab='abcdefghjkmnpqrstuvwxyz23456789';for(var q=0;q<6;q++)sala+=ab.charAt(Math.floor(Math.random()*ab.length));try{localStorage.tkSala=sala;}catch(e){}}
+ var TOP='https://ntfy.sh/tudooke-'+sala+'-mic';
+ var U='6dff73deecf7b62d9ae1759e',C='7J1gl21x+BQziEO1';
+ var ICE={iceServers:[{urls:'stun:stun.l.google.com:19302'},{urls:'stun:stun.relay.metered.ca:80'},{urls:'turn:global.relay.metered.ca:80',username:U,credential:C},{urls:'turn:global.relay.metered.ca:80?transport=tcp',username:U,credential:C},{urls:'turn:global.relay.metered.ca:443',username:U,credential:C},{urls:'turns:global.relay.metered.ca:443?transport=tcp',username:U,credential:C}]};
+ var PC=window.RTCPeerConnection||window.webkitRTCPeerConnection;
+ var SD=window.RTCSessionDescription;
+ var pa=$('player-area'),peers={},MAX=4;
+ /* QR do microfone (esquerda) */
+ var st=document.createElement('div');st.id='tkMicSt';
+ if(pa&&!$('tkMicQR')){var qd=document.createElement('div');qd.id='tkMicQR';var im=document.createElement('img');im.alt='QR microfone';im.src='https://api.qrserver.com/v1/create-qr-code/?size=216x216&margin=4&data='+encodeURIComponent(MICPG+'?s='+sala);var tx=document.createElement('div');tx.textContent=PC?'🎤 Celular vira microfone!':'🎤 Microfone pelo celular indisponível nesta TV';qd.appendChild(im);qd.appendChild(tx);pa.appendChild(qd);pa.appendChild(st);}
+ function mostra(){var n=[],k;for(k in peers)if(peers[k].ok)n.push(peers[k].nome);if(!n.length){st.style.display='none';return;}st.style.display='block';st.innerHTML='';var b=document.createElement('b');b.textContent='🎤 No microfone';st.appendChild(b);for(var i=0;i<n.length;i++){var d=document.createElement('div');d.textContent=n[i];st.appendChild(d);}}
+ function post(txt){try{var x=new XMLHttpRequest();x.open('POST',TOP,true);x.send(txt);}catch(e){}}
+ var seq=0;
+ function envia(o){o.de='tv';var s=JSON.stringify(o);if(s.length<=3000){post(s);return;}var k='t'+Date.now().toString(36)+(seq++),n=Math.ceil(s.length/3000),i;for(i=0;i<n;i++)post(JSON.stringify({t:'p',de:'tv',k:k,i:i,n:n,s:s.substr(i*3000,3000)}));}
+ var partes={};
+ function junta(d){var b=partes[d.k]||(partes[d.k]={n:d.n,l:[],c:0});if(b.l[d.i]==null){b.l[d.i]=d.s;b.c++;}if(b.c<b.n)return null;delete partes[d.k];try{return JSON.parse(b.l.join(''));}catch(e){return null;}}
+ function liga(stream,id){
+  /* toca a voz no som da TV */
+  var au=document.createElement('audio');au.autoplay=true;au.setAttribute('playsinline','');au.style.display='none';
+  try{if('srcObject' in au)au.srcObject=stream;else au.src=(window.URL||window.webkitURL).createObjectURL(stream);}catch(e){try{au.src=(window.URL||window.webkitURL).createObjectURL(stream);}catch(x){}}
+  document.body.appendChild(au);try{var pr=au.play();if(pr&&pr.then)pr.then(null,function(){});}catch(e){}
+  peers[id].au=au;
+  /* alimenta a barra de voz / nota */
+  try{
+   if(typeof audioCtx==='undefined'||!audioCtx){audioCtx=new (window.AudioContext||window.webkitAudioContext)();}
+   if(typeof analyser==='undefined'||!analyser){analyser=audioCtx.createAnalyser();analyser.fftSize=256;}
+   var src=audioCtx.createMediaStreamSource(stream);src.connect(analyser);peers[id].src=src;
+   if(audioCtx.resume)audioCtx.resume();
+   if(!micAtivo){micAtivo=true;try{var sm=$('statusMic');if(sm)sm.innerText='Mic ON - Celular';}catch(e){}if(typeof analisarVoz==='function')analisarVoz(0);}
+  }catch(e){}
+ }
+ function fecha(id){var p=peers[id];if(!p)return;delete peers[id];try{p.pc.close();}catch(e){}try{if(p.au){p.au.pause();p.au.parentNode.removeChild(p.au);}}catch(e){}try{if(p.src)p.src.disconnect();}catch(e){}mostra();}
+ function oferta(d){
+  var id=String(d.id||'').slice(0,20),nome=String(d.nome||'Microfone').replace(/\s+/g,' ').slice(0,14);if(!id||!d.sdp)return;
+  if(!PC||!SD){envia({t:'erro',para:id,m:'Esta TV Box é antiga e não aceita microfone pelo celular.'});return;}
+  if(peers[id])fecha(id);
+  var n=0,k;for(k in peers)n++;if(n>=MAX){envia({t:'erro',para:id,m:'Já tem '+MAX+' microfones ligados. Desligue um.'});return;}
+  var pc;try{pc=new PC(ICE);}catch(e){envia({t:'erro',para:id,m:'A TV não conseguiu abrir o microfone.'});return;}
+  var p=peers[id]={pc:pc,nome:nome,ok:false},foi=false;
+  function manda(){if(foi||!peers[id])return;foi=true;var l=pc.localDescription;if(l)envia({t:'answer',para:id,sdp:l.sdp});}
+  function erro(){envia({t:'erro',para:id,m:'Não deu pra ligar. Tenta de novo.'});fecha(id);}
+  var tem=false;
+  pc.ontrack=function(e){if(tem)return;tem=true;liga(e.streams&&e.streams[0]?e.streams[0]:new MediaStream([e.track]),id);};
+  pc.onaddstream=function(e){if(tem)return;tem=true;liga(e.stream,id);};
+  pc.onicecandidate=function(e){if(!e.candidate)manda();};
+  pc.oniceconnectionstatechange=function(){var s=pc.iceConnectionState;if(!peers[id])return;
+   if(s==='connected'||s==='completed'){p.ok=true;mostra();clearTimeout(p.tq);}
+   else if(s==='failed'||s==='closed'){fecha(id);}
+   else if(s==='disconnected'){clearTimeout(p.tq);p.tq=setTimeout(function(){if(peers[id]&&pc.iceConnectionState==='disconnected')fecha(id);},10000);}};
+  pc.setRemoteDescription(new SD({type:'offer',sdp:d.sdp}),function(){
+   pc.createAnswer(function(a){pc.setLocalDescription(a,function(){setTimeout(manda,2500);},erro);},erro);
+  },erro);
+ }
+ function trata(d){if(!d||d.de==='tv')return;if(d.t==='p'){d=junta(d);if(!d||d.de==='tv')return;}
+  if(d.t==='offer')oferta(d);else if(d.t==='tchau')fecha(String(d.id||''));
+  else if(d.t==='oi')envia({t:'tv',para:String(d.id||''),rtc:!!PC});}
+ var vistos={};
+ function ouvir(){try{var es=new EventSource(TOP+'/sse');es.onmessage=function(ev){try{var m=JSON.parse(ev.data);if(m.event!=='message'||vistos[m.id])return;vistos[m.id]=1;trata(JSON.parse(m.message));}catch(x){}};}catch(e){}}
+ ouvir();
+ window.tkMicTV={peers:peers,sala:sala};
 })();

@@ -1,0 +1,86 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>TudoOkê - Microfone</title><link rel="icon" href="icon-192.png"><meta name="theme-color" content="#14002b">
+<style>
+*{box-sizing:border-box}html,body{height:100%}body{margin:0;font-family:Arial,sans-serif;background:radial-gradient(circle at 50% 0,#5b1aa8,#14002b 75%);color:#fff;padding:16px;display:flex;flex-direction:column;align-items:center;text-align:center}
+h1{margin:6px 0 2px;font-size:26px}h1 span{color:#ffd54a}
+#st{font-size:15px;opacity:.9;min-height:40px;margin:6px 0 10px;max-width:420px}
+.card{width:100%;max-width:420px;background:rgba(20,6,40,.85);border:2px solid #3b1a6e;border-radius:16px;padding:14px;margin-bottom:12px}
+input{width:100%;padding:13px;border-radius:10px;border:2px solid #7c3aed;background:#12052a;color:#fff;font-size:16px;text-align:center}
+#bMic{width:230px;height:230px;border-radius:50%;border:6px solid #ffd54a;background:radial-gradient(circle at 50% 35%,#ff6fbf,#ff3fa4 55%,#b3006b);color:#fff;font-size:22px;font-weight:bold;box-shadow:0 0 40px rgba(255,63,164,.6);margin:8px auto 14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+#bMic .i{font-size:72px;line-height:1}#bMic:active{transform:scale(.96)}
+#bMic.on{background:radial-gradient(circle at 50% 35%,#5ff5b8,#16a34a 60%,#0b5f2a);border-color:#2ee59d;animation:pulsa 1.4s ease-in-out infinite}
+#bMic.esp{background:radial-gradient(circle at 50% 35%,#a98bff,#7c3aed 60%,#3b1a6e);border-color:#a98bff}
+@keyframes pulsa{0%,100%{box-shadow:0 0 25px rgba(46,229,157,.5)}50%{box-shadow:0 0 60px rgba(46,229,157,.9)}}
+#nivel{width:100%;max-width:420px;height:18px;background:#1e0b3d;border-radius:10px;overflow:hidden;border:1px solid #3b1a6e;margin-bottom:12px}#nivel div{height:100%;width:0;background:linear-gradient(90deg,#7c3aed,#ff3fa4,#ffd54a)}
+#bOff{width:100%;max-width:420px;padding:15px;border:none;border-radius:12px;background:#3b1a6e;color:#fff;font-weight:bold;font-size:17px;display:none;margin-bottom:12px}
+label{display:flex;gap:10px;align-items:center;text-align:left;font-size:14px}label input{width:24px;height:24px;flex-shrink:0}
+small{opacity:.7;font-size:12px;display:block;margin-top:6px}
+</style></head><body>
+<h1>🎤 Tudo<span>Okê</span></h1>
+<div id="st">Toque no botão para o seu celular virar microfone da TV.</div>
+<div class="card"><input id="nome" maxlength="14" placeholder="Seu nome (aparece na TV)"></div>
+<button id="bMic"><span class="i">🎤</span><span id="bTx">Ligar microfone</span></button>
+<div id="nivel"><div id="nv"></div></div>
+<button id="bOff">⏹ Desligar microfone</button>
+<div class="card"><label><input type="checkbox" id="semFiltro"> Som de estúdio (tira o filtro de eco). Só use com fone ou longe da TV, senão dá microfonia.</label>
+<small>Dica: fique um pouco longe da caixa de som e não aponte o celular pra TV. A voz sai na TV com um pequeno atraso.</small></div>
+<script>
+var Q=new URLSearchParams(location.search),sala=(Q.get('s')||Q.get('tv')||'').toLowerCase().replace(/[^a-z0-9]/g,'');
+var TOP='https://ntfy.sh/tudooke-'+sala+'-mic',$=function(i){return document.getElementById(i)};
+var U='6dff73deecf7b62d9ae1759e',C='7J1gl21x+BQziEO1';
+var ICE={iceServers:[{urls:'stun:stun.l.google.com:19302'},{urls:'stun:stun.relay.metered.ca:80'},{urls:'turn:global.relay.metered.ca:80',username:U,credential:C},{urls:'turn:global.relay.metered.ca:80?transport=tcp',username:U,credential:C},{urls:'turn:global.relay.metered.ca:443',username:U,credential:C},{urls:'turns:global.relay.metered.ca:443?transport=tcp',username:U,credential:C}]};
+var eu=Math.random().toString(36).slice(2,10),pc=null,stream=null,es=null,ctx=null,an=null,tempo=null,tent=0,ligado=false,vistos={},partes={},seq=0,wl=null;
+$('nome').value=localStorage.tkNome||'';$('nome').oninput=function(){localStorage.tkNome=this.value};
+$('semFiltro').checked=localStorage.tkMicSemFiltro==='1';$('semFiltro').onchange=function(){localStorage.tkMicSemFiltro=this.checked?'1':'0';if(stream)status('Vale na próxima vez que ligar o microfone.')};
+function status(t){$('st').textContent=t}
+function botao(cl,tx){$('bMic').className=cl;$('bTx').textContent=tx;$('bOff').style.display=cl?'block':'none'}
+function post(t){return fetch(TOP,{method:'POST',body:t}).catch(function(){})}
+function envia(o){o.id=eu;var s=JSON.stringify(o);if(s.length<=3000)return post(s);var k='c'+eu+(seq++),n=Math.ceil(s.length/3000),p=[];for(var i=0;i<n;i++)p.push(post(JSON.stringify({t:'p',id:eu,k:k,i:i,n:n,s:s.substr(i*3000,3000)})));return Promise.all(p)}
+function junta(d){var b=partes[d.k]||(partes[d.k]={n:d.n,l:[],c:0});if(b.l[d.i]==null){b.l[d.i]=d.s;b.c++}if(b.c<b.n)return null;delete partes[d.k];try{return JSON.parse(b.l.join(''))}catch(e){return null}}
+function ouvir(){return new Promise(function(ok){if(es&&es.readyState===1)return ok();try{if(es)es.close()}catch(e){}es=new EventSource(TOP+'/sse');var f=0;es.onopen=function(){if(!f){f=1;ok()}};setTimeout(function(){if(!f){f=1;ok()}},5000);
+ es.onmessage=function(ev){try{var m=JSON.parse(ev.data);if(m.event!=='message'||vistos[m.id])return;vistos[m.id]=1;var d=JSON.parse(m.message);if(d.de!=='tv')return;if(d.t==='p'){d=junta(d);if(!d)return}if(d.para!==eu)return;trata(d)}catch(x){}}})}
+function trata(d){
+ if(d.t==='answer'&&pc&&pc.signalingState==='have-local-offer'){clearTimeout(tempo);status('Conectando o som...');pc.setRemoteDescription({type:'answer',sdp:d.sdp}).catch(function(){falhou('Não deu pra ligar. Toque de novo.')});
+  tempo=setTimeout(function(){if(!ligado)falhou('A ligação não completou. Confira a internet e toque de novo.')},20000)}
+ else if(d.t==='erro'){clearTimeout(tempo);falhou(d.m||'A TV recusou o microfone.')}
+}
+function nivel(){if(!an)return;var a=new Uint8Array(an.fftSize);an.getByteTimeDomainData(a);var m=0;for(var i=0;i<a.length;i++){var v=Math.abs(a[i]-128);if(v>m)m=v}$('nv').style.width=Math.min(100,m/90*100)+'%';requestAnimationFrame(nivel)}
+async function liga(){
+ if(!sala){status('Escaneie o QR code do microfone que aparece na TV.');return}
+ if(pc)return;
+ if(!window.RTCPeerConnection||!navigator.mediaDevices){status('Este celular não aceita microfone pela internet. Atualize o Chrome.');return}
+ botao('esp','Ligando...');status('Permita o microfone quando o celular pedir.');
+ var semF=$('semFiltro').checked;
+ try{stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:!semF,noiseSuppression:!semF,autoGainControl:true,channelCount:1,latency:0}})}
+ catch(e){botao('','Ligar microfone');status('O microfone foi bloqueado. Toque no cadeado ao lado do endereço e permita o microfone.');stream=null;return}
+ try{ctx=new (window.AudioContext||window.webkitAudioContext)();an=ctx.createAnalyser();an.fftSize=512;ctx.createMediaStreamSource(stream).connect(an);nivel()}catch(e){}
+ try{if(navigator.wakeLock)wl=await navigator.wakeLock.request('screen')}catch(e){}
+ status('Procurando a TV...');
+ await ouvir();
+ pc=new RTCPeerConnection(ICE);
+ stream.getTracks().forEach(function(t){pc.addTrack(t,stream)});
+ pc.oniceconnectionstatechange=function(){var s=pc&&pc.iceConnectionState;
+  if(s==='connected'||s==='completed'){ligado=true;tent=0;clearTimeout(tempo);botao('on','Microfone LIGADO');status('✅ Pode cantar! Sua voz está saindo na TV.')}
+  else if(s==='failed'){ligado=false;falhou('A ligação caiu. Toque no botão para ligar de novo.')}
+  else if(s==='disconnected'){status('Sinal fraco... tentando manter a ligação.')}};
+ var of=await pc.createOffer({offerToReceiveAudio:false});
+ of=new RTCSessionDescription({type:'offer',sdp:of.sdp.replace(/a=fmtp:111 ([^\r\n]*)/,function(m,x){return 'a=fmtp:111 '+x+(x.indexOf('usedtx')<0?';usedtx=0':'')})});
+ await pc.setLocalDescription(of);
+ await new Promise(function(ok){if(pc.iceGatheringState==='complete')return ok();var t=setTimeout(ok,2500);pc.onicegatheringstatechange=function(){if(pc&&pc.iceGatheringState==='complete'){clearTimeout(t);ok()}}});
+ if(!pc)return;
+ status('Chamando a TV...');
+ await envia({t:'offer',nome:($('nome').value||'Microfone').slice(0,14),sdp:pc.localDescription.sdp});
+ tempo=setTimeout(function(){if(ligado)return;if(tent<1){tent++;limpa(true);liga()}else falhou('A TV não respondeu. Veja se o TudoOkê está aberto na TV e escaneie o QR de novo.')},15000);
+}
+function limpa(manterStream){clearTimeout(tempo);ligado=false;if(pc){try{pc.close()}catch(e){}pc=null}
+ if(!manterStream){if(stream)stream.getTracks().forEach(function(t){t.stop()});stream=null;an=null;try{if(ctx)ctx.close()}catch(e){}ctx=null;$('nv').style.width='0';try{if(wl)wl.release()}catch(e){}wl=null}
+ else{if(stream)stream.getTracks().forEach(function(t){t.stop()});stream=null;an=null;try{if(ctx)ctx.close()}catch(e){}ctx=null}}
+function falhou(t){limpa();botao('','Ligar microfone');status(t)}
+function desliga(){if(pc)envia({t:'tchau'});limpa();botao('','Ligar microfone');status('Microfone desligado. Toque para ligar de novo.')}
+$('bMic').onclick=function(){if(!pc)liga().catch(function(){falhou('Não deu pra ligar. Toque de novo.')})};
+$('bOff').onclick=desliga;
+window.addEventListener('pagehide',function(){if(pc){try{navigator.sendBeacon(TOP,JSON.stringify({t:'tchau',id:eu}))}catch(e){}}});
+if(!sala)status('Escaneie o QR code do microfone que aparece na TV.');
+window.voltarDentro=function(){if(pc){desliga();return true}return false};
+</script><script src="confirma-sair.js?v=1"></script><script src="voltar-pergunta.js?v=2" data-nome="Microfone TudoOkê"></script>
+</body></html>
