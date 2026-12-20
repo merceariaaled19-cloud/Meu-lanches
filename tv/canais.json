@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-19T23:56",
+"atualizado": "2026-12-20T09:37",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -120,12 +120,6 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/jl39ula.png",
 "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8"
-},
-{
-"nome": "Boas Novas",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/ZqhizdP.png",
-"url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8"
 },
 {
 "nome": "Canal 25 Jundiai",
@@ -326,12 +320,6 @@
 "url": "https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8"
 },
 {
-"nome": "TELE 6",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/p7tt72X.png",
-"url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8"
-},
-{
 "nome": "TV Aldeia",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/rsfnv4Z.png",
@@ -348,6 +336,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/wM9xXhc.png",
 "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
+},
+{
+"nome": "TV Brasil Oeste",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/noqGfuy.png",
+"url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
 },
 {
 "nome": "TV BRICS Portuguese",
@@ -566,12 +560,6 @@
 "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8"
 },
 {
-"nome": "Canal FDR",
-"cat": "Educação e Cultura",
-"logo": "https://i.imgur.com/7SE4CkE.png",
-"url": "https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8"
-},
-{
 "nome": "ISTV (Brazil)",
 "cat": "Educação e Cultura",
 "logo": "https://i.imgur.com/RUKVrOH.png",
@@ -636,12 +624,6 @@
 "cat": "Religiosos",
 "logo": "",
 "url": "https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8"
-},
-{
-"nome": "Rede Gospel",
-"cat": "Religiosos",
-"logo": "https://i.imgur.com/mttSwgO.png",
-"url": "https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8"
 },
 {
 "nome": "RIT TV",
