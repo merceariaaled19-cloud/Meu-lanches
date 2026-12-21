@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-21T00:33",
+"atualizado": "2026-12-21T10:58",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -72,6 +72,12 @@
 "cat": "Notícias",
 "logo": "https://i.imgur.com/J2EAZPS.png",
 "url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8"
+},
+{
+"nome": "TV Camara (Brazil)",
+"cat": "Notícias",
+"logo": "https://i.imgur.com/Sdou1Ab.png",
+"url": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
 },
 {
 "nome": "TV Zoom",
@@ -336,6 +342,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/wM9xXhc.png",
 "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
+},
+{
+"nome": "TV Brasil Oeste",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/noqGfuy.png",
+"url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
 },
 {
 "nome": "TV BRICS Portuguese",
