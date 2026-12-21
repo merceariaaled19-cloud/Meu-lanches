@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-20T19:26",
+"atualizado": "2026-12-21T00:33",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -38,12 +38,6 @@
 "url": "https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8"
 },
 {
-"nome": "Plena TV",
-"cat": "Notícias",
-"logo": "https://i.imgur.com/lH4RT7b.png",
-"url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8"
-},
-{
 "nome": "SBT News",
 "cat": "Notícias",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/4/42/SBT_News_2025.svg",
@@ -78,12 +72,6 @@
 "cat": "Notícias",
 "logo": "https://i.imgur.com/J2EAZPS.png",
 "url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8"
-},
-{
-"nome": "TV Camara (Brazil)",
-"cat": "Notícias",
-"logo": "https://i.imgur.com/Sdou1Ab.png",
-"url": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
 },
 {
 "nome": "TV Zoom",
@@ -434,12 +422,6 @@
 "url": "https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8"
 },
 {
-"nome": "TV Vila Real",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/Z1uWe7g.png",
-"url": "https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8"
-},
-{
 "nome": "TV+Pet",
 "cat": "Variedades",
 "logo": "https://www.tvmaispet.com.br/images/tvpet-logo.png",
@@ -636,6 +618,12 @@
 "cat": "Religiosos",
 "logo": "",
 "url": "https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8"
+},
+{
+"nome": "Rede Gospel",
+"cat": "Religiosos",
+"logo": "https://i.imgur.com/mttSwgO.png",
+"url": "https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8"
 },
 {
 "nome": "RIT TV",
