@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-22T10:34",
+"atualizado": "2026-12-22T20:55",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -80,7 +80,7 @@
 "url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8"
 },
 {
-"nome": "TV Camara (Brazil)",
+"nome": "TV Camara",
 "cat": "Notícias",
 "logo": "https://i.imgur.com/Sdou1Ab.png",
 "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
@@ -120,6 +120,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/jl39ula.png",
 "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8"
+},
+{
+"nome": "Boas Novas",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/ZqhizdP.png",
+"url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8"
 },
 {
 "nome": "Canal 25 Jundiai",
@@ -224,7 +230,7 @@
 "url": "https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8"
 },
 {
-"nome": "NTV (Brazil)",
+"nome": "NTV",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/n79nkVC.png",
 "url": "https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8"
@@ -344,6 +350,18 @@
 "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
 },
 {
+"nome": "TV Arapuan",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/3395A2h.png",
+"url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
+},
+{
+"nome": "TV Brasil Oeste",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/noqGfuy.png",
+"url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
+},
+{
 "nome": "TV BRICS Portuguese",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/vLpm8tN.png",
@@ -402,12 +420,6 @@
 "cat": "Variedades",
 "logo": "https://i.postimg.cc/C57vfsDw/Whats-App-Image-2026-11-30-at-21-30-08.jpg",
 "url": "https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8"
-},
-{
-"nome": "TV Metropole",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/bJyjLpg.png",
-"url": "https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8"
 },
 {
 "nome": "TV Passo Fundo",
@@ -512,7 +524,7 @@
 "url": "https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8"
 },
 {
-"nome": "MyTime Movie Network (Brazil)",
+"nome": "MyTime Movie Network",
 "cat": "Filmes e Séries",
 "logo": "https://i.imgur.com/aiGQtzI.png",
 "url": "https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8"
@@ -572,7 +584,7 @@
 "url": "https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8"
 },
 {
-"nome": "ISTV (Brazil)",
+"nome": "ISTV",
 "cat": "Educação e Cultura",
 "logo": "https://i.imgur.com/RUKVrOH.png",
 "url": "https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8"
