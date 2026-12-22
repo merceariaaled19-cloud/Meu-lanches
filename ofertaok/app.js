@@ -93,7 +93,8 @@ function abreHome(){
     $('lista').innerHTML = L.map(function(o, i){ var p = (o.produtos || [])[0], d = ms(o.atualizadoEm);
       return '<div class="item" onclick="abreOferta(' + i + ')">' + (p && p.foto ? '<img src="' + p.foto + '">' : (o.festa && o.festa.foto ? '<img src="' + o.festa.foto + '">' : '<div class="ph">' + segDe(o.seg).emoji + '</div>')) +
         '<div><b>' + esc(o.seg == 'festa' ? ((o.festa && o.festa.nome) || 'Festa sem nome') : (o.loja || 'Sem nome')) + '</b><small>' + segDe(o.seg).emoji + ' ' + esc(segNome(o.seg || 'mercado').replace(/^Outro$/, o.segNome || 'Outro')) + ' • ' + (o.seg == 'festa' ? esc((o.festa && o.festa.dia ? o.festa.dia.split('-').reverse().join('/') : '')) : (o.produtos || []).length + ' item(ns)') + ' • ' + esc(o.seg == 'festa' ? estiloFesta(o.estilo).nome : vozPorId(o.voz).nome) + (d ? ' • ' + new Date(d).toLocaleDateString('pt-BR') : '') + '</small>' +
-        (o.videos && o.videos.h ? '<br><span class="tag">📺 código ' + esc(o.videos.h.id) + '</span>' : '') + (o.anuncioId ? '<span class="tag">no TelaOkê</span>' : '') + '</div></div>'; }).join('');
+        (o.videos && o.videos.h ? '<br><span class="tag">📺 código ' + esc(o.videos.h.id) + '</span>' : '') + (o.anuncioId ? '<span class="tag">no TelaOkê</span>' : '') +
+        '<br><button class="bt az peq tvbt" onclick="event.stopPropagation();abreParaTela(' + i + ')">📺 ' + (o.anuncioId ? 'Ver no TelaOkê' : 'Mandar para o TelaOkê') + '</button></div></div>'; }).join('');
   }).catch(function(e){ $('lista').innerHTML = '<p class="erro">Não carregou: ' + esc(e.code || e.message || e) + '</p>'; });
 }
 window.abreOferta = function(i){ var o = JSON.parse(JSON.stringify(window.LISTA[i])); if (o.seg == 'festa') editarFesta(o); else editar(o); };
@@ -163,8 +164,8 @@ function editar(o){
   if (!o.seg || !SEGS[o.seg] || SEGS[o.seg].festa) o.seg = o.seg && SEGS[o.seg] && !SEGS[o.seg].festa ? o.seg : 'mercado'; OF = o; TEMP = {}; VID = {}; sujo = false; mostra('editor'); aplicaSegEditor(false); $('pedAviso').classList.add('oculto');
   $('eLoja').value = o.loja || ''; $('eZap').value = o.zap || ''; pintaEndereco();
   pintaLogo(); pintaProdutos(); pintaVozes(); if (!OF.roteiro) refazRoteiro(); else pintaRoteiro();
-  $('vids').innerHTML = ''; $('tCod').innerHTML = OF.videos && OF.videos.h ? caixaCodigo(OF.videos.h.id) : ''; $('tSt').textContent = '';
-  $('bApagar').classList.toggle('oculto', !OF.id); carregaLojas();
+  $('vids').innerHTML = ''; pintaTela(TV_ED);
+  $('bApagar').classList.toggle('oculto', !OF.id); carregaLojas(TV_ED);
 }
 ['eLoja', 'eZap'].concat(CAMPOS_END).forEach(function(id){ $(id).addEventListener('input', function(){ OF.loja = $('eLoja').value.trim(); OF.zap = $('eZap').value.trim(); leEndereco(); sujo = true; mudouDados(); }); });
 function pintaLogo(){ $('logoPrev').innerHTML = OF.logo ? '<img src="' + OF.logo + '">' : '🏪'; $('bLogoTira').classList.toggle('oculto', !OF.logo); }
@@ -394,7 +395,7 @@ async function gerar(o){
     var res = await gravaVideos(ac, P, mix.buf, fmts, function(p, n, tot, f){
       var qual = f.nome == 'vertical' ? '📱 celular' : '📺 TV', fal = Math.max(0, Math.ceil(P.total * (1 - p)));
       st('🎬 Montando vídeo' + (tot > 1 ? ' ' + (n + 1) + ' de ' + tot : '') + ' (' + qual + ')… ' + Math.round(p * 100) + '% — falta ~' + fal + ' s', 0.3 + 0.7 * (n + p) / tot); });
-    VID = res.videos; VID.tipo = res.tipo; etapa(3); st('✅ Pronto!', 1); acoes('');
+    VID = res.videos; VID.tipo = res.tipo; VID.dur = +P.total.toFixed(2); etapa(3); st('✅ Pronto!', 1); acoes('');
     mostraVideos(); toast('Vídeo pronto! 🎉');
     if (!wav) $('vids').insertAdjacentHTML('afterbegin', '<div class="aviso">Este vídeo saiu sem locutor (só música).</div>');
     await salvar(true); if (OF.pedidoId && window.pedidoFeito) pedidoFeito(OF.pedidoId);
@@ -419,6 +420,7 @@ function mostraVideos(){
   var h = ''; ['vertical', 'horizontal'].forEach(function(f){ var bl = VID[f]; if (!bl) return; var u = URL.createObjectURL(bl);
     h += '<div class="vid"><b>' + (f == 'vertical' ? '📱 Celular (em pé)' : '📺 TV (deitado)') + '</b> <small class="d">' + (bl.size / 1048576).toFixed(1) + ' MB • ' + (/mp4/.test(VID.tipo) ? 'MP4' : 'WEBM') + '</small><video src="' + u + '" controls playsinline></video>' +
       '<div class="lin"><a class="bt vd peq" href="' + u + '" download="' + nomeArq(f) + '">⬇️ Baixar</a><button class="bt az peq" onclick="compartilha(\'' + f + '\')">📤 WhatsApp / Insta</button></div></div>'; });
+  if (h) h += '<button class="bt az" onclick="mandaTelaEd(this)">📺 Mandar direto para o TelaOkê</button><p class="st" style="text-align:center;margin-top:0">Usa o anunciante escolhido no passo 6.</p>';
   if (VID.tipo && !/mp4/.test(VID.tipo)) h = '<div class="aviso">Este aparelho só grava em WEBM. Toca no TelaOkê e no Chrome, mas o WhatsApp pode não aceitar.</div>' + h;
   $('vids').innerHTML = h;
 }
@@ -428,54 +430,74 @@ window.compartilha = async function(f){
   else { toast('Este celular não deixa compartilhar direto. Toque em ⬇️ Baixar e mande pelo WhatsApp.', '#b45309', 5000); }
 };
 
-/* ---------- TelaOkê ---------- */
-function carregaLojas(){
-  $('tLoja').innerHTML = '<option value="">Carregando…</option>';
-  DB.lojas().then(function(L){ LOJAS = L.sort(function(a, b){ return (a.nome || '').localeCompare(b.nome || ''); }); pintaLojas(); })
-    .catch(function(){ $('tLoja').innerHTML = '<option value="">(não carregou os anunciantes)</option>'; });
+/* ---------- TelaOkê (vale para todo comercial: ramos, festas, pedidos de clientes e comerciais salvos) ---------- */
+/* C = onde está o cartão: ids dos campos + de onde vêm os vídeos, o nome e como salvar */
+var TV_ED = {sel: 'tLoja', st: 'tSt', prog: 'tProg', pr: 'tPr', cod: 'tCod', card: 'cTela',
+  vids: function(){ return VID; }, nome: function(){ return ($('eLoja').value || OF.loja || '').trim(); }, zap: function(){ return OF.zap; },
+  titulo: function(){ return 'Oferta Okê • ' + (OF.produtos.map(function(p){ return p.nome; }).join(', ')).slice(0, 80); }, tituloVideo: function(){ return 'Oferta ' + OF.loja; },
+  valida: function(){ return valida(); }, salvar: function(){ return salvar(true); }};
+function tvVideoGuardado(){ var v = OF && OF.videos; return v && ((v.h && v.h.id) ? {id: v.h.id, fmt: 'h'} : (v.v && v.v.id) ? {id: v.v.id, fmt: 'v'} : null); }
+function carregaLojas(C){
+  C = C || TV_ED; $(C.sel).innerHTML = '<option value="">Carregando…</option>';
+  DB.lojas().then(function(L){ LOJAS = L.sort(function(a, b){ return (a.nome || '').localeCompare(b.nome || ''); }); pintaLojas(null, C); })
+    .catch(function(){ $(C.sel).innerHTML = '<option value="">(não carregou os anunciantes)</option>'; });
 }
-function pintaLojas(sel){
-  var nome = ($('eLoja').value || '').trim().toLowerCase(), achou = '';
+function pintaLojas(sel, C){
+  C = C || TV_ED; var nome = (C.nome() || '').toLowerCase(), achou = '';
   LOJAS.forEach(function(l){ if ((l.nome || '').trim().toLowerCase() == nome) achou = l.id; });
   sel = sel || OF.toLojaId || achou;
-  $('tLoja').innerHTML = '<option value="">— escolha o anunciante —</option>' + LOJAS.map(function(l){ return '<option value="' + l.id + '"' + (l.id == sel ? ' selected' : '') + '>' + esc(l.nome) + (l.pausado ? ' (pausado)' : '') + '</option>'; }).join('') + '<option value="+novo">➕ Cadastrar "' + esc($('eLoja').value.trim() || 'esta loja') + '" como anunciante</option>';
+  $(C.sel).innerHTML = '<option value="">— escolha o anunciante —</option>' + LOJAS.map(function(l){ return '<option value="' + l.id + '"' + (l.id == sel ? ' selected' : '') + '>' + esc(l.nome) + (l.pausado ? ' (pausado)' : '') + '</option>'; }).join('') + '<option value="+novo">➕ Cadastrar "' + esc(C.nome() || 'esta loja') + '" como anunciante</option>';
 }
-$('eLoja').addEventListener('change', function(){ if (LOJAS.length) pintaLojas(); });
+$('eLoja').addEventListener('change', function(){ if (LOJAS.length) pintaLojas(null, TV_ED); });
 function caixaCodigo(id){ var l = OKV.link(id); return '<div class="cod">Código do vídeo<b>' + id + '</b><small>' + l + '</small></div><div class="lin"><button class="bt cz peq" onclick="copia(\'' + l + '\')">📋 Copiar link</button><button class="bt cz peq" onclick="copia(\'' + id + '\')">📋 Copiar código</button></div><p class="st">No ADM do TelaOkê: Anúncios ➜ Vídeo ➜ cole este link.</p>'; }
-function tProg(p){ $('tProg').classList.toggle('oculto', p == null); if (p != null) $('tPr').style.width = Math.round(p * 100) + '%'; }
-async function sobeTv(){
-  var bl = VID.horizontal || VID.vertical; if (!bl) throw new Error('Gere o vídeo primeiro (passo 5). Para TV marque 📺 TV (deitado).');
-  var fmt = VID.horizontal ? 'h' : 'v'; if (OF.videos && OF.videos[fmt] && OF.videos[fmt].blob === bl) return OF.videos[fmt].id;
-  $('tSt').textContent = 'Enviando o vídeo… (' + (bl.size / 1048576).toFixed(1) + ' MB)'; tProg(0);
+function tProg(p, C){ C = C || TV_ED; $(C.prog).classList.toggle('oculto', p == null); if (p != null) $(C.pr).style.width = Math.round(p * 100) + '%'; }
+/* manda o vídeo inteiro (em pedaços no Firestore). Sem vídeo novo nesta tela: usa o vídeo que este comercial já mandou antes. */
+async function sobeTv(C){
+  C = C || TV_ED; var V = C.vids() || {}, bl = V.horizontal || V.vertical;
+  if (!bl){ var g = tvVideoGuardado(); if (g) return g.id; throw new Error('Gere o vídeo primeiro (botão 🎬 Gerar). Para TV o melhor é marcar 📺 TV (deitado).'); }
+  var fmt = V.horizontal ? 'h' : 'v'; if (OF.videos && OF.videos[fmt] && OF.videos[fmt].blob === bl) return OF.videos[fmt].id;
+  $(C.st).textContent = 'Enviando o vídeo inteiro… (' + (bl.size / 1048576).toFixed(1) + ' MB)'; tProg(0, C);
   var antigo = OF.videos && OF.videos[fmt] && OF.videos[fmt].id;
-  var id = await DB.sobeVideo(bl, {titulo: 'Oferta ' + OF.loja, formato: fmt == 'h' ? '16:9' : '9:16', ofertaId: OF.id || ''}, function(p){ tProg(p); });
+  var id = await DB.sobeVideo(bl, {titulo: C.tituloVideo(), formato: fmt == 'h' ? '16:9' : '9:16', ofertaId: OF.id || '', dur: V.dur || 0}, function(p){ tProg(p, C); });
   OF.videos = OF.videos || {}; OF.videos[fmt] = {id: id, link: OKV.link(id)}; Object.defineProperty(OF.videos[fmt], 'blob', {value: bl, enumerable: false});
   if (antigo && antigo != id) DB.apagaVideo(antigo);
-  tProg(null); return id;
+  tProg(null, C); return id;
 }
-$('bLink').onclick = async function(){ var b = this; b.disabled = true; try { var id = await sobeTv(); $('tCod').innerHTML = caixaCodigo(id); $('tSt').textContent = '✅ Código pronto.'; await salvar(true); } catch (e) { tProg(null); $('tSt').textContent = '❌ ' + (e.message || e.code || e); } b.disabled = false; };
-$('bTela').onclick = async function(){
-  var b = this, e = valida(); if (e){ toast(e, '#b91c1c', 4000); return; }
-  if (!VID.horizontal){ toast(VID.vertical ? 'Para a TV gere o vídeo 📺 TV (deitado) (passo 5).' : 'Gere o vídeo primeiro (passo 5).', '#b91c1c', 4500); return; }
-  var lid = $('tLoja').value; if (!lid){ toast('Escolha o anunciante.', '#b91c1c'); return; }
-  b.disabled = true;
+async function soCodigo(C, b){ b.disabled = true; try { var id = await sobeTv(C); $(C.cod).innerHTML = caixaCodigo(id); $(C.st).textContent = '✅ Código pronto.'; await C.salvar(); } catch (e) { tProg(null, C); $(C.st).textContent = '❌ ' + (e.message || e.code || e); } b.disabled = false; }
+async function mandaTela(C, b){
+  C = C || TV_ED; var e = C.valida(); if (e){ toast(e, '#b91c1c', 4000); return; }
+  var V = C.vids() || {}, g = tvVideoGuardado();
+  if (!V.horizontal && !V.vertical && !g){ toast('Gere o vídeo primeiro (botão 🎬 Gerar).', '#b91c1c', 4500); return; }
+  var lid = $(C.sel).value;
+  if (!lid){ toast('Escolha o anunciante (para quem é o anúncio).', '#b91c1c', 4000); var cd = $(C.card); if (cd) cd.scrollIntoView({block: 'center', behavior: 'smooth'}); $(C.sel).focus(); return; }
+  if (b) b.disabled = true;
   try {
     var l;
     if (lid == '+novo'){
-      $('tSt').textContent = 'Cadastrando o anunciante…'; var ini = hoje();
-      var o = {nome: OF.loja, zap: nz(OF.zap), categoria: '', obs: 'Cadastrado pelo Oferta Okê', preco: 49.99, inicio: ini, gratis: true, venc: addD(ini, 30), pausado: false};
-      lid = await DB.novaLoja(o); o.id = lid; LOJAS.push(o); l = o; pintaLojas(lid);
+      $(C.st).textContent = 'Cadastrando o anunciante…'; var ini = hoje();
+      var o = {nome: C.nome() || 'Anunciante', zap: nz(C.zap()), categoria: '', obs: 'Cadastrado pelo Oferta Okê', preco: 49.99, inicio: ini, gratis: true, venc: addD(ini, 30), pausado: false};
+      lid = await DB.novaLoja(o); o.id = lid; LOJAS.push(o); l = o; pintaLojas(lid, C);
     } else l = LOJAS.filter(function(x){ return x.id == lid; })[0];
     OF.toLojaId = lid;
-    var id = await sobeTv();
-    $('tSt').textContent = 'Criando o anúncio no TelaOkê…';
-    var an = {lojaId: lid, lojaNome: l.nome, lojaVenc: l.venc || '', lojaPausada: !!l.pausado, titulo: 'Oferta Okê • ' + (OF.produtos.map(function(p){ return p.nome; }).join(', ')).slice(0, 80), ativo: true, telas: [], inicio: '', fim: '', tipo: 'mp4', url: OKV.link(id), yt: '', img: '', tempo: 0};
+    var id = await sobeTv(C);
+    $(C.st).textContent = 'Criando o anúncio no TelaOkê…';
+    var an = {lojaId: lid, lojaNome: l.nome, lojaVenc: l.venc || '', lojaPausada: !!l.pausado, titulo: C.titulo(), ativo: true, telas: [], inicio: '', fim: '', tipo: 'mp4', url: OKV.link(id), yt: '', img: '', tempo: 0};
     OF.anuncioId = await DB.anuncio(OF.anuncioId || null, an);
-    $('tCod').innerHTML = caixaCodigo(id); $('tSt').textContent = '✅ Pronto! O anúncio já está ligado em todas as TVs do TelaOkê' + (l.pausado ? ' (mas o anunciante está pausado)' : '') + '.';
-    await salvar(true); toast('📺 Mandado para o TelaOkê!');
-  } catch (x) { tProg(null); $('tSt').textContent = '❌ Não deu: ' + (x.code == 'permission-denied' ? 'sem permissão (confira se entrou com uma conta de administrador).' : (x.message || x.code || x)); }
-  b.disabled = false;
-};
+    var emPe = !(V.horizontal || (!V.vertical && g && g.fmt == 'h'));
+    $(C.cod).innerHTML = caixaCodigo(id); $(C.st).textContent = '✅ Pronto! O anúncio já está ligado em todas as TVs do TelaOkê' + (l.pausado ? ' (mas o anunciante está pausado)' : '') + '.' + (emPe ? ' (Vídeo em pé: na TV aparece com faixas nos lados. Para tela cheia, gere também o 📺 TV.)' : '');
+    await C.salvar(); toast('📺 Mandado para o TelaOkê!');
+  } catch (x) { tProg(null, C); $(C.st).textContent = '❌ Não deu: ' + (x.code == 'permission-denied' ? 'sem permissão (confira se entrou com uma conta de administrador).' : (x.message || x.code || x)); }
+  if (b) b.disabled = false;
+}
+/* mostra no cartão o que já existe (comercial salvo / aberto de novo) */
+function pintaTela(C){
+  C = C || TV_ED; var g = tvVideoGuardado(); $(C.cod).innerHTML = g ? caixaCodigo(g.id) : ''; $(C.st).textContent = OF.anuncioId ? '📺 Este comercial já está no TelaOkê. Gerou um vídeo novo? Toque em Mandar para trocar nas TVs.' : (g ? 'Este comercial já tem vídeo guardado: dá para mandar direto para o TelaOkê.' : '');
+}
+window.mandaTelaEd = function(b){ mandaTela(TV_ED, b); };
+window.mandaTelaFesta = function(b){ mandaTela(window.TV_FE, b); };
+$('bLink').onclick = function(){ soCodigo(TV_ED, this); };
+$('bTela').onclick = function(){ mandaTela(TV_ED, this); };
+window.abreParaTela = function(i){ window.abreOferta(i); setTimeout(function(){ var c = $(OF && OF.seg == 'festa' ? 'fcTela' : 'cTela'); if (c){ c.scrollIntoView({block: 'start', behavior: 'smooth'}); c.classList.add('pisca'); setTimeout(function(){ c.classList.remove('pisca'); }, 2400); } }, 250); };
 
 /* ---------- salvar / apagar ---------- */
 function tamanhoDoc(o){ return JSON.stringify(o).length; }

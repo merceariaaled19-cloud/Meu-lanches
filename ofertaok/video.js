@@ -26,6 +26,22 @@ function fundo(g, W, H, t, S){
   g.fill(); g.restore();
   for (var k = 0; k < 18; k++){ var sx = (k * 197 % 100) / 100 * W, sy = ((k * 131 % 100) / 100 * H + t * 30 * (1 + k % 3)) % H, a2 = 0.3 + 0.3 * Math.sin(t * 3 + k);
     g.fillStyle = 'rgba(255,255,255,' + a2.toFixed(2) + ')'; estrela(g, sx, sy, 6 * S, 2 * S, 4, t + k); g.fill(); }
+  if (VT.deco && VT.deco.length) decoSobe(g, W, H, t, S);
+}
+/* enfeite animado do ramo (ex.: Padaria: pães e doces subindo devagar com fumacinha de forno quente). Emojis desenhados 1 vez e só copiados. */
+var DECO_CACHE = {};
+function decoImg(e, tam){ var k = e + tam; if (DECO_CACHE[k]) return DECO_CACHE[k]; var c = novaTela(tam, tam), g = c.getContext('2d'); g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = Math.round(tam * 0.82) + 'px sans-serif'; g.fillText(e, tam / 2, tam / 2 + tam * 0.04); DECO_CACHE[k] = c; return c; }
+function decoSobe(g, W, H, t, S){
+  var L = VT.deco, n = 9, tam = Math.round(64 * S);
+  for (var i = 0; i < n; i++){
+    var vel = 0.05 + (i % 3) * 0.018, f = ((t * vel + i / n) % 1), y = H * (1.08 - f * 1.2), x = W * ((i * 0.137 + 0.06) % 1) + Math.sin(t * 0.9 + i * 1.7) * 26 * S;
+    var a = Math.min(1, f * 5, (1 - f) * 4) * 0.5, z = 0.75 + (i % 4) * 0.12, im = decoImg(L[i % L.length], tam);
+    g.save(); g.globalAlpha = a; g.translate(x, y); g.rotate(Math.sin(t * 0.7 + i) * 0.25); g.drawImage(im, -tam * z / 2, -tam * z / 2, tam * z, tam * z); g.restore();
+    /* fumacinha (vapor do pão quente) */
+    g.save(); g.globalAlpha = a * 0.5; g.strokeStyle = '#fff'; g.lineWidth = 3 * S; g.lineCap = 'round'; g.beginPath();
+    for (var k = 0; k < 3; k++){ var bx = x + (k - 1) * 12 * S, by = y - tam * z * 0.5; g.moveTo(bx, by); g.quadraticCurveTo(bx + Math.sin(t * 3 + k + i) * 8 * S, by - 14 * S, bx, by - 26 * S); }
+    g.stroke(); g.restore();
+  }
 }
 function faixaTopo(g, W, H, S, loja, t){
   var h = 74 * S; g.fillStyle = '#ffd400'; g.fillRect(0, 0, W, h); g.fillStyle = VC.b; g.fillRect(0, h, W, 8 * S);
@@ -88,7 +104,7 @@ function cartaoProduto(g, x, y, w, h, img, tipo, S, t){
   var z = 1 + 0.015 * Math.sin(t * 2), cx = x + w / 2, cy = y + h / 2;
   g.drawImage(c, cx - (w / 2 + pad) * z, cy - (h / 2 + pad) * z, c.width * z, c.height * z);
 }
-function limpaCacheVideo(){ CARTAO_CACHE = []; FUNDO_CACHE = {}; }
+function limpaCacheVideo(){ CARTAO_CACHE = []; FUNDO_CACHE = {}; DECO_CACHE = {}; }
 function faixaNome(g, cx, cy, maxW, S, nome, ap){
   if (ap <= 0) return; var a = eOut(ap); g.save(); g.globalAlpha = a; g.translate(0, (1 - a) * 40 * S);
   g.textAlign = 'center'; g.textBaseline = 'middle'; var tam = cabeTexto(g, nome.toUpperCase(), maxW - 50 * S, 50 * S); var linhas = [nome.toUpperCase()];
@@ -213,6 +229,9 @@ async function gravaUm(ac, P, audio, f, tipo, fps, fraco, prog){
   limpa();
   var blob = await Promise.race([pronto, demora(20000).then(function(){ return null; })]);
   if (!blob || blob.size < 20000) throw new Error('gravador');
+  /* o gravador do Chrome entrega o MP4 "em pedaços" (duração 0 no cabeçalho): galeria/WhatsApp/TV Box tocavam só o 1º pedaço (~8 s).
+     Aqui vira um MP4 normal com o vídeo inteiro (sem recodificar). Se demorar ou falhar, fica o original. */
+  if (window.okConserta){ if (prog) prog(1, 'finalizando'); var orig = blob; blob = await Promise.race([okConserta(blob, P.total + 0.25), demora(20000).then(function(){ return orig; })]); if (!blob || blob.size < 20000) blob = orig; }
   var med = {formato: f.nome, w: f.w, h: f.h, fps: fps, quadros: quadros, fpsReal: +(quadros / P.total).toFixed(1), desenhoMedioMs: Math.round(desenhoMs / Math.max(1, quadros)), mb: +(blob.size / 1048576).toFixed(2)};
   return {blob: blob, medida: med};
 }

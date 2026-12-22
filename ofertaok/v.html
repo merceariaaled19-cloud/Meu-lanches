@@ -8,7 +8,7 @@ h1{color:#ffd400;font-family:Impact,'Arial Black',sans-serif;letter-spacing:1px;
 .cod{font-size:28px;letter-spacing:4px;color:#ffd400;font-weight:bold}.st{opacity:.85;margin:10px}</style></head><body><main>
 <h1>OFERTA OKÊ</h1><div class="st" id="st">Carregando o vídeo…</div><video id="v" controls playsinline style="display:none"></video>
 <div id="acoes" style="display:none"><a class="bt" id="baixar">⬇️ Baixar vídeo</a><button class="bt" id="comp" style="background:#2563eb">📤 Compartilhar</button><div class="st">Código do vídeo: <span class="cod" id="cod"></span></div></div>
-</main><script src="okv.js?v=1"></script><script>
+</main><script src="mp4fix.js?v=1"></script><script src="okv.js?v=3"></script><script>
 firebase.initializeApp({apiKey:'AIzaSyBxHBnTlyDTe4g13SG9cbsWv0FMM5KazwM',authDomain:'pdv-mercadinho-1c882.firebaseapp.com',projectId:'pdv-mercadinho-1c882'});
 var db=firebase.firestore(),id=(new URLSearchParams(location.search).get('id')||'').toUpperCase().replace(/[^A-Z0-9]/g,'');
 document.getElementById('cod').textContent=id;

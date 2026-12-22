@@ -2,6 +2,7 @@
 <title>TelaOkê Publicidades • TV</title><meta name="theme-color" content="#000000"><link rel="manifest" href="tv.webmanifest"><link rel="icon" href="icon-192.png">
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="mp4fix.js?v=1"></script>
 <style>
 *{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:#000;color:#fff;font-family:Arial,Helvetica,sans-serif;cursor:none}
 .tela{position:fixed;inset:0;display:none}
@@ -123,6 +124,7 @@ function okvBaixa(id){if(OKVU[id])return Promise.resolve(OKVU[id]);if(OKVP[id])r
   return ref.get().then(function(d){if(!d.exists)throw new Error('nao-existe');var m=d.data(),n=m.partes||0,ps=[],i=0;
    function prox(){if(i>=n)return Promise.resolve();return ref.collection('p').doc(String(i)).get().then(function(p){ps.push(p.data().d.toUint8Array());i++;return prox()})}
    return prox().then(function(){var bl=new Blob(ps,{type:m.mime||'video/mp4'});if(window.caches)caches.open('okv-1').then(function(c){c.put(okvChave(id),new Response(bl,{headers:{'Content-Type':bl.type}}))}).catch(function(){});return bl})})})
+ .then(function(b){return window.okConserta?okConserta(b).catch(function(){return b}):b})/* MP4 em pedaços do gravador vira MP4 normal: toca até o fim na TV Box */
  .then(function(b){OKVU[id]=URL.createObjectURL(b);delete OKVP[id];return OKVU[id]},function(e){delete OKVP[id];throw e});return OKVP[id]}
 function okvPrefetch(){(ADS||[]).forEach(function(a){var id=a.tipo=='mp4'&&okvId(a.url);if(id&&!OKVU[id])okvBaixa(id).catch(function(){})})}
 function pararTudo(){ATUAL='';clearTimeout(TIMER);clearTimeout(SEGURA);TIMER=SEGURA=null;[$('c0'),$('c1')].forEach(function(c){limpa(c);c.classList.remove('on')})}
@@ -181,5 +183,5 @@ window.addEventListener('online',function(){$('rede').style.display='none'});win
 setInterval(function(){var d=new Date();if(d.getHours()==4&&d.getMinutes()<2&&navigator.onLine)location.reload()},60000);
 if(db){escutaTela();setTimeout(function(){if(!TELA&&(ESTADO==''||ESTADO=='carr')&&ls('to_tv_cache'))usaCache()},10000)}
 if('serviceWorker' in navigator&&!window.TO_TESTE)navigator.serviceWorker.register('sw.js').catch(function(){});
-</script><script src="confirma-sair.js?v=1"></script><script src="voltar-pergunta.js?v=2" data-nome="TelaOkê TV" data-pular-ua="TelaOkeTV"></script>
+</script><script src="confirma-sair.js?v=3"></script><script src="voltar-pergunta.js?v=3" data-nome="TelaOkê TV" data-pular-ua="TelaOkeTV"></script>
 </body></html>

@@ -343,7 +343,13 @@ function editarFesta(o){
   $('fApagar').classList.toggle('oculto', !OF.id);
   if (OF.musica && OF.musica.tipo == 'arq' && OF.musica.k) musGet(OF.musica.k).then(async function(ab){ if (ab && OF.musica && OF.musica.k){ try { var d = await decodificaMusica(ab); MUS_CEL = {buf: d.buf, norm: d.norm, nome: OF.musica.nome, k: OF.musica.k}; } catch (e) {} } pintaMusicas(); });
   if (!OF.linhas || !OF.linhas.length) refazTextoFesta(false); else pintaTextoFesta();
+  pintaTela(TV_FE); carregaLojas(TV_FE);
 }
+/* TelaOkê no anúncio de festa (mesmo envio do comercial: vídeo inteiro em pedaços + anúncio tipo mp4) */
+var TV_FE = window.TV_FE = {sel: 'ftLoja', st: 'ftSt', prog: 'ftProg', pr: 'ftPr', cod: 'ftCod', card: 'fcTela',
+  vids: function(){ return FVID.videos || {}; }, nome: function(){ leFesta(); return (OF.festa.nome || '').trim(); }, zap: function(){ return OF.festa.contato || ''; },
+  titulo: function(){ var F = OF.festa; return ('Festa • ' + (F.nome || '') + (F.dia ? ' • ' + F.dia.split('-').reverse().join('/') : '')).slice(0, 90); }, tituloVideo: function(){ return OF.festa.nome || 'Festa'; },
+  valida: function(){ return validaFesta(); }, salvar: function(){ return salvarFesta(true); }};
 function leFesta(){ var F = OF.festa; ['nome', 'dia', 'hora', 'local', 'atracoes', 'entrada', 'patroc', 'contato'].forEach(function(k){ F[k] = $('f_' + k).value.trim(); }); }
 function pintaFotoFesta(){ var f = OF.festa.foto; $('fFotoPrev').innerHTML = f ? '<img src="' + f + '">' : '🎉'; $('fFotoTira').classList.toggle('oculto', !f); }
 function pintaEstilos(){
@@ -416,8 +422,13 @@ function validaFesta(){ leFesta(); leTextoFesta(); var F = OF.festa;
   $('fFotoArq').onchange = async function(){ var f = this.files[0]; this.value = ''; if (!f) return; try { var c = await arquivoParaTela(f, 1024); OF.festa.foto = telaParaDado(c, 720, 110000, false); sujo = true; pintaFotoFesta(); } catch (e) { toast('Não abriu essa foto.', '#b91c1c'); } };
   $('fVoltar').onclick = function(){ if (!sujo){ abreHome(); return; } confirmaSair(function(){ sujo = false; abreHome(); }, {titulo: 'Sair sem salvar?', texto: 'As mudanças deste anúncio ainda não foram salvas.'}); };
   $('fSalvar').onclick = function(){ salvarFesta(false); };
-  $('fApagar').onclick = async function(){ if (!OF.id || !confirm('Apagar este anúncio de festa?')) return; try { await DB.apaga(OF.id); toast('Apagado'); sujo = false; abreHome(); } catch (x) { toast('Não apagou: ' + (x.code || x.message), '#b91c1c'); } };
+  $('fApagar').onclick = async function(){ if (!OF.id || !confirm('Apagar este anúncio de festa?')) return;
+    var tiraTv = !!OF.anuncioId && confirm('Este anúncio está passando nas TVs do TelaOkê.\n\nTirar das TVs também?\n\nOK = tirar das TVs • Cancelar = deixar passando');
+    try { if (tiraTv) await DB.apagaAnuncio(OF.anuncioId).catch(function(){}); await DB.apaga(OF.id); toast(tiraTv ? 'Apagado e tirado das TVs' : 'Apagado'); sujo = false; abreHome(); } catch (x) { toast('Não apagou: ' + (x.code || x.message), '#b91c1c'); } };
   $('fGerar').onclick = function(){ gerarFesta({}); };
+  $('fbTela').onclick = function(){ mandaTela(TV_FE, this); };
+  $('fbLink').onclick = function(){ soCodigo(TV_FE, this); };
+  $('f_nome').addEventListener('change', function(){ if (LOJAS.length) pintaLojas(null, TV_FE); });
 })();
 async function salvarFesta(quieto){
   var e = validaFesta(); if (e && !quieto){ toast(e, '#b91c1c', 4000); return; }
@@ -454,7 +465,7 @@ async function gerarFesta(o){
       var foto = OF.festa.foto ? await comTempo(carregaImg(OF.festa.foto), 15000, 'img').catch(function(){ return null; }) : null;
       var P = {festa: true, F: OF.festa, est: est, foto: foto, legendas: mix.legendas, total: mix.total, cenas: [{tipo: 'festa', t0: 0, t1: mix.total}], of: {produtos: []}};
       var res = await gravaVideos(ac, P, mix.buf, fmts, function(p, n, tot, f){ fst('🎬 Montando vídeo' + (tot > 1 ? ' ' + (n + 1) + ' de ' + tot : '') + ' (' + (f.nome == 'vertical' ? '📱 celular' : '📺 TV') + ')… ' + Math.round(p * 100) + '% — falta ~' + Math.max(0, Math.ceil(P.total * (1 - p))) + ' s', 0.35 + 0.65 * (n + p) / tot); });
-      FVID.videos = res.videos; FVID.tipo = res.tipo; mostraVideosFesta();
+      FVID.videos = res.videos; FVID.videos.dur = +P.total.toFixed(2); FVID.tipo = res.tipo; mostraVideosFesta();
     }
     fst('✅ Pronto!', 1); $('fAc').innerHTML = ''; toast('Anúncio pronto! 🎉'); await salvarFesta(true);
   } catch (x) {
@@ -466,7 +477,7 @@ async function gerarFesta(o){
       $('fAc').innerHTML = '<button class="bt peq" onclick="gerarFestaDeNovo()">🔄 Tentar de novo</button>' + (!wav && m != 'sem-chave' ? '<button class="bt az peq" onclick="gerarFestaDeNovo({vozF:\'' + outra + '\'})">🎙️ Tentar com ' + esc(VOZES_FESTA[outra].nome) + '</button>' : '') + (!wav ? '<button class="bt cz peq" onclick="gerarFestaDeNovo({semVoz:true})">🎵 Só música com legenda (sem locutor)</button>' : ''); }
   } finally { GERA_F = null; GRAVANDO = false; b.disabled = false; }
 }
-function aplicaVisualFesta(est){ VC.a = est.cor.a; VC.b = est.cor.b; VC.c = est.cor.c; }
+function aplicaVisualFesta(est){ VT.deco = null; VC.a = est.cor.a; VC.b = est.cor.b; VC.c = est.cor.c; }
 function nomeArqF(ext, qual){ return 'festa-' + (OF.festa.nome || 'evento').toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + (qual ? '-' + qual : '') + '.' + ext; }
 function mostraAudioFesta(bl, legs){
   var u = URL.createObjectURL(bl);
@@ -480,6 +491,7 @@ function mostraVideosFesta(){
   var h = ''; ['vertical', 'horizontal'].forEach(function(f){ var bl = FVID.videos && FVID.videos[f]; if (!bl) return; var u = URL.createObjectURL(bl), ext = /mp4/.test(FVID.tipo) ? 'mp4' : 'webm';
     h += '<div class="vid"><b>' + (f == 'vertical' ? '📱 Vídeo celular (em pé)' : '📺 Vídeo TV (deitado)') + '</b> <small class="d">' + (bl.size / 1048576).toFixed(1) + ' MB</small><video src="' + u + '" controls playsinline></video>' +
       '<div class="lin"><a class="bt vd peq" href="' + u + '" download="' + nomeArqF(ext, f == 'vertical' ? 'celular' : 'tv') + '">⬇️ Baixar</a><button class="bt az peq" onclick="compartilhaFesta(\'' + f + '\')">📤 WhatsApp / Insta</button></div></div>'; });
+  if (h) h += '<button class="bt az" onclick="mandaTelaFesta(this)">📺 Mandar direto para o TelaOkê</button><p class="st" style="text-align:center;margin-top:0">Usa o anunciante escolhido no passo 6.</p>';
   $('fVids').innerHTML = h;
 }
 window.compartilhaFesta = async function(f){

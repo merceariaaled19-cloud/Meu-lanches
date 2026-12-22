@@ -9,19 +9,28 @@
     m2: ['o metro quadrado', 'O M²'], m3: ['o metro cúbico', 'O M³'], saco: ['o saco', 'O SACO'], milheiro: ['o milheiro', 'O MILHEIRO'], metro: ['o metro', 'O METRO'], barra: ['a barra', 'A BARRA'], lata: ['a lata', 'A LATA'],
     consulta: ['a consulta', 'A CONSULTA'], sessao: ['a sessão', 'A SESSÃO'], exame: ['o exame', 'O EXAME'], procedimento: ['o procedimento', 'PROCEDIMENTO'],
     servico: ['o serviço', 'O SERVIÇO'], combo: ['o combo', 'O COMBO'], porcao: ['a porção', 'A PORÇÃO'], prato: ['o prato', 'O PRATO'],
-    peca: ['a peça', 'A PEÇA'], conjunto: ['o conjunto', 'O CONJUNTO'], par: ['o par', 'O PAR'], banho: ['o banho', 'O BANHO'], avista: ['à vista', 'À VISTA'], pessoa: ['por pessoa', 'POR PESSOA'], pacote2: ['o pacote', 'O PACOTE']};
+    peca: ['a peça', 'A PEÇA'], conjunto: ['o conjunto', 'O CONJUNTO'], par: ['o par', 'O PAR'], banho: ['o banho', 'O BANHO'], cento: ['o cento', 'O CENTO'], meiaduzia: ['a meia dúzia', 'MEIA DÚZIA'], fatia: ['a fatia', 'A FATIA'], avista: ['à vista', 'À VISTA'], pessoa: ['por pessoa', 'POR PESSOA'], pacote2: ['o pacote', 'O PACOTE']};
   for (var k in U){ UNIDADES[k] = U[k][0]; UNI_TAG[k] = U[k][1]; }
 })();
 var UN_ROT = {'': '— (não falar)', kg: 'quilo (kg)', un: 'unidade', pacote: 'pacote', litro: 'litro', duzia: 'dúzia', bandeja: 'bandeja', caixa: 'caixa', fardo: 'fardo',
   mes: 'por mês', trimestre: 'trimestre', semestre: 'semestre', ano: 'plano anual', aula: 'por aula', diaria: 'diária', dia: 'por dia', semana: 'por semana', hora: 'por hora', fds: 'fim de semana',
   m2: 'metro quadrado (m²)', m3: 'metro cúbico (m³)', saco: 'saco', milheiro: 'milheiro', metro: 'metro', barra: 'barra', lata: 'lata', consulta: 'consulta', sessao: 'sessão', exame: 'exame', procedimento: 'procedimento',
-  servico: 'serviço', combo: 'combo', porcao: 'porção', prato: 'prato', peca: 'peça', conjunto: 'conjunto', par: 'par', banho: 'banho', avista: 'à vista', pessoa: 'por pessoa', pacote2: 'pacote'};
+  servico: 'serviço', combo: 'combo', porcao: 'porção', prato: 'prato', peca: 'peça', conjunto: 'conjunto', par: 'par', banho: 'banho', cento: 'cento (100 unidades)', meiaduzia: 'meia dúzia', fatia: 'fatia', avista: 'à vista', pessoa: 'por pessoa', pacote2: 'pacote'};
 
 /* L = loja. Frases sem promessa exagerada; clínica com linguagem de saúde responsável. */
 var SEGS = {
   mercado: {emoji: '🛒', nome: 'Mercadinho', item: 'produto', itens: 'produtos', titItens: 'Os produtos', exLoja: 'Ex.: Mercadinho Sol Nascente', exItem: 'Ex.: Arroz tipo 1 pacote 5kg', exPreco: '7,99',
     un: ['', 'kg', 'un', 'pacote', 'litro', 'duzia', 'bandeja', 'caixa', 'fardo'], oficial: true, parcelas: false,
     cor: {a: '#d0101f', b: '#7a0010', c: '#ff3b3b'}, vt: {}, ia: 'Mercadinho / supermercado de bairro: clima de feirão, preço baixo, economia.'},
+  padaria: {emoji: '🥖', nome: 'Padaria', item: 'produto', itens: 'produtos', titItens: 'Os produtos da padaria', exLoja: 'Ex.: Padaria Pão Dourado', exItem: 'Ex.: Pão francês / Bolo de milho / Cento de salgado', exPreco: '14,90',
+    un: ['un', 'kg', 'cento', 'duzia', 'meiaduzia', 'fatia', 'pacote', 'bandeja', ''], unPadrao: 'un', oficial: false, parcelas: false,
+    abre: ['Hum, que cheirinho de pão quentinho! É na {L}!', 'Atenção! Acabou de sair fornada fresquinha na {L}!', 'Café da manhã gostoso começa na {L}!'],
+    frase: ['{N} por apenas {P}{U}!', 'Olha que delícia: {N} a {P}{U}!', '{N}, saindo do forno, por {P}{U}!'],
+    fecha: ['Passa na {L} e leva o seu quentinho!', 'Encomende bolos e salgados na {L}!', 'Pão fresquinho toda hora é na {L}!'],
+    aviso: 'Enquanto durar a fornada. Imagens ilustrativas.', fala: '',
+    cor: {a: '#b45309', b: '#451a03', c: '#f59e0b'}, vt: {t1: 'PÃO', t2: 'QUENTINHO!', f1: 'SAIU FORNADA', f2: 'SÓ NA', f2b: 'FRESQUINHO TODO DIA', fim: 'PASSA NA', f3: 'ENCOMENDE BOLOS E SALGADOS', emoji: '🥖', deco: ['🥖', '🥐', '🍞', '🧁', '🥯', '🍩']},
+    cena: 'A warm, cozy and cheerful Brazilian radio spot for a neighborhood bakery (padaria) early in the morning: fresh bread just out of the oven, smell of coffee, friendly counter.', notas: 'Warm, smiling and appetizing voice, like the friendly baker greeting customers at dawn; cheerful but cozy, makes you hungry; stress the product, the price and the unit (unidade, quilo, cento, dúzia).',
+    ia: 'Padaria: pão francês, pão doce, bolos, salgados, tortas, café da manhã, encomendas para festas (cento de salgado, bolo por quilo), horário da fornada. Preço por unidade, quilo, cento ou dúzia. Clima de pão quentinho e cheirinho de café. Sem prometer saúde.'},
   veiculos: {emoji: '🚗', nome: 'Veículos', item: 'veículo', itens: 'veículos', titItens: 'Os veículos', exLoja: 'Ex.: Estrela Azul Veículos', exItem: 'Ex.: Hatch 1.0 completo 2021', exPreco: '69.900,00',
     un: ['', 'avista'], oficial: false, parcelas: true, aPartir: true,
     abre: ['Atenção! Tá na hora de trocar de carro no {L}!', 'Quer sair de carro novo? Vem pro {L}!', 'Seu próximo veículo está no {L}!'],
@@ -131,7 +140,7 @@ var SEGS = {
     cor: {a: '#d0101f', b: '#7a0010', c: '#ff3b3b'}, vt: {t1: 'OFERTAS', t2: 'ESPECIAIS!', f1: 'APROVEITE', f2: 'SÓ NO', f2b: 'APROVEITE', fim: 'VEM PRO', f3: 'CONSULTE CONDIÇÕES', emoji: '⭐'},
     ia: ''}
 };
-var SEG_ORDEM = ['mercado', 'festa', 'veiculos', 'academia', 'aluguel', 'construcao', 'clinica', 'salao', 'lanchonete', 'roupas', 'pet', 'eletronicos', 'oficina', 'outro'];
+var SEG_ORDEM = ['mercado', 'padaria', 'festa', 'veiculos', 'academia', 'aluguel', 'construcao', 'clinica', 'salao', 'lanchonete', 'roupas', 'pet', 'eletronicos', 'oficina', 'outro'];
 var VT_PADRAO = JSON.parse(JSON.stringify(VT));
 
 /* segmento escolhido (guardado no aparelho; cada comercial também guarda o seu) */
@@ -145,7 +154,7 @@ function segNome(id){ id = id || segAtualId(); if (id == 'outro'){ var n = (wind
 /* aplica cores e textos do vídeo */
 function aplicaVisualSeg(id){
   var s = segDe(id); VC.a = s.cor.a; VC.b = s.cor.b; VC.c = s.cor.c;
-  for (var k in VT_PADRAO) VT[k] = VT_PADRAO[k]; for (var j in (s.vt || {})) VT[j] = s.vt[j];
+  VT.deco = null; for (var k in VT_PADRAO) VT[k] = VT_PADRAO[k]; for (var j in (s.vt || {})) VT[j] = s.vt[j];
   if (s.aviso) VT.aviso = s.aviso;
 }
 /* locutor com o jeito de falar do segmento (mesmos locutores, mesma voz do Gemini) */

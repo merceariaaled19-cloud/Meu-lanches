@@ -17,10 +17,11 @@ function lePreco(s){ s = String(s || '').replace(/[^\d,\.]/g, ''); if (!s) retur
 
 /* ---------- ramo da loja (o link pode vir com seg; o geral aceita ?s=) ---------- */
 var UNS = {kg: 'quilo (kg)', un: 'unidade', pacote: 'pacote', litro: 'litro', duzia: 'dúzia', bandeja: 'bandeja', caixa: 'caixa', fardo: 'fardo', mes: 'por mês', trimestre: 'trimestre', semestre: 'semestre', ano: 'plano anual', aula: 'por aula', diaria: 'diária', dia: 'por dia', semana: 'por semana', hora: 'por hora', fds: 'fim de semana',
-  m2: 'metro quadrado (m²)', m3: 'metro cúbico (m³)', saco: 'saco', milheiro: 'milheiro', metro: 'metro', barra: 'barra', lata: 'lata', consulta: 'consulta', sessao: 'sessão', exame: 'exame', procedimento: 'procedimento', servico: 'serviço', combo: 'combo', porcao: 'porção', prato: 'prato', peca: 'peça', conjunto: 'conjunto', par: 'par', banho: 'banho', avista: 'à vista', pessoa: 'por pessoa', pacote2: 'pacote'};
+  m2: 'metro quadrado (m²)', m3: 'metro cúbico (m³)', saco: 'saco', milheiro: 'milheiro', metro: 'metro', barra: 'barra', lata: 'lata', consulta: 'consulta', sessao: 'sessão', exame: 'exame', procedimento: 'procedimento', servico: 'serviço', combo: 'combo', porcao: 'porção', prato: 'prato', peca: 'peça', conjunto: 'conjunto', par: 'par', banho: 'banho', cento: 'cento (100 unidades)', meiaduzia: 'meia dúzia', fatia: 'fatia', avista: 'à vista', pessoa: 'por pessoa', pacote2: 'pacote'};
 /* [emoji, título, nome do item, ex. loja, ex. item, ex. preço, unidades, rótulo da unidade, nome do ramo]  — exemplos 100% inventados (nenhuma loja, pessoa ou marca real) */
 var CSEG = {
   mercado: ['🛒', 'Seus produtos', 'produto', 'Ex.: Mercadinho Sol Nascente', 'Ex.: Arroz tipo 1 pacote 5kg', '7,99', 'kg un pacote litro duzia bandeja caixa fardo', 'Vende por', 'Mercadinho'],
+  padaria: ['🥖', 'Seus produtos', 'produto', 'Ex.: Padaria Pão Dourado', 'Ex.: Pão francês / Bolo de milho', '14,90', 'un kg cento duzia meiaduzia fatia pacote bandeja', 'Vende por', 'Padaria'],
   festa: ['🎉', 'Sua festa', 'festa', 'Ex.: Eventos Lua Cheia', '', '', '', '', 'Festas e Eventos'],
   veiculos: ['🚗', 'Seus veículos', 'veículo', 'Ex.: Estrela Azul Veículos', 'Ex.: Hatch 1.0 completo 2021', '69.900,00', 'avista', 'Condição', 'Veículos'],
   academia: ['💪', 'Seus planos', 'plano', 'Ex.: Academia Pulso Forte', 'Ex.: Plano mensal musculação', '89,90', 'mes trimestre semestre ano aula diaria', 'Cobrado', 'Academia'],
@@ -34,7 +35,7 @@ var CSEG = {
   eletronicos: ['📱', 'Seus produtos', 'produto', 'Ex.: Conecta Cell Norte', 'Ex.: Celular 128GB tela 6,5"', '999,00', 'un avista', 'Vende por', 'Eletrônicos'],
   oficina: ['🔧', 'Seus serviços', 'serviço', 'Ex.: Oficina Motor Bom', 'Ex.: Troca de óleo + filtro', '149,90', 'servico hora peca', 'Cobrado por', 'Oficina'],
   outro: ['✏️', 'Produtos e serviços', 'item', 'Ex.: Nome do seu negócio', 'Ex.: Nome do produto ou serviço', '50,00', 'un servico mes dia hora pacote2 kg pessoa', 'Vende por', 'Outro']};
-var SEG_ORDEM = ['mercado', 'festa', 'veiculos', 'academia', 'aluguel', 'construcao', 'clinica', 'salao', 'lanchonete', 'roupas', 'pet', 'eletronicos', 'oficina', 'outro'];
+var SEG_ORDEM = ['mercado', 'padaria', 'festa', 'veiculos', 'academia', 'aluguel', 'construcao', 'clinica', 'salao', 'lanchonete', 'roupas', 'pet', 'eletronicos', 'oficina', 'outro'];
 var SEG_URL = ((location.search.match(/[?&]s=([a-z]{3,15})/) || [])[1] || ''); if (!CSEG[SEG_URL]) SEG_URL = '';
 var SEG = SEG_URL || 'mercado';
 function cs(){ return CSEG[SEG] || CSEG.mercado; }

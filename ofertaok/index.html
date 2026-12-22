@@ -68,8 +68,10 @@ a.bt{text-decoration:none}
 #segOutro{max-width:760px;margin:4px auto 0;padding:0 12px;display:flex;gap:8px}#segOutro input{font-size:16px;padding:8px 10px}
 .voz.est .tx b{font-size:16px}.voz.est small.vn{color:#7a0010;font-weight:700;margin-top:4px}
 .legenda{background:#1b0006;color:#ffd400;border-radius:12px;padding:12px;font-weight:900;font-size:18px;text-align:center;min-height:52px}
+.tvbt{display:inline-flex;width:auto;margin:6px 0 0;padding:8px 12px;font-size:14px;box-shadow:0 3px 0 #173f99}
+.card.pisca{animation:pisca 0.6s ease-in-out 4}@keyframes pisca{50%{box-shadow:0 0 0 6px #ffd400,0 8px 24px rgba(0,0,0,.3)}}
 .op.perf{border:3px dashed #ffd400;background:#fff7d6}.op.perf .sp{color:#5b4500;font-size:13px;font-weight:900}
-</style><script src="confirma-sair.js?v=1"></script><script src="voltar-pergunta.js?v=2" data-nome="Oferta Okê"></script>
+</style><script src="confirma-sair.js?v=3"></script><script src="voltar-pergunta.js?v=3" data-nome="Oferta Okê"></script>
 </head><body>
 <header><img src="icon-192.png" alt=""><h1>OFERTA <span>OKÊ</span></h1><button id="bSair" class="oculto">Sair</button></header>
 <div class="segtopo oculto" id="segTopo"><div class="lbl" id="segLbl">Seu ramo:</div><nav class="segbar" id="segBar" aria-label="Escolha o ramo"></nav>
@@ -199,6 +201,14 @@ a.bt{text-decoration:none}
     <div id="fGerando" class="oculto"><div class="st" id="fSt" style="font-weight:700;color:#1b0006" aria-live="polite"></div><div class="prog"><i id="fPr"></i></div><div class="aviso">⚠️ Deixe esta tela aberta até terminar.</div><div class="lin gac" id="fAc"></div></div>
     <div id="fAudio"></div><div id="fVids"></div>
   </div>
+  <div class="card" id="fcTela"><h2><span class="num">6</span> Mandar para o TelaOkê</h2>
+    <p class="st" style="margin-top:0">Coloca o vídeo deste anúncio para passar nas suas TVs do TelaOkê. Para tela cheia na TV, marque 📺 Vídeo TV (deitado) no passo 5.</p>
+    <label class="l">Anunciante</label><select id="ftLoja"><option value="">Carregando…</option></select>
+    <button class="bt az" id="fbTela">📺 Mandar para o TelaOkê</button>
+    <button class="bt cz peq" id="fbLink">🔗 Só gerar o código do vídeo</button>
+    <div id="ftSt" class="st"></div><div class="prog oculto" id="ftProg"><i id="ftPr"></i></div>
+    <div id="ftCod"></div>
+  </div>
   <button class="bt vd" id="fSalvar">💾 Salvar anúncio</button>
   <button class="bt cz peq" id="fApagar">🗑️ Apagar este anúncio</button>
 </section>
@@ -209,12 +219,13 @@ a.bt{text-decoration:none}
 <input type="file" id="fFotoArq" accept="image/*" class="oculto">
 <input type="file" id="fMusArq" accept="audio/*" class="oculto">
 <div id="toast"></div>
-<script src="okv.js?v=2"></script>
+<script src="okv.js?v=3"></script>
+<script src="mp4fix.js?v=1"></script>
 <script src="voz.js?v=7"></script>
 <script src="foto.js?v=3"></script>
-<script src="video.js?v=4"></script>
-<script src="seg.js?v=1"></script>
-<script src="app.js?v=11"></script>
+<script src="video.js?v=5"></script>
+<script src="seg.js?v=2"></script>
+<script src="app.js?v=12"></script>
 <script src="pedidos.js?v=3"></script>
-<script src="festa.js?v=2"></script>
+<script src="festa.js?v=3"></script>
 </body></html>

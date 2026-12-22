@@ -1,8 +1,8 @@
-/* voltar-pergunta.js — Versão 2 (2026-11-26). Botão Voltar do celular / controle da TV:
+/* voltar-pergunta.js — Versão 3 (2026-12-22: caixa nova do confirma-sair.js v3, botões Sim, sair / Não, ficar). Versão 2 (2026-11-26). Botão Voltar do celular / controle da TV:
    - dentro de uma janela ou subtela: volta para a tela anterior (não pergunta);
-   - na tela inicial do app: pergunta "Quer mesmo sair?" (Sim, sair / Cancelar, Cancelar com foco).
+   - na tela inicial do app: pergunta "Quer mesmo sair?" (Sim, sair / Não, ficar, com foco no Não, ficar).
    Precisa de confirma-sair.js antes. Uma cópia igual em cada pasta de app (fonte: shared/).
-   Uso: <script src="confirma-sair.js?v=1"></script><script src="voltar-pergunta.js?v=2" data-nome="Meu App"></script>
+   Uso: <script src="confirma-sair.js?v=3"></script><script src="voltar-pergunta.js?v=3" data-nome="Meu App"></script>
    Ganchos opcionais (definir antes ou depois do script):
      window.voltarDentro = function(){ return true se voltou para uma tela anterior dentro do app; false se está na tela inicial };
      window.voltarDesligado = function(){ return true para não fazer nada agora (ex.: app tem Voltar próprio nesta tela) };
@@ -11,7 +11,7 @@
    data-abas="nav button": abas do app; Voltar numa aba que não é a primeira volta para a primeira.
    Botões com data-voltar-ignora não são tocados; elemento com data-voltar="1" é o preferido. */
 (function(){
-  if (window.__voltarPergunta) return; window.__voltarPergunta = 2;
+  if (window.__voltarPergunta) return; window.__voltarPergunta = 3;
   if (!window.history || !history.pushState) return;
   var sc = document.currentScript || {}, ds = sc.dataset || {};
   var NOME = ds.nome || document.title || 'o app';
@@ -110,7 +110,7 @@
     if (window.confirmaSair && confirmaSair.aberto()) { confirmaSair.cancelar(); return; }
     try { if (window.voltarDentro ? window.voltarDentro() : voltaGenerico()) return; } catch(e){}
     if (!window.confirmaSair) return;
-    confirmaSair(function(){ window.sairApp(); }, {titulo: 'Quer mesmo sair?', texto: 'Toque em "Sim, sair" para fechar o ' + NOME + ' ou em "Cancelar" para continuar.'});
+    confirmaSair(function(){ window.sairApp(); }, {titulo: 'Quer mesmo sair?', texto: 'Toque em "Sim, sair" para fechar o ' + NOME + ' ou em "Não, ficar" para continuar.', sim: 'Sim, sair', nao: 'Não, ficar'});
   }
   window.voltarPergunta = aoVoltar;
   window.addEventListener('popstate', function(){
