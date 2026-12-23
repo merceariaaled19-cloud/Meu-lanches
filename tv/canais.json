@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-23T01:30",
+"atualizado": "2026-12-23T10:35",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -168,12 +168,6 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/qHwTWlz.png",
 "url": "https://adylnet.streampool.net/10324/live/hls/Conecta/index.m3u8"
-},
-{
-"nome": "ConecTV Brasil",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/XN6jjMR.png",
-"url": "https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8"
 },
 {
 "nome": "Conexao TV",
@@ -354,6 +348,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/3395A2h.png",
 "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
+},
+{
+"nome": "TV Brasil Oeste",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/noqGfuy.png",
+"url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
 },
 {
 "nome": "TV BRICS Portuguese",
@@ -540,6 +540,12 @@
 "cat": "Infantil",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
 "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8"
+},
+{
+"nome": "Cartoonito Latin America Brazil",
+"cat": "Infantil",
+"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
+"url": "https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8"
 },
 {
 "nome": "Discovery Kids Latin America Brazil",
