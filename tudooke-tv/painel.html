@@ -36,6 +36,10 @@ button.s{background:#3a1a66;padding:8px 10px;font-size:13px}.row{display:flex;ga
 <div id="app" style="display:none">
  <div class="pedAv" id="pedAv" style="display:none"><b id="pedAvT"></b><div class="row"><button class="s" id="pedAvIr" style="flex:2;background:#16a34a;font-size:15px;padding:11px">👉 Ver o pedido</button><button class="s" id="pedAvX" style="flex:1">Fechar</button></div></div>
  <div class="card" id="cAvisos" style="display:none;padding:10px"><button class="s" id="bNotif" style="width:100%;padding:12px;font-size:15px;background:#0e7490">🔔 Ativar avisos de pedido de crédito</button><p class="mut" id="notifMsg" style="margin:6px 0 0"></p></div>
+ <div class="card" id="cGratis"><b>🎁 Tudo grátis</b>
+  <div id="grEst" style="margin:10px 0;padding:14px;border-radius:12px;text-align:center;font-size:20px;font-weight:bold;background:#334155">⏳ Carregando...</div>
+  <p class="mut" id="grTxt" style="margin:0 0 8px">Ligado: quem instalar o app usa tudo de graça na hora, sem código. Desligado: o app volta a pedir o código de ativação (quem já tem código continua normal).</p>
+  <button id="grBt" style="width:100%;padding:13px;font-size:16px" disabled>...</button><p class="mut" id="grMsg" style="margin:6px 0 0"></p></div>
  <div class="card" id="cApps"><b>📲 Apps para baixar</b>
   <div style="background:#0f0322;border-radius:10px;padding:10px;margin:8px 0"><b style="font-size:14px">📺 App para os clientes</b> <span class="mut">is.gd/tudookebox (TV Box) • TV smart: is.gd/tudooke</span>
    <div class="row" style="margin-top:6px"><button class="s" id="apCliCp" style="flex:1">Copiar link</button><button class="s" id="apCliWa" style="flex:1;background:#16a34a">Enviar no WhatsApp</button></div></div>
@@ -84,7 +88,7 @@ function msg(t){$('msg').textContent=t}
 $('bG').onclick=function(){var p=new firebase.auth.GoogleAuthProvider();p.setCustomParameters({prompt:'select_account'});au.signInWithPopup(p).catch(function(e){if(e.code=='auth/popup-blocked'||e.code=='auth/operation-not-supported-in-this-environment')au.signInWithRedirect(p);else msg('Não entrou: '+e.code)})};
 $('bE').onclick=function(){au.signInWithEmailAndPassword($('em').value.trim(),$('se').value).catch(function(e){msg('Não entrou: '+e.code)})};
 $('sair').onclick=function(){confirmaSair(function(){au.signOut()},{texto:'Você vai sair do painel do TudoOkê TV.'})};au.getRedirectResult().catch(function(){});
-au.onAuthStateChanged(function(u){$('login').style.display=u?'none':'block';$('app').style.display=u?'block':'none';$('sair').style.display=u?'block':'none';if(u){escuta();escutaPag();carregaPrecos();escutaRev();}});
+au.onAuthStateChanged(function(u){$('login').style.display=u?'none':'block';$('app').style.display=u?'block':'none';$('sair').style.display=u?'block':'none';if(u){escuta();escutaPag();carregaPrecos();escutaRev();escutaGratis();}});
 function gcod(){var a='ABCDEFGHJKMNPQRSTUVWXYZ23456789',s='',r=new Uint32Array(8);crypto.getRandomValues(r);for(var i=0;i<8;i++)s+=a[r[i]%a.length];return s}
 function nz(z){z=String(z||'').replace(/\D/g,'');if(z&&z.length<=11)z='55'+z;return z}
 function zapUrl(n,t){if(/Android/i.test(navigator.userAgent))return 'intent://send?'+(n?'phone='+n+'&':'')+'text='+encodeURIComponent(t)+'#Intent;scheme=whatsapp;package=com.whatsapp;end';return 'https://wa.me/'+(n||'')+'?text='+encodeURIComponent(t)}
@@ -142,6 +146,18 @@ function escutaPag(){if(unPg)return;unPg=db.collection('tk_pagamentos').where('s
   bt('❌ Não caiu',function(){if(confirm('Marcar que o pagamento não caiu?'))db.collection('tk_pagamentos').doc(x.id).update({status:'recusado'})},'#7f1d1d');
   d.appendChild(r);B.appendChild(d)})},function(e){$('pags').innerHTML='<p class="mut">Erro: '+e.code+'</p>'})}
 
+/* ---- Tudo grátis (ml_publico/tudooke_gratis {ligado}) - o app da TV lê ao abrir e a cada 10 min ---- */
+var GRATIS=null,unGr=null;
+function pintaGratis(){var e=$('grEst'),b=$('grBt');if(GRATIS===null){e.textContent='⏳ Carregando...';b.disabled=true;return;}b.disabled=false;
+ if(GRATIS){e.textContent='🎁 Grátis LIGADO';e.style.background='#16a34a';b.textContent='🔒 Desligar o grátis (voltar a pedir código)';b.style.background='#7f1d1d';}
+ else{e.textContent='🔒 Pedindo código';e.style.background='#7f1d1d';b.textContent='🎁 Ligar tudo grátis';b.style.background='#16a34a';}}
+function escutaGratis(){if(unGr)unGr();unGr=db.collection('ml_publico').doc('tudooke_gratis').onSnapshot(function(d){GRATIS=!!(d.exists&&d.data().ligado===true);pintaGratis();},function(e){$('grMsg').textContent='Erro ao ler: '+e.code;});}
+$('grBt').onclick=function(){var novo=!GRATIS;
+ if(!confirm(novo?'Ligar TUDO GRÁTIS?\nQuem instalar o app vai usar de graça, sem código.':'Desligar o grátis?\nQuem estava usando de graça vai precisar de código (em até 10 minutos, ou ao abrir o app).'))return;
+ var b=this;b.disabled=true;$('grMsg').textContent='Salvando...';
+ db.collection('ml_publico').doc('tudooke_gratis').set({ligado:novo,atualizadoEm:firebase.firestore.FieldValue.serverTimestamp(),por:(au.currentUser&&au.currentUser.email)||''})
+ .then(function(){$('grMsg').textContent=novo?'✅ Pronto! Grátis ligado.':'✅ Pronto! O app volta a pedir código.';})
+ .catch(function(e){$('grMsg').textContent='Não salvou ('+e.code+'). Só as contas de administrador podem mudar.';}).then(function(){b.disabled=false;});};
 /* ---- preços dos planos (ml_publico/tudooke_precos) ---- */
 var PRECO0={mensal:14.90,semestral:74.90,anual:119.90,lancamento:true};
 function brl(v){return Number(v).toFixed(2).replace('.',',')}

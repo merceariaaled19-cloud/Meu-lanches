@@ -14,10 +14,12 @@ input{width:100%;padding:13px;border-radius:10px;border:2px solid #7c3aed;backgr
 .est{display:flex;justify-content:space-between}.est button{font-size:34px;background:none;border:none;filter:grayscale(1);opacity:.6}.est button.on{filter:none;opacity:1}
 #ok{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#ff3fa4;padding:10px 18px;border-radius:20px;display:none;font-weight:bold}
 .r{display:flex;gap:8px;align-items:center;background:#1e0b3d;border:1px solid #3b1a6e;border-radius:10px;padding:6px;margin-top:8px}.r img{width:84px;height:48px;object-fit:cover;border-radius:6px;flex-shrink:0}.r b{font-size:13px;display:block}.r small{opacity:.7;font-size:11px}.r button{margin-left:auto;background:#ff3fa4;border:none;color:#fff;border-radius:8px;padding:8px 10px;font-weight:bold}#fila{margin-top:8px;font-size:13px;color:#ffd54a}
+#letra{display:none;margin-bottom:12px}#letra .vbox{position:relative;width:100%;padding-top:56.25%;background:#000;border:3px solid #ff3fa4;border-radius:14px;overflow:hidden}#lp,#lp iframe{position:absolute;left:0;top:0;width:100%;height:100%;border:0;pointer-events:none}#letra .tag{position:absolute;left:8px;top:6px;font-size:11px;background:rgba(0,0,0,.55);padding:2px 7px;border-radius:6px;z-index:2}#letra .lt{display:flex;justify-content:space-between;align-items:center;margin:0 0 6px;font-size:14px;color:#ffd54a;font-weight:bold}#letra .lt button{background:#3b1a6e;border:none;color:#fff;border-radius:8px;padding:5px 10px;font-size:12px}#letra.min .vbox{display:none}
 #nota{display:none;text-align:center;font-size:20px}#nota b{font-size:48px;color:#ffd54a;display:block}
 </style></head><body>
 <h1>🎤 Tudo<span>Okê</span></h1>
 <div id="st">Conectando na TV...</div>
+<div id="letra"><div class="lt"><span>🎬 Cante junto: letra igual à TV</span><button id="bLetra" type="button">Esconder</button></div><div class="vbox"><div id="lp"></div><span class="tag">● sem som • o som sai na TV</span></div></div>
 <div class="card"><h2>🎵 Pedir música</h2><input id="cantor" maxlength="18" placeholder="Quem vai cantar? Ex.: Ana" style="margin-bottom:8px"><input id="bq" placeholder="Música. Ex.: Evidências"><button class="btn" id="bB">🔍 Buscar</button><div id="res"></div><div id="fila"></div></div>
 <div class="card"><h2>Seu nome</h2><input id="nome" maxlength="14" placeholder="Ex.: Ana"></div>
 <div class="card"><h2>Reações na tela</h2><div class="figs" id="figs"></div></div>
@@ -41,6 +43,17 @@ function lista(d){var r=$('res');r.innerHTML='';if(d.erro||!d.l.length){r.innerH
  d.l.forEach(function(v){var x=document.createElement('div');x.className='r';var im=document.createElement('img');im.src='https://i.ytimg.com/vi/'+v.i+'/mqdefault.jpg';var t=document.createElement('div');var b=document.createElement('b');b.textContent=v.t;var sm=document.createElement('small');sm.textContent=[v.c,v.d].filter(Boolean).join(' • ');t.appendChild(b);t.appendChild(sm);var bt=document.createElement('button');bt.textContent='Cantar';bt.onclick=function(){var ca=$('cantor').value.trim();if(!ca){ok('Escreve quem vai cantar');$('cantor').focus();return;}manda({t:'pedir',i:v.i,tt:v.t,cantor:ca});$('cantor').value='';$('bq').value='';r.innerHTML='<p>✅ Pedido! Fica de olho na TV.</p>';};x.appendChild(im);x.appendChild(t);x.appendChild(bt);r.appendChild(x);});}
 $('bMsg').onclick=function(){var v=$('msg').value.trim();if(!v)return;manda({t:'msg',v:v});$('msg').value=''};
 $('bVoto').onclick=function(){if(!estrela){ok('Escolha as estrelas');return}manda({t:'voto',v:estrela})};
+/* vídeo da música no celular, mudo e junto com a TV, pra ajudar a cantar */
+var lp=null,lpOk=false,lpId='',ytPede=false,ultPos=0,posPend=null;
+$('bLetra').onclick=function(){var L=$('letra');if(/min/.test(L.className)){L.className='';this.textContent='Esconder';}else{L.className='min';this.textContent='Mostrar';}};
+function letraPos(d,tm){if(!d.id||!/^[\w-]{6,15}$/.test(d.id))return;ultPos=Date.now();$('letra').style.display='block';
+ var atraso=0;if(tm){atraso=Date.now()/1000-tm;if(atraso<0||atraso>8)atraso=0.8;}var alvo=(+d.s||0)+(d.p?atraso+0.4:0);posPend={id:d.id,s:alvo,p:d.p,em:Date.now()};
+ if(!ytPede){ytPede=true;window.onYouTubeIframeAPIReady=function(){lp=new YT.Player('lp',{width:'100%',height:'100%',playerVars:{autoplay:1,controls:0,rel:0,playsinline:1,mute:1,iv_load_policy:3,modestbranding:1,fs:0,disablekb:1},events:{onReady:function(){lpOk=true;try{lp.mute()}catch(x){}aplica();}}});};var sc=document.createElement('script');sc.src='https://www.youtube.com/iframe_api';document.head.appendChild(sc);return;}
+ aplica();}
+function aplica(){if(!lpOk||!posPend)return;var m=posPend,s=m.s+(m.p?(Date.now()-m.em)/1000:0);try{lp.mute();
+ if(lpId!==m.id){lpId=m.id;lp.loadVideoById({videoId:m.id,startSeconds:s});if(!m.p)setTimeout(function(){try{lp.pauseVideo()}catch(x){}},1500);return;}
+ var st=lp.getPlayerState();if(m.p){if(Math.abs((+lp.getCurrentTime()||0)-s)>1.5)lp.seekTo(s,true);if(st!==1&&st!==3)lp.playVideo();}else if(st===1)lp.pauseVideo();}catch(e){}}
+setInterval(function(){if(ultPos&&Date.now()-ultPos>35000){ultPos=0;$('letra').style.display='none';try{lp.stopVideo()}catch(e){}lpId='';}},3000);
 if(!sala){$('st').textContent='Escaneie o QR code da TV pra entrar.'}else{
  $('st').textContent='✅ Pronto! Tudo que mandar aparece na TV';
  try{var es=new EventSource('https://ntfy.sh/'+TOP+'/sse');var vis={};
@@ -48,6 +61,7 @@ if(!sala){$('st').textContent='Escaneie o QR code da TV pra entrar.'}else{
    if(d.t==='lista'&&d.para===eu)lista(d);
    if(d.t==='fila')$('fila').textContent=d.l.length?('Na fila: '+d.l.slice(0,5).join(' • ')):'';
    if(d.t==='ok'&&d.musica)$('st').textContent='✅ Na TV • Tocando: '+d.musica;
+   if(d.t==='pos')letraPos(d,m.time);
    if(d.t==='nota'){$('nota').style.display='block';$('nN').textContent=d.v;estrela=0;[].forEach.call($('est').children,function(x){x.className=''})}}catch(x){}};
   es.onopen=function(){fetch('https://ntfy.sh/'+TOP,{method:'POST',body:JSON.stringify({t:'oi'})})};
  }catch(x){}

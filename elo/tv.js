@@ -32,19 +32,42 @@
  function campos(j){var f=j.fields||{};return{dev:(f.device&&f.device.stringValue)||'',dias:+((f.dias&&(f.dias.integerValue||f.dias.doubleValue))||0),at:f.ativadoEm&&f.ativadoEm.timestampValue?ts(f.ativadoEm.timestampValue):0};}
  function ts(t){var m=String(t||'').match(/(\d{4})-(\d\d)-(\d\d)T(\d\d):(\d\d):(\d\d)/);return m?Date.UTC(+m[1],m[2]-1,+m[3],+m[4],+m[5],+m[6]):0;}
  var OFF=0;try{OFF=+(localStorage.tkOff||0)||0;}catch(e){}function AG(){return Date.now()+OFF;}
- function pega(c){return fetch(BASE+':batchGet?key='+K,{method:'POST',cache:'no-store',headers:{'Content-Type':'application/json'},body:JSON.stringify({documents:['projects/'+P+'/databases/(default)/documents/licencas/'+c]})}).then(function(r){if(!r.ok)throw new Error('rede');return r.json();}).then(function(j){var x=j&&j[0]||{};var rt=ts(x.readTime);if(rt){OFF=rt-Date.now();try{localStorage.tkOff=String(OFF)}catch(e){}}return x.found?campos(x.found):null;});}
- function confere(l,c,er){if(!l){if(er)er.textContent='Código não existe';else{try{localStorage.removeItem('tkLic')}catch(e){}trava('Licença não encontrada. Digite um código novo.',true);}return;}
-  if(l.dev&&l.dev!==ID){if(er)er.textContent='Esse código já está em uso em outro aparelho';else{try{localStorage.removeItem('tkLic')}catch(e){}trava('Esse código está ligado a outro aparelho. Digite um código novo.',true);}return;}
-  var exp=l.at+l.dias*864e5;if(l.at&&AG()>exp){trava('Sua licença venceu. Renove pelo celular e digite o código novo.',true);return;}
-  try{localStorage.tkLic=c;}catch(e){}libera(exp);}
+ function rq(u,o){o=o||{};if(window.fetch){try{return fetch(u,o);}catch(e){}}return new Promise(function(ok,no){try{var x=new XMLHttpRequest();x.open(o.method||'GET',u,true);var h=o.headers||{};for(var k in h)x.setRequestHeader(k,h[k]);x.timeout=20000;x.onload=function(){var t=x.responseText;ok({ok:x.status>=200&&x.status<300,status:x.status,json:function(){return new Promise(function(a,b){try{a(JSON.parse(t))}catch(e){b(e)}})}});};x.onerror=x.ontimeout=function(){no(new Error('rede'));};x.send(o.body||null);}catch(e){no(e);}});}
+ function pega(c){return rq(BASE+':batchGet?key='+K,{method:'POST',cache:'no-store',headers:{'Content-Type':'application/json'},body:JSON.stringify({documents:['projects/'+P+'/databases/(default)/documents/licencas/'+c]})}).then(function(r){if(!r.ok)throw new Error('rede');return r.json();}).then(function(j){var x=j&&j[0]||{};var rt=ts(x.readTime);if(rt){OFF=rt-Date.now();try{localStorage.tkOff=String(OFF)}catch(e){}}return x.found?campos(x.found):null;});}
+ function confere(l,c,er){if(!l){if(er)er.textContent='Código não existe';else{try{localStorage.removeItem('tkLic')}catch(e){}travaCod('Licença não encontrada. Digite um código novo.');}return;}
+  if(l.dev&&l.dev!==ID){if(er)er.textContent='Esse código já está em uso em outro aparelho';else{try{localStorage.removeItem('tkLic')}catch(e){}travaCod('Esse código está ligado a outro aparelho. Digite um código novo.');}return;}
+  var exp=l.at+l.dias*864e5;if(l.at&&AG()>exp){if(er)trava('Sua licença venceu. Renove pelo celular e digite o código novo.',true);else travaCod('Sua licença venceu. Renove pelo celular e digite o código novo.');return;}
+  try{localStorage.tkLic=c;}catch(e){}modo='cod';libera(exp);}
+ /* Tudo grátis: chave ml_publico/tudooke_gratis {ligado} (só o ADM muda). Liberação guardada no máximo 6 h sem internet. */
+ var modo='',GR_H=6*3600e3,grAviso=false;
+ function grAte(){try{return +(localStorage.tkGratisAte||0)||0}catch(e){return 0}}
+ function pegaGratis(){return rq(BASE+'/ml_publico/tudooke_gratis?key='+K+'&t='+Date.now(),{cache:'no-store'}).then(function(r){if(r.status==404)return false;if(!r.ok)throw new Error('rede');return r.json().then(function(j){var f=j&&j.fields||{};return !!(f.ligado&&f.ligado.booleanValue===true);});});}
+ function liberaGratis(doCache){modo='gratis';ov.style.display='none';clearInterval(pt);if(!doCache){try{localStorage.tkGratisAte=String(AG()+GR_H)}catch(e){}}
+  if(!grAviso){grAviso=true;var a=el('div','','🎁 TudoOkê liberado de graça! Bora cantar 🎤');a.id='tkAviso';a.style.background='#16a34a';document.body.appendChild(a);setTimeout(function(){a.style.transition='opacity 1s';a.style.opacity=0;setTimeout(function(){a.remove()},1000)},8000);}}
+ function semGratis(){try{localStorage.removeItem('tkGratisAte')}catch(e){}if(modo==='gratis'){modo='';grAviso=false;}}
+ function travaCod(msg){pegaGratis().then(function(on){if(on)liberaGratis();else{semGratis();trava(msg,true);}},function(){if(grAte()>AG())liberaGratis(true);else trava(msg,true);});}
+ /* confere a chave de tempos em tempos: desligou = volta a pedir código; ligou = libera quem está na tela do código */
+ setInterval(function(){
+  if(modo==='gratis'){pegaGratis().then(function(on){if(on){liberaGratis();return;}semGratis();var c='';try{c=localStorage.tkLic||''}catch(e){}if(c){cod=c;tent=0;vez();}else trava('Digite o código de ativação que você recebeu.',true);},function(){if(grAte()<=AG()){semGratis();trava('Sem internet para conferir a licença. Assim que a internet voltar, o karaokê abre sozinho.',false);modo='gratis';}});}
+  else if(modo!=='cod'&&ov.style.display!=='none'&&document.getElementById('tkLicCod')){pegaGratis().then(function(on){if(on)liberaGratis();},function(){});}
+ },10*60*1000);
  function ativa(c,er){pega(c).then(function(l){if(!l||l.dev){confere(l,c,er);return;}
-   return fetch(BASE+':commit?key='+K,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({writes:[{update:{name:'projects/'+P+'/databases/(default)/documents/licencas/'+c,fields:{device:{stringValue:ID}}},updateMask:{fieldPaths:['device']},updateTransforms:[{fieldPath:'ativadoEm',setToServerValue:'REQUEST_TIME'}],currentDocument:{exists:true}}]})})
+   return rq(BASE+':commit?key='+K,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({writes:[{update:{name:'projects/'+P+'/databases/(default)/documents/licencas/'+c,fields:{device:{stringValue:ID}}},updateMask:{fieldPaths:['device']},updateTransforms:[{fieldPath:'ativadoEm',setToServerValue:'REQUEST_TIME'}],currentDocument:{exists:true}}]})})
    .then(function(r){if(!r.ok)throw new Error('neg');return pega(c);}).then(function(l2){confere(l2,c,er);});
   }).catch(function(){er.textContent='Não deu pra ativar. Confira a internet e o código.';});}
  if(!ID){trava('Atualize o TudoOkê TV para a versão nova para continuar.',false);return;}
  var cod='';try{cod=localStorage.tkLic||'';}catch(e){}
- if(!cod){trava('Digite o código de ativação que você recebeu.',true);return;}
- pega(cod).then(function(l){confere(l,cod,null);}).catch(function(){var e=+(localStorage.tkExp||0);if(e>AG())libera(e);else trava('Sem internet para conferir a licença. Conecte e abra de novo.',false);});
+ var tent=0,esp=null,liberou=false,gt=0,gesp=null;
+ function gratisInicio(){pegaGratis().then(function(on){if(gesp){clearInterval(gesp);gesp=null;}window.removeEventListener('online',gratisInicio);if(on)liberaGratis();else{semGratis();trava('Digite o código de ativação que você recebeu.',true);}}).catch(function(){gt++;
+  if(grAte()>AG()){liberaGratis(true);return;}
+  if(gt<3){setTimeout(gratisInicio,gt*3000);return;}
+  if(gt==3){trava('Sem internet para conferir a licença. Assim que a internet voltar, o karaokê abre sozinho.',false);window.addEventListener('online',gratisInicio);gesp=setInterval(gratisInicio,15000);}});}
+ if(!cod){gratisInicio();return;}
+ function vez(){pega(cod).then(function(l){if(esp){clearInterval(esp);esp=null;}window.removeEventListener('online',vez);if(liberou&&l&&!(l.dev&&l.dev!==ID)&&!(l.at&&AG()>l.at+l.dias*864e5))return;confere(l,cod,null);}).catch(function(){tent++;
+  if(tent<3){setTimeout(vez,tent*3000);return;}
+  if(tent==3){var e=0;try{e=+(localStorage.tkExp||0)}catch(x){}if(e>AG()){liberou=true;libera(e);return;}trava('Sem internet para conferir a licença. Assim que a internet voltar, o karaokê abre sozinho.',false);
+   window.addEventListener('online',vez);esp=setInterval(vez,15000);}});}
+ vez();
 })();
 /* TudoOkê TV - visual, abertura, QR da galera e nota final (injetado pelo app, atualiza sozinho) */
 (function(){
@@ -191,7 +214,15 @@
  var TOP='tudooke-'+cod2();
  function cod2(){var c=localStorage.tkSala;if(!c||c.length<6){var ab='abcdefghjkmnpqrstuvwxyz23456789';c='';for(var i=0;i<6;i++)c+=ab[Math.floor(Math.random()*ab.length)];localStorage.tkSala=c;}return c;}
  function envia(o){try{o.de='tv';fetch('https://ntfy.sh/'+TOP,{method:'POST',body:JSON.stringify(o)});}catch(x){}}
- function trata(d){if(!d||typeof d!=='object'||d.de==='tv')return;
+ var galVista=0,posUlt={id:'',p:-1,t:0};
+ /* manda pro celular onde a música está, pra letra/vídeo aparecer no celular junto com a TV (sem som) */
+ function mandaPos(forca){if(!galVista||Date.now()-galVista>4*3600e3)return;
+  try{if(typeof player==='undefined'||!player||!player.getCurrentTime||!player.getPlayerState)return;var st=player.getPlayerState(),vd=player.getVideoData?player.getVideoData():null,id=vd&&vd.video_id;if(!id)return;
+   var p=st==1?1:0,ag=Date.now();if(!forca&&!p&&posUlt.p===0&&posUlt.id===id&&ag-posUlt.t<30000)return;if(forca&&ag-posUlt.t<2500&&posUlt.id===id&&posUlt.p===p)return;
+   posUlt={id:id,p:p,t:ag};envia({t:'pos',id:id,s:Math.round((+player.getCurrentTime()||0)*10)/10,p:p});}catch(x){}}
+ setInterval(function(){mandaPos(false)},10000);
+ (function ligaPos(){if(typeof player==='undefined'||!player||!player.addEventListener)return setTimeout(ligaPos,1500);try{player.addEventListener('onStateChange',function(e){var d=e&&e.data!==undefined?e.data:e;if(d===1||d===2)setTimeout(function(){mandaPos(true)},400);});}catch(x){}})();
+ function trata(d){if(!d||typeof d!=='object'||d.de==='tv')return;galVista=Date.now();
   if(d.t==='fig')figura(d.v);
   else if(d.t==='msg')recado(d.n||'Alguém',d.v);
   else if(d.t==='voto'){var v=parseInt(d.v,10);if(v>=1&&v<=5){votos.push(v);mostraVoto();figura('⭐');}}
@@ -201,7 +232,7 @@
    var tocando=typeof player!=='undefined'&&player&&player.getPlayerState&&[1,3].indexOf(player.getPlayerState())>=0;
    if(!tocando&&!fila.length){tocaVideo(v);}else{fila.push(v);mostraFila();recado(v.quem||'Alguém','entrou na fila 🎵');}
    envia({t:'fila',l:fila.map(function(x){return x.titulo+(x.quem?' ('+x.quem+')':'')})});}
-  else if(d.t==='oi'){envia({t:'ok',musica:(typeof atual==='number'&&typeof resultados!=='undefined'&&resultados[atual])?resultados[atual].titulo:''});}
+  else if(d.t==='oi'){envia({t:'ok',musica:(typeof atual==='number'&&typeof resultados!=='undefined'&&resultados[atual])?resultados[atual].titulo:''});setTimeout(function(){posUlt.t=0;mandaPos(true)},1500);}
  }
  var vistos={};
  function ouvir(){
@@ -225,12 +256,12 @@
 (function(){
  if(window.__tkPainel)return;window.__tkPainel=1;
  var $=function(i){return document.getElementById(i)};
- var B=document.body,lista=$('lista'),empilhou=false;
+ var B=document.body,lista=$('lista'),empilhou=false,hl=0,VER=0;try{if(window.TKApp&&TKApp.versao)VER=+TKApp.versao()||0;}catch(e){}
  function aberto(){return /(^| )tkBusca( |$)/.test(B.className);}
  function itens(){return lista?lista.querySelectorAll('.item'):[];}
  function focaPrimeiro(n){n=n||0;var it=itens();if(it.length){var a=lista.querySelector('.item.ativo');(a||it[0]).focus();return;}if(n<40)setTimeout(function(){if(aberto())focaPrimeiro(n+1);},250);}
- function abre(){if(!lista)return;if(!aberto())B.className=(B.className+' tkBusca').replace(/^ /,'');if(!empilhou){try{history.pushState({tkLista:1},'');empilhou=true;}catch(e){}}focaPrimeiro(0);}
- function fecha(volta){if(!aberto())return;B.className=B.className.replace(/(^| )tkBusca/g,'');var a=document.activeElement;if(a&&lista.contains(a))a.blur();if(volta!==false&&empilhou){empilhou=false;try{history.back();}catch(e){}}}
+ function abre(){if(!lista)return;if(!aberto())B.className=(B.className+' tkBusca').replace(/^ /,'');if(!empilhou&&VER<12){try{history.pushState({tkLista:1},'');empilhou=true;hl=history.length;}catch(e){}}focaPrimeiro(0);}
+ function fecha(volta){if(!aberto())return;B.className=B.className.replace(/(^| )tkBusca/g,'');var a=document.activeElement;if(a&&lista.contains(a))a.blur();if(volta!==false&&empilhou){empilhou=false;try{if(history.length===hl)history.back();}catch(e){}}}
  window.tkAbreLista=abre;window.tkFechaLista=fecha;
  window.addEventListener('popstate',function(){if(empilhou){empilhou=false;fecha(false);}});
  /* buscar abre o painel; tocar fecha */
@@ -322,4 +353,39 @@
  function ouvir(){try{var es=new EventSource(TOP+'/sse');es.onmessage=function(ev){try{var m=JSON.parse(ev.data);if(m.event!=='message'||vistos[m.id])return;vistos[m.id]=1;trata(JSON.parse(m.message));}catch(x){}};}catch(e){}}
  ouvir();
  window.tkMicTV={peers:peers,sala:sala};
+})();
+
+/* Controle remoto: foco amarelo que anda pro lado certo da tela (mesmo jeito do Karaok). Setas e OK; as telas que já têm controle próprio continuam mandando. */
+(function(){
+ if(window.__tkNav)return;window.__tkNav=1;
+ var st=document.createElement('style');st.textContent='.tkF{outline:4px solid #ffcc00!important;outline-offset:2px!important;box-shadow:0 0 0 7px rgba(255,204,0,.5)!important}';(document.head||document.documentElement).appendChild(st);
+ var SEL='a[href],button,input,select,textarea,[onclick],[role=button],[role=link],[tabindex]:not([tabindex="-1"]),summary,label[for]',cur=null;
+ function rc(e){if(!e||!e.getBoundingClientRect)return null;var r=e.getBoundingClientRect();if(r.width<10||r.height<10)return null;var s=getComputedStyle(e);if(s.visibility=='hidden'||s.display=='none'||s.opacity=='0'||s.pointerEvents=='none')return null;if(e.disabled)return null;return r;}
+ function all(){var l=document.querySelectorAll(SEL),o=[],i,r;for(i=0;i<l.length;i++){r=rc(l[i]);if(r&&r.bottom>-2&&r.top<innerHeight+2&&r.right>-2&&r.left<innerWidth+2)o.push({e:l[i],r:r});}return o;}
+ function marca(e){if(cur&&cur!==e&&cur.classList)cur.classList.remove('tkF');cur=e;if(e&&e.classList&&e!==document.body)e.classList.add('tkF');}
+ function set(e){if(!e)return;if(e.tabIndex<0&&!/^(A|BUTTON|INPUT|SELECT|TEXTAREA)$/.test(e.tagName))e.setAttribute('tabindex','0');try{e.focus({preventScroll:true});}catch(x){try{e.focus();}catch(y){}}marca(e);
+  var r=e.getBoundingClientRect();if(r.top<0||r.bottom>innerHeight){try{e.scrollIntoView({block:'center',inline:'nearest'});}catch(x){e.scrollIntoView(false);}}}
+ function first(){var o=all(),b=null,bd=1e9,i,r,d;for(i=0;i<o.length;i++){r=o[i].r;d=Math.max(r.top,0)*2+Math.max(r.left,0);if(d<bd){bd=d;b=o[i].e;}}return b;}
+ function move(d){var c=document.activeElement;if(!c||c===document.body||!rc(c)){var f=first();if(f){set(f);return 'ok';}return 'none';}
+  var a=c.getBoundingClientRect(),cx=a.left+a.width/2,cy=a.top+a.height/2,o=all(),b=null,bs=1e12,i,e,r,x,y,p,q,s;
+  for(i=0;i<o.length;i++){e=o[i].e;if(e==c||c.contains(e)||e.contains(c))continue;r=o[i].r;x=r.left+r.width/2;y=r.top+r.height/2;
+   if(d=='right'){if(r.left<a.right-4&&x<=cx+4)continue;p=x-cx;q=Math.abs(y-cy);}
+   else if(d=='left'){if(r.right>a.left+4&&x>=cx-4)continue;p=cx-x;q=Math.abs(y-cy);}
+   else if(d=='down'){if(r.top<a.bottom-4&&y<=cy+4)continue;p=y-cy;q=Math.abs(x-cx);}
+   else{if(r.bottom>a.top+4&&y>=cy-4)continue;p=cy-y;q=Math.abs(x-cx);}
+   if(p<=0)continue;s=p+q*3;if(s<bs){bs=s;b=e;}}
+  if(b){set(b);return 'ok';}
+  if(d=='down')window.scrollBy(0,innerHeight*0.6);if(d=='up')window.scrollBy(0,-innerHeight*0.6);return 'edge';}
+ window.tkNav=move;
+ document.addEventListener('focusin',function(e){marca(e.target);},true);
+ document.addEventListener('focusout',function(e){if(e.target&&e.target.classList)e.target.classList.remove('tkF');},true);
+ window.addEventListener('keydown',function(e){
+  if(e.defaultPrevented)return;var k=e.keyCode,a=document.activeElement;
+  if(window.confirmaSair&&confirmaSair.aberto&&confirmaSair.aberto())return;
+  var lic=document.getElementById('tkLic');if(lic&&lic.style.display&&lic.style.display!=='none')return;
+  if(k>=37&&k<=40){var tx=a&&(a.tagName==='TEXTAREA'||(a.tagName==='INPUT'&&!/^(button|submit|checkbox|radio|range)$/i.test(a.type||'')));
+   if(tx&&(k==37||k==39)&&a.value)return;
+   var r=move(k==37?'left':k==39?'right':k==38?'up':'down');if(r!=='none')e.preventDefault();return;}
+  if((k==13||k==23)&&a&&a!==document.body&&!/^(A|BUTTON|INPUT|SELECT|TEXTAREA|SUMMARY|LABEL|IFRAME|VIDEO)$/.test(a.tagName)&&(a.onclick||a.getAttribute('onclick')||a.getAttribute('role')=='button'||a.getAttribute('role')=='link')){e.preventDefault();try{a.click();}catch(x){}}
+ },false);
 })();
