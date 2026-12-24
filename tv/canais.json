@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-24T01:37",
+"atualizado": "2026-12-24T10:45",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -120,6 +120,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/jl39ula.png",
 "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8"
+},
+{
+"nome": "Boas Novas",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/ZqhizdP.png",
+"url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8"
 },
 {
 "nome": "Canal 25 Jundiai",
@@ -338,12 +344,6 @@
 "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
 },
 {
-"nome": "TV Brasil Oeste",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/noqGfuy.png",
-"url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
-},
-{
 "nome": "TV BRICS Portuguese",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/vLpm8tN.png",
@@ -384,6 +384,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/8PErNBT.png",
 "url": "https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8"
+},
+{
+"nome": "TV Mais Marica",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/lgCRX7q.png",
+"url": "https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8"
 },
 {
 "nome": "TV Marajoara",
@@ -518,18 +524,6 @@
 "url": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8"
 },
 {
-"nome": "Cartoonito Latin America Brazil",
-"cat": "Infantil",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
-"url": "https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8"
-},
-{
-"nome": "Discovery Kids Latin America Brazil",
-"cat": "Infantil",
-"logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
-"url": "https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8"
-},
-{
 "nome": "DreamWorks Channel Latin America Brazil",
 "cat": "Infantil",
 "logo": "https://i.imgur.com/mZnH8ep.png",
@@ -602,18 +596,6 @@
 "url": "https://app.tvufop.com.br/hls/tvufop.m3u8"
 },
 {
-"nome": "TVE RS",
-"cat": "Educação e Cultura",
-"logo": "https://i.imgur.com/MQ6lJpS.png",
-"url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8"
-},
-{
-"nome": "Unisul TV",
-"cat": "Educação e Cultura",
-"logo": "https://i.imgur.com/N0TvAFz.png",
-"url": "https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token="
-},
-{
 "nome": "Angel TV Portuguese",
 "cat": "Religiosos",
 "logo": "https://i.imgur.com/qKLEGU7.png",
@@ -642,12 +624,6 @@
 "cat": "Religiosos",
 "logo": "",
 "url": "https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8"
-},
-{
-"nome": "Rede Gospel",
-"cat": "Religiosos",
-"logo": "https://i.imgur.com/mttSwgO.png",
-"url": "https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8"
 },
 {
 "nome": "RIT TV",
