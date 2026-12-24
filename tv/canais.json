@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-24T10:45",
+"atualizado": "2026-12-24T20:45",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -66,18 +66,6 @@
 "cat": "Notícias",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Times_Brasil_CNBC_logo_2025.svg/960px-Times_Brasil_CNBC_logo_2025.svg.png",
 "url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8"
-},
-{
-"nome": "TV A Folha",
-"cat": "Notícias",
-"logo": "https://i.imgur.com/I7XGMhj.png",
-"url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8"
-},
-{
-"nome": "TV Brusque",
-"cat": "Notícias",
-"logo": "https://i.imgur.com/J2EAZPS.png",
-"url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8"
 },
 {
 "nome": "TV Camara (Brazil)",
@@ -260,6 +248,12 @@
 "url": "https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8"
 },
 {
+"nome": "Rede Brasil",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/TXJKwzZ.png",
+"url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8"
+},
+{
 "nome": "Rede Meio Norte",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/KVdTi0M.png",
@@ -318,6 +312,12 @@
 "cat": "Variedades",
 "logo": "https://i.ibb.co/8cKmCNm/ezgif-com-gif-maker.png",
 "url": "https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8"
+},
+{
+"nome": "TELE 6",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/p7tt72X.png",
+"url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8"
 },
 {
 "nome": "TV Aldeia",
@@ -428,12 +428,6 @@
 "url": "https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8"
 },
 {
-"nome": "TV Sul Bahia",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/qM6nMWm.png",
-"url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8"
-},
-{
 "nome": "TV Vila Real",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/Z1uWe7g.png",
@@ -524,6 +518,24 @@
 "url": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8"
 },
 {
+"nome": "Cartoon Network Latin America Brazil",
+"cat": "Infantil",
+"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+"url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8"
+},
+{
+"nome": "Cartoonito Latin America Brazil",
+"cat": "Infantil",
+"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
+"url": "https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8"
+},
+{
+"nome": "Discovery Kids Latin America Brazil",
+"cat": "Infantil",
+"logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
+"url": "https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8"
+},
+{
 "nome": "DreamWorks Channel Latin America Brazil",
 "cat": "Infantil",
 "logo": "https://i.imgur.com/mZnH8ep.png",
@@ -596,6 +608,18 @@
 "url": "https://app.tvufop.com.br/hls/tvufop.m3u8"
 },
 {
+"nome": "TVE RS",
+"cat": "Educação e Cultura",
+"logo": "https://i.imgur.com/MQ6lJpS.png",
+"url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8"
+},
+{
+"nome": "Unisul TV",
+"cat": "Educação e Cultura",
+"logo": "https://i.imgur.com/N0TvAFz.png",
+"url": "https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token="
+},
+{
 "nome": "Angel TV Portuguese",
 "cat": "Religiosos",
 "logo": "https://i.imgur.com/qKLEGU7.png",
@@ -624,6 +648,12 @@
 "cat": "Religiosos",
 "logo": "",
 "url": "https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8"
+},
+{
+"nome": "Rede Gospel",
+"cat": "Religiosos",
+"logo": "https://i.imgur.com/mttSwgO.png",
+"url": "https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8"
 },
 {
 "nome": "RIT TV",
