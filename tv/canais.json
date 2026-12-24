@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-23T20:49",
+"atualizado": "2026-12-24T01:37",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -254,12 +254,6 @@
 "url": "https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8"
 },
 {
-"nome": "Rede Brasil",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/TXJKwzZ.png",
-"url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8"
-},
-{
 "nome": "Rede Meio Norte",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/KVdTi0M.png",
@@ -318,12 +312,6 @@
 "cat": "Variedades",
 "logo": "https://i.ibb.co/8cKmCNm/ezgif-com-gif-maker.png",
 "url": "https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8"
-},
-{
-"nome": "TELE 6",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/p7tt72X.png",
-"url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8"
 },
 {
 "nome": "TV Aldeia",
@@ -396,12 +384,6 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/8PErNBT.png",
 "url": "https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8"
-},
-{
-"nome": "TV Mais Marica",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/lgCRX7q.png",
-"url": "https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8"
 },
 {
 "nome": "TV Marajoara",
@@ -534,12 +516,6 @@
 "cat": "Filmes e Séries",
 "logo": "https://i.imgur.com/Ff5mj0o.png",
 "url": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8"
-},
-{
-"nome": "Cartoon Network Latin America Brazil",
-"cat": "Infantil",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-"url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8"
 },
 {
 "nome": "Cartoonito Latin America Brazil",
