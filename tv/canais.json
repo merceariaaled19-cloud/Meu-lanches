@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-25T10:54",
+"atualizado": "2026-12-25T20:43",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -332,6 +332,12 @@
 "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
 },
 {
+"nome": "TV Brasil Oeste",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/noqGfuy.png",
+"url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
+},
+{
 "nome": "TV BRICS Portuguese",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/vLpm8tN.png",
@@ -456,6 +462,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/m0RVb79.png",
 "url": "https://umatv.nuvemplay.live/hls/stream.m3u8"
+},
+{
+"nome": "VEJA+ TV",
+"cat": "Variedades",
+"logo": "",
+"url": "https://gpa-vja-samsungtvplus-br.otteravision.com/gpa/vja/vja.m3u8"
 },
 {
 "nome": "FIFA+ Portuguese",
