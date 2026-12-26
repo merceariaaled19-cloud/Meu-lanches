@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T10:25",
+"atualizado": "2026-12-26T19:30",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -80,12 +80,6 @@
 "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
 },
 {
-"nome": "TV Zoom",
-"cat": "Notícias",
-"logo": "https://i.imgur.com/jCGrjf5.png",
-"url": "https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8"
-},
-{
 "nome": "TVideoNews",
 "cat": "Notícias",
 "logo": "https://i.imgur.com/vstHOYx.png",
@@ -114,6 +108,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/jl39ula.png",
 "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8"
+},
+{
+"nome": "Boas Novas",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/ZqhizdP.png",
+"url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8"
 },
 {
 "nome": "Catve FM",
@@ -332,6 +332,12 @@
 "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
 },
 {
+"nome": "TV Brasil Oeste",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/noqGfuy.png",
+"url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
+},
+{
 "nome": "TV BRICS Portuguese",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/vLpm8tN.png",
@@ -500,22 +506,16 @@
 "url": "https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8"
 },
 {
+"nome": "REDE SBC",
+"cat": "Filmes e Séries",
+"logo": "https://i.ibb.co/wFN65L6s/IMG-20261221-WA0000.jpg",
+"url": "https://video01.brascast.com/rede1250/rede1250/playlist.m3u8"
+},
+{
 "nome": "TV Series",
 "cat": "Filmes e Séries",
 "logo": "https://i.imgur.com/Ff5mj0o.png",
 "url": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8"
-},
-{
-"nome": "Cartoon Network Latin America Brazil",
-"cat": "Infantil",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-"url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8"
-},
-{
-"nome": "Cartoonito Latin America Brazil",
-"cat": "Infantil",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
-"url": "https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8"
 },
 {
 "nome": "Discovery Kids Latin America Brazil",
