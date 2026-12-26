@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-25T20:43",
+"atualizado": "2026-12-26T01:26",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -161,7 +161,7 @@
 "nome": "Conexao TV",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/CJ9SPsZ.png",
-"url": "https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8"
+"url": "https://5ffab78b24f94.streamlock.net/conexaotv/conexaotv/playlist.m3u8"
 },
 {
 "nome": "Cultura Fast",
