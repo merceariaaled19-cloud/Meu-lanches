@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T19:30",
+"atualizado": "2026-12-27T00:58",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -80,6 +80,12 @@
 "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
 },
 {
+"nome": "TV Zoom",
+"cat": "Notícias",
+"logo": "https://i.imgur.com/jCGrjf5.png",
+"url": "https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8"
+},
+{
 "nome": "TVideoNews",
 "cat": "Notícias",
 "logo": "https://i.imgur.com/vstHOYx.png",
@@ -108,12 +114,6 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/jl39ula.png",
 "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8"
-},
-{
-"nome": "Boas Novas",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/ZqhizdP.png",
-"url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8"
 },
 {
 "nome": "Catve FM",
@@ -162,12 +162,6 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/CJ9SPsZ.png",
 "url": "https://5ffab78b24f94.streamlock.net/conexaotv/conexaotv/playlist.m3u8"
-},
-{
-"nome": "Cultura Fast",
-"cat": "Variedades",
-"logo": "https://i.ibb.co/HDv0ZPZ1/quadrada-3-pequeno-1723832301.png",
-"url": "https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8"
 },
 {
 "nome": "Demais TV",
@@ -240,12 +234,6 @@
 "cat": "Variedades",
 "logo": "https://upload.wikimedia.org/wikipedia/pt/thumb/1/10/Logotipo_da_Record.png/960px-Logotipo_da_Record.png",
 "url": "https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8"
-},
-{
-"nome": "Rede Brasil",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/TXJKwzZ.png",
-"url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8"
 },
 {
 "nome": "Rede Meio Norte",
@@ -336,12 +324,6 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/noqGfuy.png",
 "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
-},
-{
-"nome": "TV BRICS Portuguese",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/vLpm8tN.png",
-"url": "https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8"
 },
 {
 "nome": "TV Caravelas",
