@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-27T10:35",
+"atualizado": "2026-12-27T19:54",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -108,6 +108,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/jl39ula.png",
 "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8"
+},
+{
+"nome": "Canal 25 Jundiai",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/7igGMwH.png",
+"url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8"
 },
 {
 "nome": "Catve FM",
@@ -326,12 +332,6 @@
 "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
 },
 {
-"nome": "TV Brasil Oeste",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/noqGfuy.png",
-"url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
-},
-{
 "nome": "TV BRICS Portuguese",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/vLpm8tN.png",
@@ -510,24 +510,6 @@
 "cat": "Filmes e Séries",
 "logo": "https://i.imgur.com/Ff5mj0o.png",
 "url": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8"
-},
-{
-"nome": "Cartoon Network Latin America Brazil",
-"cat": "Infantil",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-"url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8"
-},
-{
-"nome": "Cartoonito Latin America Brazil",
-"cat": "Infantil",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
-"url": "https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8"
-},
-{
-"nome": "Discovery Kids Latin America Brazil",
-"cat": "Infantil",
-"logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
-"url": "https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8"
 },
 {
 "nome": "DreamWorks Channel Latin America Brazil",
