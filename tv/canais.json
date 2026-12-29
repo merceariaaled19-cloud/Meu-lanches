@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T00:15",
+"atualizado": "2026-12-29T11:25",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -114,6 +114,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/jl39ula.png",
 "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8"
+},
+{
+"nome": "Boas Novas",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/ZqhizdP.png",
+"url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8"
 },
 {
 "nome": "Canal 25 Jundiai",
@@ -338,12 +344,6 @@
 "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
 },
 {
-"nome": "TV Arapuan",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/3395A2h.png",
-"url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
-},
-{
 "nome": "TV BRICS Portuguese",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/vLpm8tN.png",
@@ -536,6 +536,12 @@
 "url": "https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8"
 },
 {
+"nome": "Discovery Kids Latin America Brazil",
+"cat": "Infantil",
+"logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
+"url": "https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8"
+},
+{
 "nome": "DreamWorks Channel Latin America Brazil",
 "cat": "Infantil",
 "logo": "https://i.imgur.com/mZnH8ep.png",
@@ -564,12 +570,6 @@
 "cat": "Música",
 "logo": "https://i.imgur.com/Tf0vweF.png",
 "url": "https://live.kpoptv.top/cdn/index.m3u8"
-},
-{
-"nome": "Lamore Rock Show WebTV",
-"cat": "Música",
-"logo": "https://www.lamorerockshowwebtv.com.br/wp-content/uploads/2024/11/logo_rockshow.avif",
-"url": "https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8"
 },
 {
 "nome": "Trace Brazuca HD",
