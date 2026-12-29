@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-28T12:00",
+"atualizado": "2026-12-29T00:15",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -78,6 +78,12 @@
 "cat": "Notícias",
 "logo": "https://i.imgur.com/Sdou1Ab.png",
 "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
+},
+{
+"nome": "TV Zoom",
+"cat": "Notícias",
+"logo": "https://i.imgur.com/jCGrjf5.png",
+"url": "https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8"
 },
 {
 "nome": "TVideoNews",
@@ -332,10 +338,10 @@
 "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
 },
 {
-"nome": "TV Brasil Oeste",
+"nome": "TV Arapuan",
 "cat": "Variedades",
-"logo": "https://i.imgur.com/noqGfuy.png",
-"url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
+"logo": "https://i.imgur.com/3395A2h.png",
+"url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
 },
 {
 "nome": "TV BRICS Portuguese",
@@ -522,6 +528,12 @@
 "cat": "Infantil",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
 "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8"
+},
+{
+"nome": "Cartoonito Latin America Brazil",
+"cat": "Infantil",
+"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
+"url": "https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8"
 },
 {
 "nome": "DreamWorks Channel Latin America Brazil",
