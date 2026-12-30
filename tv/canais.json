@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-30T11:00",
+"atualizado": "2026-12-30T21:30",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -36,6 +36,12 @@
 "cat": "Notícias",
 "logo": "https://i.imgur.com/lezIQyL.png",
 "url": "https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8"
+},
+{
+"nome": "NERY TV",
+"cat": "Notícias",
+"logo": "https://nerytv.pages.dev/logo.png",
+"url": "https://stmv8.samcast.com.br/neryfm/neryfm/playlist.m3u8"
 },
 {
 "nome": "Plena TV",
@@ -114,12 +120,6 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/ZqhizdP.png",
 "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8"
-},
-{
-"nome": "Canal 25 Jundiai",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/7igGMwH.png",
-"url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8"
 },
 {
 "nome": "Catve FM",
@@ -314,6 +314,12 @@
 "url": "https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8"
 },
 {
+"nome": "TCM Latin America Brazil",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/QpDkrmT.png",
+"url": "https://cdn-1.netplaygo.com.br/TCM/playlist.m3u8"
+},
+{
 "nome": "TELE 6",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/p7tt72X.png",
@@ -342,12 +348,6 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/3395A2h.png",
 "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
-},
-{
-"nome": "TV Brasil Oeste",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/noqGfuy.png",
-"url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
 },
 {
 "nome": "TV BRICS Portuguese",
@@ -390,6 +390,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/8PErNBT.png",
 "url": "https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8"
+},
+{
+"nome": "TV Mais Marica",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/lgCRX7q.png",
+"url": "https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8"
 },
 {
 "nome": "TV Marajoara",
@@ -530,12 +536,6 @@
 "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8"
 },
 {
-"nome": "Cartoonito Latin America Brazil",
-"cat": "Infantil",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
-"url": "https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8"
-},
-{
 "nome": "Discovery Kids Latin America Brazil",
 "cat": "Infantil",
 "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
@@ -614,6 +614,12 @@
 "url": "https://app.tvufop.com.br/hls/tvufop.m3u8"
 },
 {
+"nome": "TVE RS",
+"cat": "Educação e Cultura",
+"logo": "https://i.imgur.com/MQ6lJpS.png",
+"url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8"
+},
+{
 "nome": "Unisul TV",
 "cat": "Educação e Cultura",
 "logo": "https://i.imgur.com/N0TvAFz.png",
@@ -630,12 +636,6 @@
 "cat": "Religiosos",
 "logo": "https://res.cloudinary.com/dpkehkbpv/image/upload/v1721839192/logo/mixtv/despertar_tv_ieb2l3.png",
 "url": "https://br.conectmy.com.br/DespertarTV/index.m3u8"
-},
-{
-"nome": "Fonte TV",
-"cat": "Religiosos",
-"logo": "https://i.imgur.com/7q2BmNc.png",
-"url": "https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8"
 },
 {
 "nome": "Gospel Movie TV",
@@ -660,6 +660,12 @@
 "cat": "Religiosos",
 "logo": "https://i.imgur.com/Unjs1wi.png",
 "url": "https://acesso.ecast.site:3648/live/ritlive.m3u8"
+},
+{
+"nome": "TV Maanaim",
+"cat": "Religiosos",
+"logo": "https://i.imgur.com/PZhdHvf.png",
+"url": "https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8"
 },
 {
 "nome": "TV Mana Brasil",
