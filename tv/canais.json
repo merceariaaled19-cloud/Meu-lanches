@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-31T01:51",
+"atualizado": "2026-12-31T11:21",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -512,12 +512,6 @@
 "url": "https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8"
 },
 {
-"nome": "+MaisUm",
-"cat": "Filmes e Séries",
-"logo": "https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png",
-"url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8"
-},
-{
 "nome": "Classique TV",
 "cat": "Filmes e Séries",
 "logo": "https://i.imgur.com/rHxcraT.png",
@@ -558,6 +552,12 @@
 "cat": "Infantil",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
 "url": "https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8"
+},
+{
+"nome": "Discovery Kids Latin America Brazil",
+"cat": "Infantil",
+"logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
+"url": "https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8"
 },
 {
 "nome": "DreamWorks Channel Latin America Brazil",
