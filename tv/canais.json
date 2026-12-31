@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-31T11:21",
+"atualizado": "2026-12-31T21:28",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -72,12 +72,6 @@
 "cat": "Notícias",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Times_Brasil_CNBC_logo_2025.svg/960px-Times_Brasil_CNBC_logo_2025.svg.png",
 "url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8"
-},
-{
-"nome": "TV Brusque",
-"cat": "Notícias",
-"logo": "https://i.imgur.com/J2EAZPS.png",
-"url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8"
 },
 {
 "nome": "TV Camara (Brazil)",
@@ -512,6 +506,12 @@
 "url": "https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8"
 },
 {
+"nome": "+MaisUm",
+"cat": "Filmes e Séries",
+"logo": "https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png",
+"url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8"
+},
+{
 "nome": "Classique TV",
 "cat": "Filmes e Séries",
 "logo": "https://i.imgur.com/rHxcraT.png",
@@ -542,22 +542,10 @@
 "url": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8"
 },
 {
-"nome": "Cartoon Network Latin America Brazil",
-"cat": "Infantil",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-"url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8"
-},
-{
 "nome": "Cartoonito Latin America Brazil",
 "cat": "Infantil",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
 "url": "https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8"
-},
-{
-"nome": "Discovery Kids Latin America Brazil",
-"cat": "Infantil",
-"logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
-"url": "https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8"
 },
 {
 "nome": "DreamWorks Channel Latin America Brazil",
@@ -654,6 +642,12 @@
 "cat": "Religiosos",
 "logo": "https://res.cloudinary.com/dpkehkbpv/image/upload/v1721839192/logo/mixtv/despertar_tv_ieb2l3.png",
 "url": "https://br.conectmy.com.br/DespertarTV/index.m3u8"
+},
+{
+"nome": "Fonte TV",
+"cat": "Religiosos",
+"logo": "https://i.imgur.com/7q2BmNc.png",
+"url": "https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8"
 },
 {
 "nome": "Gospel Movie TV",
