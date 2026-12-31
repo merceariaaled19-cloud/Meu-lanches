@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-30T21:30",
+"atualizado": "2026-12-31T01:51",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -60,6 +60,12 @@
 "cat": "Notícias",
 "logo": "https://i.imgur.com/SeF2I7q.png",
 "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8"
+},
+{
+"nome": "TCM 10 HD",
+"cat": "Notícias",
+"logo": "https://i.imgur.com/aMuMVvB.png",
+"url": "https://live.tcm10.com.br/tcm10hd/stream.m3u8"
 },
 {
 "nome": "Times Brasil",
@@ -180,6 +186,18 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/Md3xibE.png",
 "url": "https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8"
+},
+{
+"nome": "Discovery Science Latin America Brazil",
+"cat": "Variedades",
+"logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Science_Channel_logo.svg/1920px-Science_Channel_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+"url": "https://cdn-6.nxplay.com.br/DISCOVERY_SCIENCE/index.m3u8"
+},
+{
+"nome": "Discovery Turbo Latin America Brazil",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/1pQPxu3.png",
+"url": "https://cdn-6.nxplay.com.br/DISCOVERY_TURBO/index.m3u8"
 },
 {
 "nome": "ElyTV",
@@ -536,10 +554,10 @@
 "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8"
 },
 {
-"nome": "Discovery Kids Latin America Brazil",
+"nome": "Cartoonito Latin America Brazil",
 "cat": "Infantil",
-"logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
-"url": "https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8"
+"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
+"url": "https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8"
 },
 {
 "nome": "DreamWorks Channel Latin America Brazil",
