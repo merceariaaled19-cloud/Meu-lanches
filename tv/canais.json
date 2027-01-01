@@ -1,5 +1,5 @@
 {
-"atualizado": "2027-01-01T11:33",
+"atualizado": "2027-01-01T21:45",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -72,6 +72,12 @@
 "cat": "Notícias",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Times_Brasil_CNBC_logo_2025.svg/960px-Times_Brasil_CNBC_logo_2025.svg.png",
 "url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8"
+},
+{
+"nome": "TV Brusque",
+"cat": "Notícias",
+"logo": "https://i.imgur.com/J2EAZPS.png",
+"url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8"
 },
 {
 "nome": "TV Camara (Brazil)",
@@ -326,12 +332,6 @@
 "url": "https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8"
 },
 {
-"nome": "TCM Latin America Brazil",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/QpDkrmT.png",
-"url": "https://cdn-1.netplaygo.com.br/TCM/playlist.m3u8"
-},
-{
 "nome": "TELE 6",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/p7tt72X.png",
@@ -360,6 +360,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/3395A2h.png",
 "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
+},
+{
+"nome": "TV Brasil Oeste",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/noqGfuy.png",
+"url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
 },
 {
 "nome": "TV BRICS Portuguese",
@@ -542,6 +548,18 @@
 "url": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8"
 },
 {
+"nome": "Cartoon Network Latin America Brazil",
+"cat": "Infantil",
+"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+"url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8"
+},
+{
+"nome": "Discovery Kids Latin America Brazil",
+"cat": "Infantil",
+"logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
+"url": "https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8"
+},
+{
 "nome": "DreamWorks Channel Latin America Brazil",
 "cat": "Infantil",
 "logo": "https://i.imgur.com/mZnH8ep.png",
@@ -580,7 +598,7 @@
 {
 "nome": "Trace Brazuca HD",
 "cat": "Música",
-"logo": "https://i.imgur.com/DFBocPu.png",
+"logo": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Trace_Brasil_logo.PNG",
 "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8"
 },
 {
