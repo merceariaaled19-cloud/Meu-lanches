@@ -1,5 +1,5 @@
 {
-"atualizado": "2027-01-01T01:59",
+"atualizado": "2027-01-01T11:33",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -72,12 +72,6 @@
 "cat": "Notícias",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Times_Brasil_CNBC_logo_2025.svg/960px-Times_Brasil_CNBC_logo_2025.svg.png",
 "url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8"
-},
-{
-"nome": "TV Brusque",
-"cat": "Notícias",
-"logo": "https://i.imgur.com/J2EAZPS.png",
-"url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8"
 },
 {
 "nome": "TV Camara (Brazil)",
@@ -332,6 +326,12 @@
 "url": "https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8"
 },
 {
+"nome": "TCM Latin America Brazil",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/QpDkrmT.png",
+"url": "https://cdn-1.netplaygo.com.br/TCM/playlist.m3u8"
+},
+{
 "nome": "TELE 6",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/p7tt72X.png",
@@ -360,12 +360,6 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/3395A2h.png",
 "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
-},
-{
-"nome": "TV Brasil Oeste",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/noqGfuy.png",
-"url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
 },
 {
 "nome": "TV BRICS Portuguese",
