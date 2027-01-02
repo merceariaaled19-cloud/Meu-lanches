@@ -1,5 +1,5 @@
 {
-"atualizado": "2027-01-01T21:45",
+"atualizado": "2027-01-02T10:39",
 "canais": [
 {
 "nome": "Amazon Sat",
@@ -26,10 +26,22 @@
 "url": "https://cdn.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8"
 },
 {
+"nome": "Canal Gov",
+"cat": "Notícias",
+"logo": "https://i.imgur.com/rHPY0Yv.png",
+"url": "https://canalgov-stream.ebc.com.br/index.m3u8"
+},
+{
 "nome": "Canal Metropolitano de Noticias",
 "cat": "Notícias",
 "logo": "https://i.imgur.com/G0x4xqa.png",
 "url": "https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8"
+},
+{
+"nome": "CNN Brasil",
+"cat": "Notícias",
+"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/CNN_Brasil.svg/960px-CNN_Brasil.svg.png",
+"url": "https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8"
 },
 {
 "nome": "J3NEWS TV",
@@ -72,12 +84,6 @@
 "cat": "Notícias",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Times_Brasil_CNBC_logo_2025.svg/960px-Times_Brasil_CNBC_logo_2025.svg.png",
 "url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8"
-},
-{
-"nome": "TV Brusque",
-"cat": "Notícias",
-"logo": "https://i.imgur.com/J2EAZPS.png",
-"url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8"
 },
 {
 "nome": "TV Camara (Brazil)",
@@ -155,7 +161,7 @@
 "nome": "COM Brasil",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/GrjGwKM.png",
-"url": "https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8"
+"url": "https://br5093.streamingdevideo.com.br/abc/abc/playlist.m3u8"
 },
 {
 "nome": "Conecta Mais TV",
@@ -198,6 +204,12 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/1pQPxu3.png",
 "url": "https://cdn-6.nxplay.com.br/DISCOVERY_TURBO/index.m3u8"
+},
+{
+"nome": "Elemental Channel",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/8upyApg.png",
+"url": "https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8"
 },
 {
 "nome": "ElyTV",
@@ -254,10 +266,22 @@
 "url": "https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8"
 },
 {
+"nome": "Play TV (Brazil)",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/Ikrj3lk.png",
+"url": "https://isaocorp.cloudecast.com/playtv/index.m3u8"
+},
+{
 "nome": "RBATV",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/ZWFxlU1.png",
 "url": "https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8"
+},
+{
+"nome": "Record",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/sz9gTTr.png",
+"url": "https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8"
 },
 {
 "nome": "RecordTV Sao Paulo",
@@ -332,6 +356,12 @@
 "url": "https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8"
 },
 {
+"nome": "TCM Latin America Brazil",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/QpDkrmT.png",
+"url": "https://cdn-1.netplaygo.com.br/TCM/playlist.m3u8"
+},
+{
 "nome": "TELE 6",
 "cat": "Variedades",
 "logo": "https://i.imgur.com/p7tt72X.png",
@@ -360,12 +390,6 @@
 "cat": "Variedades",
 "logo": "https://i.imgur.com/3395A2h.png",
 "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
-},
-{
-"nome": "TV Brasil Oeste",
-"cat": "Variedades",
-"logo": "https://i.imgur.com/noqGfuy.png",
-"url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
 },
 {
 "nome": "TV BRICS Portuguese",
@@ -402,6 +426,12 @@
 "cat": "Variedades",
 "logo": "https://storage.googleapis.com/soultv-prod-media/media/brand/LOGO_TV_DIFUS%C3%83O_100x100px_doiivZN.png",
 "url": "https://tvdsoultv.acessaradios.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8"
+},
+{
+"nome": "TV Globo Sao Paulo",
+"cat": "Variedades",
+"logo": "https://i.imgur.com/OoSUg78.png",
+"url": "https://cdn-6.nxplay.com.br/GLOBO_SP_TK/index.m3u8"
 },
 {
 "nome": "TV Guara",
@@ -554,6 +584,12 @@
 "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8"
 },
 {
+"nome": "Cartoonito Latin America Brazil",
+"cat": "Infantil",
+"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
+"url": "https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8"
+},
+{
 "nome": "Discovery Kids Latin America Brazil",
 "cat": "Infantil",
 "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
@@ -600,6 +636,12 @@
 "cat": "Música",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Trace_Brasil_logo.PNG",
 "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8"
+},
+{
+"nome": "Canal Educacao",
+"cat": "Educação e Cultura",
+"logo": "https://i.imgur.com/OOB7nrS.png",
+"url": "https://canaleducacao-stream.ebc.com.br/index.m3u8"
 },
 {
 "nome": "Canal FDR",
